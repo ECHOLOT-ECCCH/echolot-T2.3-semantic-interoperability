@@ -1,0 +1,19 @@
+{
+	"schema": "Concept",
+	"type": "infobox",
+	"description": "Concept: label, source vocabulary, identifier, URI.",
+	"displayRules": [
+		{
+			"property": "Label"
+		},
+		{
+			"property": "Vocabulary"
+		},
+		{
+			"property": "Identifier"
+		},
+		{
+			"property": "URI"
+		}
+	]
+}

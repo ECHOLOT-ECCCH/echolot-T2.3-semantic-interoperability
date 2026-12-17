@@ -1,0 +1,54 @@
+{
+	"description": "This collection of fields enables the documentation of a physical object's location, recording further information about that locative status in regards to the contextual and temporal extent of its validity.\n\n",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_physical_location": {
+			"type": "relation",
+			"description": "This field is used to link the documented entity to a place, attributed to the entity in the physical locative status.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Place"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Ascribed Location"
+			}
+		},
+		"has_physical_locative_relation": {
+			"type": "relation",
+			"description": "This field is used to record the property type that corresponds to the institutional fact modelling contained in the collection.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Relationship Types"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Ascribed Physical Locative Relation"
+			}
+		},
+		"has_physical_locative_timespan": {
+			"type": "relation",
+			"description": "This field is used to link the documented entity's physical locative status to an instance of time-span recording the temporal extent of that status.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Timespan"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Physical Locative Status Timespan"
+			}
+		},
+		"has_physical_locative_statement": {
+			"type": "relation",
+			"description": "This field is used to link the documented entity's physical locative status to a statement that describes it.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Physical Locative Status Statement"
+			}
+		}
+	}
+}

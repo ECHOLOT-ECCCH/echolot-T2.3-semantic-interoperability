@@ -1,0 +1,29 @@
+{
+	"description": "A controlled list of types used to classify the context of ownership.",
+	"propertyDefinitions": {
+		"URI": {
+			"type": "url",
+			"description": "",
+			"required": false,
+			"multiple": false,
+			"uniqueItems": false
+		},
+		"has_ownership_context_metatype": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Metatypes"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Ownership Context Metatype"
+			},
+			"default": [
+				{
+					"target": "sv8sjVRKdomV7hZ"
+				}
+			]
+		}
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"schema": "Timespan",
+	"type": "infobox",
+	"description": "Time-span: label, start, end.",
+	"displayRules": [
+		{
+			"property": "Label"
+		},
+		{
+			"property": "has_timespan_begin_of_the_begin"
+		},
+		{
+			"property": "has_timespan_end_of_the_end"
+		}
+	]
+}

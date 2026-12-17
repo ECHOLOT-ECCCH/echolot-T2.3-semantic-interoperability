@@ -1,0 +1,3188 @@
+@prefix neo-schema: <https://echolot.eu/standard_model/schema/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+@prefix owl: <http://www.w3.org/2002/07/owl#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+
+@prefix Person: <https://echolot.eu/standard_model/prop/Person/>.
+@prefix Place: <https://echolot.eu/standard_model/prop/Place/>.
+@prefix Concept: <https://echolot.eu/standard_model/prop/Concept/>.
+@prefix Subjects: <https://echolot.eu/standard_model/prop/Subjects/>.
+@prefix Organization: <https://echolot.eu/standard_model/prop/Organization/>.
+@prefix Event: <https://echolot.eu/standard_model/prop/Event/>.
+@prefix Cultural_Heritage_Object: <https://echolot.eu/standard_model/prop/Cultural_Heritage_Object/>.
+@prefix Bibliographic_Record: <https://echolot.eu/standard_model/prop/Bibliographic_Record/>.
+@prefix Abstract_Work: <https://echolot.eu/standard_model/prop/Abstract_Work/>.
+@prefix Digital_Media: <https://echolot.eu/standard_model/prop/Digital_Media/>.
+@prefix Software: <https://echolot.eu/standard_model/prop/Software/>.
+@prefix Description: <https://echolot.eu/standard_model/prop/Description/>.
+@prefix Ethnicity: <https://echolot.eu/standard_model/prop/Ethnicity/>.
+@prefix Family_Relations: <https://echolot.eu/standard_model/prop/Family_Relations/>.
+@prefix Gender: <https://echolot.eu/standard_model/prop/Gender/>.
+@prefix Nationality: <https://echolot.eu/standard_model/prop/Nationality/>.
+@prefix Type: <https://echolot.eu/standard_model/prop/Type/>.
+@prefix Abstract_Work_Types: <https://echolot.eu/standard_model/prop/Abstract_Work_Types/>.
+@prefix Condition_State_Types: <https://echolot.eu/standard_model/prop/Condition_State_Types/>.
+@prefix Contact_Point_Types: <https://echolot.eu/standard_model/prop/Contact_Point_Types/>.
+@prefix Creation_Event_Types: <https://echolot.eu/standard_model/prop/Creation_Event_Types/>.
+@prefix Custodial_Status_Types: <https://echolot.eu/standard_model/prop/Custodial_Status_Types/>.
+@prefix Custodial_Status: <https://echolot.eu/standard_model/prop/Custodial_Status/>.
+@prefix Destruction_Type: <https://echolot.eu/standard_model/prop/Destruction_Type/>.
+@prefix Digital_Access_Types: <https://echolot.eu/standard_model/prop/Digital_Access_Types/>.
+@prefix Birth: <https://echolot.eu/standard_model/prop/Birth/>.
+@prefix Contact_Point: <https://echolot.eu/standard_model/prop/Contact_Point/>.
+@prefix Creation: <https://echolot.eu/standard_model/prop/Creation/>.
+@prefix Death: <https://echolot.eu/standard_model/prop/Death/>.
+@prefix Dimension_Unit: <https://echolot.eu/standard_model/prop/Dimension_Unit/>.
+@prefix Dimension: <https://echolot.eu/standard_model/prop/Dimension/>.
+@prefix Document_Types: <https://echolot.eu/standard_model/prop/Document_Types/>.
+@prefix Ethnicity_Types: <https://echolot.eu/standard_model/prop/Ethnicity_Types/>.
+@prefix Event_Types: <https://echolot.eu/standard_model/prop/Event_Types/>.
+@prefix Family_Relation_Status: <https://echolot.eu/standard_model/prop/Family_Relation_Status/>.
+@prefix Family_Relation_Types: <https://echolot.eu/standard_model/prop/Family_Relation_Types/>.
+@prefix Gender_Types: <https://echolot.eu/standard_model/prop/Gender_Types/>.
+@prefix Group_Dissolution: <https://echolot.eu/standard_model/prop/Group_Dissolution/>.
+@prefix Group_Formation: <https://echolot.eu/standard_model/prop/Group_Formation/>.
+@prefix Group_Types: <https://echolot.eu/standard_model/prop/Group_Types/>.
+@prefix Identifier_Types: <https://echolot.eu/standard_model/prop/Identifier_Types/>.
+@prefix Identifier: <https://echolot.eu/standard_model/prop/Identifier/>.
+@prefix Languages: <https://echolot.eu/standard_model/prop/Languages/>.
+@prefix Material_Types: <https://echolot.eu/standard_model/prop/Material_Types/>.
+@prefix Metatypes: <https://echolot.eu/standard_model/prop/Metatypes/>.
+@prefix Name_Type: <https://echolot.eu/standard_model/prop/Name_Type/>.
+@prefix Name: <https://echolot.eu/standard_model/prop/Name/>.
+@prefix Nationality_Types: <https://echolot.eu/standard_model/prop/Nationality_Types/>.
+@prefix Person_Types: <https://echolot.eu/standard_model/prop/Person_Types/>.
+@prefix Place_Types: <https://echolot.eu/standard_model/prop/Place_Types/>.
+@prefix Production_Types: <https://echolot.eu/standard_model/prop/Production_Types/>.
+@prefix Production: <https://echolot.eu/standard_model/prop/Production/>.
+@prefix Professional_Activity_Types: <https://echolot.eu/standard_model/prop/Professional_Activity_Types/>.
+@prefix Professional_Activity: <https://echolot.eu/standard_model/prop/Professional_Activity/>.
+@prefix Publication_Type: <https://echolot.eu/standard_model/prop/Publication_Type/>.
+@prefix Publication: <https://echolot.eu/standard_model/prop/Publication/>.
+@prefix Relationship_Types: <https://echolot.eu/standard_model/prop/Relationship_Types/>.
+@prefix Right_Types: <https://echolot.eu/standard_model/prop/Right_Types/>.
+@prefix Rights: <https://echolot.eu/standard_model/prop/Rights/>.
+@prefix Roles: <https://echolot.eu/standard_model/prop/Roles/>.
+@prefix Software_Types: <https://echolot.eu/standard_model/prop/Software_Types/>.
+@prefix Statement_Types: <https://echolot.eu/standard_model/prop/Statement_Types/>.
+@prefix Statement: <https://echolot.eu/standard_model/prop/Statement/>.
+@prefix Subject_Types: <https://echolot.eu/standard_model/prop/Subject_Types/>.
+@prefix Techniques: <https://echolot.eu/standard_model/prop/Techniques/>.
+@prefix Timespan: <https://echolot.eu/standard_model/prop/Timespan/>.
+@prefix Types_Depicted: <https://echolot.eu/standard_model/prop/Types_Depicted/>.
+@prefix Destruction: <https://echolot.eu/standard_model/prop/Destruction/>.
+@prefix Digital_Reference_Type: <https://echolot.eu/standard_model/prop/Digital_Reference_Type/>.
+@prefix Digital_Reference: <https://echolot.eu/standard_model/prop/Digital_Reference/>.
+@prefix Digital_Types: <https://echolot.eu/standard_model/prop/Digital_Types/>.
+@prefix Dimension_Type: <https://echolot.eu/standard_model/prop/Dimension_Type/>.
+@prefix Acquisition_Types: <https://echolot.eu/standard_model/prop/Acquisition_Types/>.
+@prefix Acquisition: <https://echolot.eu/standard_model/prop/Acquisition/>.
+@prefix Archival_Object_Types: <https://echolot.eu/standard_model/prop/Archival_Object_Types/>.
+@prefix Data_Assignment: <https://echolot.eu/standard_model/prop/Data_Assignment/>.
+@prefix Dating_Status: <https://echolot.eu/standard_model/prop/Dating_Status/>.
+@prefix Digital_CHO_Types: <https://echolot.eu/standard_model/prop/Digital_CHO_Types/>.
+@prefix Digital_CHO: <https://echolot.eu/standard_model/prop/Digital_CHO/>.
+@prefix Digital_Service_Types: <https://echolot.eu/standard_model/prop/Digital_Service_Types/>.
+@prefix Digital_Service: <https://echolot.eu/standard_model/prop/Digital_Service/>.
+@prefix Inscription_Position_Types: <https://echolot.eu/standard_model/prop/Inscription_Position_Types/>.
+@prefix Inscription_Types: <https://echolot.eu/standard_model/prop/Inscription_Types/>.
+@prefix Inscription: <https://echolot.eu/standard_model/prop/Inscription/>.
+@prefix Modification: <https://echolot.eu/standard_model/prop/Modification/>.
+@prefix Object_Types: <https://echolot.eu/standard_model/prop/Object_Types/>.
+@prefix Ownership_Context_Types: <https://echolot.eu/standard_model/prop/Ownership_Context_Types/>.
+@prefix Ownership_Status: <https://echolot.eu/standard_model/prop/Ownership_Status/>.
+@prefix Period: <https://echolot.eu/standard_model/prop/Period/>.
+@prefix Physical_Locative_Status: <https://echolot.eu/standard_model/prop/Physical_Locative_Status/>.
+@prefix Provenance_Types: <https://echolot.eu/standard_model/prop/Provenance_Types/>.
+@prefix Provenance: <https://echolot.eu/standard_model/prop/Provenance/>.
+@prefix Reconstruction: <https://echolot.eu/standard_model/prop/Reconstruction/>.
+@prefix Set: <https://echolot.eu/standard_model/prop/Set/>.
+@prefix Similarity_Status: <https://echolot.eu/standard_model/prop/Similarity_Status/>.
+@prefix Site_Relation: <https://echolot.eu/standard_model/prop/Site_Relation/>.
+@prefix Site_Types: <https://echolot.eu/standard_model/prop/Site_Types/>.
+@prefix Site: <https://echolot.eu/standard_model/prop/Site/>.
+@prefix Social_Relation_Status: <https://echolot.eu/standard_model/prop/Social_Relation_Status/>.
+@prefix Text_Carried_Types: <https://echolot.eu/standard_model/prop/Text_Carried_Types/>.
+@prefix Text_Carried: <https://echolot.eu/standard_model/prop/Text_Carried/>.
+@prefix Transfer_of_Custody: <https://echolot.eu/standard_model/prop/Transfer_of_Custody/>.
+@prefix Archival_Object: <https://echolot.eu/standard_model/prop/Archival_Object/>.
+@prefix Ascribed_Classification_Types: <https://echolot.eu/standard_model/prop/Ascribed_Classification_Types/>.
+@prefix Classification_Status_Type: <https://echolot.eu/standard_model/prop/Classification_Status_Type/>.
+@prefix Classification_Status: <https://echolot.eu/standard_model/prop/Classification_Status/>.
+@prefix Data_Assignment_Types: <https://echolot.eu/standard_model/prop/Data_Assignment_Types/>.
+@prefix Residential_Status: <https://echolot.eu/standard_model/prop/Residential_Status/>.
+@prefix Condition_State: <https://echolot.eu/standard_model/prop/Condition_State/>.
+@prefix Curation: <https://echolot.eu/standard_model/prop/Curation/>.
+@prefix Digital_Creation: <https://echolot.eu/standard_model/prop/Digital_Creation/>.
+@prefix Evental_Locative_Status: <https://echolot.eu/standard_model/prop/Evental_Locative_Status/>.
+@prefix Exercise_of_Role: <https://echolot.eu/standard_model/prop/Exercise_of_Role/>.
+@prefix Link: <https://echolot.eu/standard_model/prop/Link/>.
+@prefix Representation: <https://echolot.eu/standard_model/prop/Representation/>.
+@prefix Spatial_Reference: <https://echolot.eu/standard_model/prop/Spatial_Reference/>.
+@prefix Site_Stratigraphic_Relation_Type: <https://echolot.eu/standard_model/prop/Site_Stratigraphic_Relation_Type/>.
+@prefix Site_Physical_Relation_Type: <https://echolot.eu/standard_model/prop/Site_Physical_Relation_Type/>.
+@prefix Referential_Status: <https://echolot.eu/standard_model/prop/Referential_Status/>.
+@prefix Set_Types: <https://echolot.eu/standard_model/prop/Set_Types/>.
+@prefix Period_Types: <https://echolot.eu/standard_model/prop/Period_Types/>.
+@prefix Inventory_Event: <https://echolot.eu/standard_model/prop/Inventory_Event/>.
+
+<https://echolot.eu/standard_model/schema/> a owl:Ontology;
+    rdfs:label "NeoWiki Demo";
+    owl:versionInfo "2026-12-16T09:16:36Z";
+    dcterms:modified "2026-12-16T09:16:36Z"^^xsd:dateTime.
+neo-schema:Person a rdfs:Class;
+    rdfs:label "Person";
+    rdfs:comment "An individual human person, alive or dead - artists, creators, staff, researchers.\n"@en.
+Person:has_name a rdf:Property;
+    rdfs:label "Names"@en;
+    rdfs:comment "Link to the reified Name collection."@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range neo-schema:Name.
+Person:has_identifier a rdf:Property;
+    rdfs:label "Identifiers"@en;
+    rdfs:comment "Link to the reified Identifier collection."@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range neo-schema:Identifier.
+Person:has_contact_point a rdf:Property;
+    rdfs:label "Contact Points"@en;
+    rdfs:comment "Link to the reified Contact Point collection."@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range neo-schema:Contact_Point.
+Person:is_equivalent_to a rdf:Property;
+    rdfs:label "Equivalent Entity Record(s)"@en;
+    rdfs:comment "This field is used to document a URI which is meant to indicate an equivalence between the documented person and a resolvable, structured reference resource that stands as a document for this self same entity."@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range rdfs:Resource.
+Person:has_classification_status a rdf:Property;
+    rdfs:label "Classification Status"@en;
+    rdfs:comment "Link to the reified Classification Status collection."@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range neo-schema:Classification_Status.
+Person:has_gender a rdf:Property;
+    rdfs:label "Genders"@en;
+    rdfs:comment "This field is used to record the gender of the documented person.\n\n"@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range neo-schema:Gender_Types.
+Person:has_nationality a rdf:Property;
+    rdfs:label "Nationalities"@en;
+    rdfs:comment "This field is used to record the nationality of the documented person.\n"@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range neo-schema:Nationality_Types.
+Person:has_ethnicity a rdf:Property;
+    rdfs:label "Ethnicities"@en;
+    rdfs:comment "This field is used to record the ethnicity of the documented person.\n\n"@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range neo-schema:Ethnicity_Types.
+Person:has_language_skill a rdf:Property;
+    rdfs:label "Language Skills"@en;
+    rdfs:comment "This field is used to record language(s) known by the documented person."@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range neo-schema:Languages.
+Person:has_area_of_interest a rdf:Property;
+    rdfs:label "Area(s) of Interest"@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range neo-schema:Subjects.
+Person:had_birth_event a rdf:Property;
+    rdfs:label "Birth"@en;
+    rdfs:comment "Link to the reified Birth collection."@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range neo-schema:Birth.
+Person:had_death_event a rdf:Property;
+    rdfs:label "Death"@en;
+    rdfs:comment "Link to the reified Death collection."@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range neo-schema:Death.
+Person:has_family_relation a rdf:Property;
+    rdfs:label "Family Relations"@en;
+    rdfs:comment "Link to the reified Family Relations collection."@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range neo-schema:Family_Relation_Status.
+Person:has_social_relation a rdf:Property;
+    rdfs:label "Social Relationships"@en;
+    rdfs:comment "Link to the reified social relations status collection."@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range neo-schema:Social_Relation_Status.
+Person:has_professional_activity a rdf:Property;
+    rdfs:label "Professional Activity(s)"@en;
+    rdfs:comment "Link to the reified professional activity collection."@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range neo-schema:Professional_Activity.
+Person:has_residential_status a rdf:Property;
+    rdfs:label "Location(s)"@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range neo-schema:Residential_Status.
+Person:is_member_of_group a rdf:Property;
+    rdfs:label "Member of Group(s)"@en;
+    rdfs:comment "This field is used to link the documented person to a broader group of which it is a member / forms a part."@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range neo-schema:Organization.
+Person:is_described_by a rdf:Property;
+    rdfs:label "Descriptions"@en;
+    rdfs:comment "Link to the reified Statement collection."@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range neo-schema:Statement.
+Person:has_representation a rdf:Property;
+    rdfs:label "Depicting Images"@en;
+    rdfs:comment "Used to record the existence of a digital image depicting the documented person."@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range neo-schema:Representation.
+Person:has_link a rdf:Property;
+    rdfs:label "Links"@en;
+    rdfs:comment "Used to identify the digital object that carries information about the documented person."@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range neo-schema:Link.
+Person:has_digital_reference a rdf:Property;
+    rdfs:label "Digital References"@en;
+    rdfs:comment "Link to the reified Digital Reference collection."@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range neo-schema:Digital_Reference.
+Person:has_source_reference a rdf:Property;
+    rdfs:label "Source References"@en;
+    rdfs:comment "This field is used to link the documented person to an instance of textual work which describes or documents it."@en;
+    rdfs:domain neo-schema:Person;
+    rdfs:range neo-schema:Referential_Status.
+neo-schema:Place a rdfs:Class;
+    rdfs:label "Place";
+    rdfs:comment "An area on the earth’s surface, independent of time or anything built there.\n"@en.
+Place:has_name a rdf:Property;
+    rdfs:label "Names"@en;
+    rdfs:comment "Link to the reified Name collection."@en;
+    rdfs:domain neo-schema:Place;
+    rdfs:range neo-schema:Name.
+Place:has_identifier a rdf:Property;
+    rdfs:label "Identifiers"@en;
+    rdfs:comment "Link to the reified Identifier collection."@en;
+    rdfs:domain neo-schema:Place;
+    rdfs:range neo-schema:Identifier.
+Place:is_equivalent_to a rdf:Property;
+    rdfs:label "Equivalent Entity Record(s)"@en;
+    rdfs:comment "This field is used to document a URI which is meant to indicate an equivalence between the documented place and a resolvable, structured reference resource that stands as a document for this self same entity."@en;
+    rdfs:domain neo-schema:Place;
+    rdfs:range rdfs:Resource.
+Place:has_type a rdf:Property;
+    rdfs:label "Place Type(s)"@en;
+    rdfs:comment "Link to the reified place Type controlled list."@en;
+    rdfs:domain neo-schema:Place;
+    rdfs:range neo-schema:Place_Types.
+Place:has_classification_status a rdf:Property;
+    rdfs:label "Classification Status"@en;
+    rdfs:comment "Link to the reified Classification Status collection."@en;
+    rdfs:domain neo-schema:Place;
+    rdfs:range neo-schema:Classification_Status.
+Place:has_spatial_reference a rdf:Property;
+    rdfs:label "Spatial Reference"@en;
+    rdfs:comment "This field is used to record coordinate data which defines the geospatial location of the documented place."@en;
+    rdfs:domain neo-schema:Place;
+    rdfs:range neo-schema:Spatial_Reference.
+Place:is_part_of a rdf:Property;
+    rdfs:label "Part of Location(s)"@en;
+    rdfs:comment "This field is used to record the broader place to which the documented place belongs as part."@en;
+    rdfs:domain neo-schema:Place;
+    rdfs:range neo-schema:Place.
+Place:is_described_by a rdf:Property;
+    rdfs:label "Descriptions"@en;
+    rdfs:comment "Link to the reified Statement collection."@en;
+    rdfs:domain neo-schema:Place;
+    rdfs:range neo-schema:Statement.
+Place:has_representation a rdf:Property;
+    rdfs:label "Depicting Images"@en;
+    rdfs:comment "Used to record the existence of a digital image depicting the documented place."@en;
+    rdfs:domain neo-schema:Place;
+    rdfs:range neo-schema:Representation.
+Place:has_link a rdf:Property;
+    rdfs:label "Links"@en;
+    rdfs:comment "Used to identify the digital object that carries information about the documented entity."@en;
+    rdfs:domain neo-schema:Place;
+    rdfs:range neo-schema:Link.
+Place:has_digital_reference a rdf:Property;
+    rdfs:label "Digital References"@en;
+    rdfs:comment "Link to the reified Digital Reference collection."@en;
+    rdfs:domain neo-schema:Place;
+    rdfs:range neo-schema:Digital_Reference.
+Place:has_source_reference a rdf:Property;
+    rdfs:label "Source References"@en;
+    rdfs:comment "This field is used to link the documented place to an instance of textual work which references it."@en;
+    rdfs:domain neo-schema:Place;
+    rdfs:range neo-schema:Referential_Status.
+neo-schema:Concept a rdfs:Class;
+    rdfs:label "Concept";
+    rdfs:comment "A term drawn from a controlled vocabulary or thesaurus."@en.
+Concept:Label a rdf:Property;
+    rdfs:label "Label";
+    rdfs:comment "Preferred label."@en;
+    rdfs:domain neo-schema:Concept;
+    rdfs:range xsd:string.
+Concept:Vocabulary a rdf:Property;
+    rdfs:label "Vocabulary";
+    rdfs:comment "Source vocabulary / thesaurus."@en;
+    rdfs:domain neo-schema:Concept;
+    rdfs:range xsd:string.
+Concept:Identifier a rdf:Property;
+    rdfs:label "Identifier";
+    rdfs:comment "Identifier within its vocabulary."@en;
+    rdfs:domain neo-schema:Concept;
+    rdfs:range xsd:string.
+Concept:URI a rdf:Property;
+    rdfs:label "URI";
+    rdfs:comment "Resolvable URI."@en;
+    rdfs:domain neo-schema:Concept;
+    rdfs:range rdfs:Resource.
+neo-schema:Subjects a rdfs:Class;
+    rdfs:label "Subjects";
+    rdfs:comment "Topical and conceptual subject headings used to describe the rest."@en.
+Subjects:has_name a rdf:Property;
+    rdfs:label "Names"@en;
+    rdfs:comment "Link to the reified Name collection."@en;
+    rdfs:domain neo-schema:Subjects;
+    rdfs:range neo-schema:Name.
+Subjects:has_identifier a rdf:Property;
+    rdfs:label "Identifiers"@en;
+    rdfs:comment "Link to the reified Identifier collection."@en;
+    rdfs:domain neo-schema:Subjects;
+    rdfs:range neo-schema:Identifier.
+Subjects:is_equivalent_to a rdf:Property;
+    rdfs:label "Equivalent Entity Record(s)"@en;
+    rdfs:comment "This field is used to document a URI which is meant to indicate an equivalence between the documented subject and a resolvable, structured reference resource that stands as a document for this self same entity."@en;
+    rdfs:domain neo-schema:Subjects;
+    rdfs:range rdfs:Resource.
+Subjects:has_metatype a rdf:Property;
+    rdfs:label "Metatype"@en;
+    rdfs:comment "Link to the reified subject Type controlled list."@en;
+    rdfs:domain neo-schema:Subjects;
+    rdfs:range neo-schema:Subject_Types.
+Subjects:has_classification_status a rdf:Property;
+    rdfs:label "Classification Status"@en;
+    rdfs:comment "Link to the reified Classification Status collection."@en;
+    rdfs:domain neo-schema:Subjects;
+    rdfs:range neo-schema:Classification_Status.
+Subjects:narrower_than a rdf:Property;
+    rdfs:label "Narrower Than"@en;
+    rdfs:comment "Used to identify a more specific term within a broader concept hierarchy."@en;
+    rdfs:domain neo-schema:Subjects;
+    rdfs:range neo-schema:Subjects.
+Subjects:has_creation_event a rdf:Property;
+    rdfs:label "Creation Event"@en;
+    rdfs:domain neo-schema:Subjects;
+    rdfs:range neo-schema:Creation.
+Subjects:is_described_by a rdf:Property;
+    rdfs:label "Descriptions"@en;
+    rdfs:domain neo-schema:Subjects;
+    rdfs:range neo-schema:Statement.
+Subjects:has_representation a rdf:Property;
+    rdfs:label "Depicting Images"@en;
+    rdfs:domain neo-schema:Subjects;
+    rdfs:range neo-schema:Representation.
+Subjects:has_link a rdf:Property;
+    rdfs:label "Links"@en;
+    rdfs:comment "Used to identify the digital object that carries information about the documented subject."@en;
+    rdfs:domain neo-schema:Subjects;
+    rdfs:range neo-schema:Link.
+Subjects:has_digital_reference a rdf:Property;
+    rdfs:label "Digital References"@en;
+    rdfs:comment "Link to the reified Digital Reference collection."@en;
+    rdfs:domain neo-schema:Subjects;
+    rdfs:range neo-schema:Digital_Reference.
+Subjects:has_source_reference a rdf:Property;
+    rdfs:label "Source References"@en;
+    rdfs:comment "This field is used to link the documented subject to an instance of textual work which describes or documents it."@en;
+    rdfs:domain neo-schema:Subjects;
+    rdfs:range neo-schema:Referential_Status.
+neo-schema:Organization a rdfs:Class;
+    rdfs:label "Organization";
+    rdfs:comment "People who act collectively: a research team, a department, an institution.\n"@en.
+Organization:has_name a rdf:Property;
+    rdfs:label "Names"@en;
+    rdfs:comment "Link to the reified Name collection."@en;
+    rdfs:domain neo-schema:Organization;
+    rdfs:range neo-schema:Name.
+Organization:has_identifier a rdf:Property;
+    rdfs:label "Identifiers"@en;
+    rdfs:comment "Link to the reified Identifier collection."@en;
+    rdfs:domain neo-schema:Organization;
+    rdfs:range neo-schema:Identifier.
+Organization:has_contact_point a rdf:Property;
+    rdfs:label "Contact Points"@en;
+    rdfs:comment "Link to the reified Contact Point collection."@en;
+    rdfs:domain neo-schema:Organization;
+    rdfs:range neo-schema:Contact_Point.
+Organization:is_equivalent_to a rdf:Property;
+    rdfs:label "Equivalent Entity Record(s)"@en;
+    rdfs:comment "This field is used to document a URI which is meant to indicate an equivalence between the documented group and a resolvable, structured reference resource that stands as a document for this self same entity."@en;
+    rdfs:domain neo-schema:Organization;
+    rdfs:range rdfs:Resource.
+Organization:has_type a rdf:Property;
+    rdfs:label "Organization Type(s)"@en;
+    rdfs:comment "Link to the reified Group Type controlled list."@en;
+    rdfs:domain neo-schema:Organization;
+    rdfs:range neo-schema:Group_Types.
+Organization:has_classification_status a rdf:Property;
+    rdfs:label "Classification Status"@en;
+    rdfs:comment "Link to the reified Classification Status collection."@en;
+    rdfs:domain neo-schema:Organization;
+    rdfs:range neo-schema:Classification_Status.
+Organization:has_area_of_interest a rdf:Property;
+    rdfs:label "Area(s) of Interest"@en;
+    rdfs:comment "Used to identify the main subject or entity associated with the organization."@en;
+    rdfs:domain neo-schema:Organization;
+    rdfs:range neo-schema:Subjects.
+Organization:had_formation_event a rdf:Property;
+    rdfs:label "Formation"@en;
+    rdfs:comment "Link to the reified Formation collection."@en;
+    rdfs:domain neo-schema:Organization;
+    rdfs:range neo-schema:Group_Formation.
+Organization:had_dissolution_event a rdf:Property;
+    rdfs:label "Dissolution"@en;
+    rdfs:comment "Link to the reified Dissolution collection."@en;
+    rdfs:domain neo-schema:Organization;
+    rdfs:range neo-schema:Group_Dissolution.
+Organization:has_professional_activity a rdf:Property;
+    rdfs:label "Professional Activity(s)"@en;
+    rdfs:comment "Link to the reified Professional Activity collection."@en;
+    rdfs:domain neo-schema:Organization;
+    rdfs:range neo-schema:Professional_Activity.
+Organization:has_residential_status a rdf:Property;
+    rdfs:label "Location(s)"@en;
+    rdfs:comment "This field is used to link the documented group to a place at which they have been resident."@en;
+    rdfs:domain neo-schema:Organization;
+    rdfs:range neo-schema:Residential_Status.
+Organization:is_member_of_group a rdf:Property;
+    rdfs:label "Member of Group(s)"@en;
+    rdfs:comment "This field is used to link the documented group to a broader group of which it is a member / forms a part."@en;
+    rdfs:domain neo-schema:Organization;
+    rdfs:range neo-schema:Organization.
+Organization:is_described_by a rdf:Property;
+    rdfs:label "Descriptions"@en;
+    rdfs:comment "Link to the reified Statement collection."@en;
+    rdfs:domain neo-schema:Organization;
+    rdfs:range neo-schema:Statement.
+Organization:has_representation a rdf:Property;
+    rdfs:label "Depicting Images"@en;
+    rdfs:comment "Used to record the existence of a digital image depicting the documented group."@en;
+    rdfs:domain neo-schema:Organization;
+    rdfs:range neo-schema:Representation.
+Organization:has_link a rdf:Property;
+    rdfs:label "Links"@en;
+    rdfs:comment "Used to identify the digital object that carries information about the documented group."@en;
+    rdfs:domain neo-schema:Organization;
+    rdfs:range neo-schema:Link.
+Organization:has_digital_reference a rdf:Property;
+    rdfs:label "Digital References"@en;
+    rdfs:comment "Link to the reified Digital Reference collection."@en;
+    rdfs:domain neo-schema:Organization;
+    rdfs:range neo-schema:Digital_Reference.
+Organization:has_source_reference a rdf:Property;
+    rdfs:label "Source References"@en;
+    rdfs:comment "This field is used to link the documented group to an instance of textual work in which it is documented or mentioned."@en;
+    rdfs:domain neo-schema:Organization;
+    rdfs:range neo-schema:Referential_Status.
+neo-schema:Event a rdfs:Class;
+    rdfs:label "Event";
+    rdfs:comment "A planned public or social occurrence -  screenings, exhibitions, performances."@en.
+Event:has_name a rdf:Property;
+    rdfs:label "Names"@en;
+    rdfs:comment "Link to the reified Name collection."@en;
+    rdfs:domain neo-schema:Event;
+    rdfs:range neo-schema:Name.
+Event:has_identifier a rdf:Property;
+    rdfs:label "Identifiers"@en;
+    rdfs:comment "Link to the reified Identifier collection."@en;
+    rdfs:domain neo-schema:Event;
+    rdfs:range neo-schema:Identifier.
+Event:has_link a rdf:Property;
+    rdfs:label "Links"@en;
+    rdfs:comment "Link to the reified contact point collection.\n"@en;
+    rdfs:domain neo-schema:Event;
+    rdfs:range neo-schema:Link.
+Event:is_equivalent_to a rdf:Property;
+    rdfs:label "Equivalent Entity Record(s)"@en;
+    rdfs:comment "This field is used to document a URI which is meant to indicate an equivalence between the documented event and a resolvable, structured reference resource that stands as a document for this self same entity."@en;
+    rdfs:domain neo-schema:Event;
+    rdfs:range rdfs:Resource.
+Event:has_type a rdf:Property;
+    rdfs:label "Event Type(s)"@en;
+    rdfs:comment "Link to the reified Event Type controlled list."@en;
+    rdfs:domain neo-schema:Event;
+    rdfs:range neo-schema:Event_Types.
+Event:has_classification_status a rdf:Property;
+    rdfs:label "Classification Status"@en;
+    rdfs:comment "Link to the reified Classification Status collection."@en;
+    rdfs:domain neo-schema:Event;
+    rdfs:range neo-schema:Classification_Status.
+Event:used_technique a rdf:Property;
+    rdfs:label "Technique(s)"@en;
+    rdfs:comment "This field is used to indicate a kind of technique used in the execution of the documented event.\n\n"@en;
+    rdfs:domain neo-schema:Event;
+    rdfs:range neo-schema:Techniques.
+Event:has_timespan a rdf:Property;
+    rdfs:label "Timespan"@en;
+    rdfs:comment "Link to the reified Event Timespan collection."@en;
+    rdfs:domain neo-schema:Event;
+    rdfs:range neo-schema:Timespan.
+Event:has_evental_locative_status a rdf:Property;
+    rdfs:label "Location(s)"@en;
+    rdfs:comment "This field is used to link the documented event to an instance of place at which it occurred."@en;
+    rdfs:domain neo-schema:Event;
+    rdfs:range neo-schema:Evental_Locative_Status.
+Event:took_place_on_site a rdf:Property;
+    rdfs:label "Site(s)"@en;
+    rdfs:domain neo-schema:Event;
+    rdfs:range neo-schema:Site.
+Event:occurred_during a rdf:Property;
+    rdfs:label "Period(s)"@en;
+    rdfs:comment "Links to the Period model to record the period during which a status or relationship is valid."@en;
+    rdfs:domain neo-schema:Event;
+    rdfs:range neo-schema:Period.
+Event:has_actor_in_role a rdf:Property;
+    rdfs:label "Participant(s)"@en;
+    rdfs:comment "This field is used to link the documented event to an actor that plays a typified role in that activity."@en;
+    rdfs:domain neo-schema:Event;
+    rdfs:range neo-schema:Exercise_of_Role.
+Event:has_counterpart a rdf:Property;
+    rdfs:label "Vaguely Related Event(s)"@en;
+    rdfs:domain neo-schema:Event;
+    rdfs:range neo-schema:Similarity_Status.
+Event:used_object a rdf:Property;
+    rdfs:label "Used Object(s)"@en;
+    rdfs:comment "Identifies the human-made objects that were used during an activity or event."@en;
+    rdfs:domain neo-schema:Event.
+Event:is_part_of a rdf:Property;
+    rdfs:label "Part of Event(s)"@en;
+    rdfs:comment "This field is used to link the documented event to the broader activity of which it forms a part."@en;
+    rdfs:domain neo-schema:Event;
+    rdfs:range neo-schema:Event.
+Event:is_described_by a rdf:Property;
+    rdfs:label "Descriptions"@en;
+    rdfs:comment "Link to the reified Statement collection."@en;
+    rdfs:domain neo-schema:Event;
+    rdfs:range neo-schema:Statement.
+Event:has_representation a rdf:Property;
+    rdfs:label "Depicting Images"@en;
+    rdfs:comment "Used to record the existence of a digital image depicting the documented event."@en;
+    rdfs:domain neo-schema:Event;
+    rdfs:range neo-schema:Representation.
+Event:has_source_reference a rdf:Property;
+    rdfs:label "Source References"@en;
+    rdfs:comment "This field is used to link the documented event to an instance of textual work which describes or documents it."@en;
+    rdfs:domain neo-schema:Event;
+    rdfs:range neo-schema:Referential_Status.
+Event:has_digital_reference a rdf:Property;
+    rdfs:label "Digital References"@en;
+    rdfs:comment "Link to the reified Digital Reference collection."@en;
+    rdfs:domain neo-schema:Event;
+    rdfs:range neo-schema:Digital_Reference.
+neo-schema:Cultural_Heritage_Object a rdfs:Class;
+    rdfs:label "Cultural Heritage Object";
+    rdfs:comment "A physical object: works of art, the tools that made them, instruments that measure them."@en.
+Cultural_Heritage_Object:has_name a rdf:Property;
+    rdfs:label "Names"@en;
+    rdfs:comment "Link to the reified Name collection."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Name.
+Cultural_Heritage_Object:has_identifier a rdf:Property;
+    rdfs:label "Identifiers"@en;
+    rdfs:comment "Link to the reified Identifier collection."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Identifier.
+Cultural_Heritage_Object:is_equivalent_to a rdf:Property;
+    rdfs:label "Equivalent Entity Record(s)"@en;
+    rdfs:comment "This field is used to document a URI which is meant to indicate an equivalence between the documented cultural heritage object and a resolvable, structured reference resource that stands as a document for this self same entity."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range rdfs:Resource.
+Cultural_Heritage_Object:has_type a rdf:Property;
+    rdfs:label "Cultural Heritage Object Type(s)"@en;
+    rdfs:comment "Link to the reified Cultural Heritage Object Types controlled list."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Object_Types.
+Cultural_Heritage_Object:has_classification_status a rdf:Property;
+    rdfs:label "Classification Status"@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Classification_Status.
+Cultural_Heritage_Object:has_counterpart a rdf:Property;
+    rdfs:label "Counterpart(s)"@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Similarity_Status.
+Cultural_Heritage_Object:has_production_event a rdf:Property;
+    rdfs:label "Production"@en;
+    rdfs:comment "Link to the reified Production collection."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Production.
+Cultural_Heritage_Object:has_destruction_event a rdf:Property;
+    rdfs:label "Destruction"@en;
+    rdfs:comment "Link to the reified Destruction collection."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Destruction.
+Cultural_Heritage_Object:has_dimension a rdf:Property;
+    rdfs:label "Dimension(s)"@en;
+    rdfs:comment "Link to the reified Dimension collection."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Dimension.
+Cultural_Heritage_Object:has_material a rdf:Property;
+    rdfs:label "Material(s)"@en;
+    rdfs:comment "This field is used to record the material of which the documented cultural heritage object consists."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Material_Types.
+Cultural_Heritage_Object:has_ownership_status a rdf:Property;
+    rdfs:label "Ownership Status"@en;
+    rdfs:comment "Links to the Ownership Status collection to document an actor's ownership of an object and its contextual and temporal validity."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Ownership_Status.
+Cultural_Heritage_Object:has_custodial_status a rdf:Property;
+    rdfs:label "Custodial Status"@en;
+    rdfs:comment "This field is used to link the documented cultural heritage object with an instance of person or group that is its present custodian."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Custodial_Status.
+Cultural_Heritage_Object:has_condition_state a rdf:Property;
+    rdfs:label "Condition State(s)"@en;
+    rdfs:comment "This field is used to indicate a condition state type that has been attributed to the documented cultural heritage object."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Condition_State.
+Cultural_Heritage_Object:has_modification_event a rdf:Property;
+    rdfs:label "Modification"@en;
+    rdfs:comment "Link to the reified Modification collection."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Modification.
+Cultural_Heritage_Object:has_curation_activity a rdf:Property;
+    rdfs:label "Curation Activity(s)"@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Curation.
+Cultural_Heritage_Object:has_inventory_event a rdf:Property;
+    rdfs:label "Inventory Event(s)"@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Inventory_Event.
+Cultural_Heritage_Object:has_physical_locative_status a rdf:Property;
+    rdfs:label "Permanent Location"@en;
+    rdfs:comment "This field is used to link the documented cultural heritage object with the instance of place that stands as its permanent location."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Physical_Locative_Status.
+Cultural_Heritage_Object:is_part_of a rdf:Property;
+    rdfs:label "Part of Object(s)"@en;
+    rdfs:comment "This field is used to link the documented instance of cultural heritage object to another instance of physical thing of which it forms a part."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Cultural_Heritage_Object.
+Cultural_Heritage_Object:is_member_of_set a rdf:Property;
+    rdfs:label "Member of Set(s)"@en;
+    rdfs:comment "Identifies the curated holding or collection that includes the documented cultural heritage object as part of its composition."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Set.
+Cultural_Heritage_Object:carries_text a rdf:Property;
+    rdfs:label "Physical Carrier of Bibliographic Resource"@en;
+    rdfs:comment "This field is used to link the documented cultural heritage object to an instance of textual object which it carries."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range xsd:string.
+Cultural_Heritage_Object:has_inscription a rdf:Property;
+    rdfs:label "Text(s) Carried"@en;
+    rdfs:comment "Link to the reified Inscription collection."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Inscription.
+Cultural_Heritage_Object:carries_visual_item a rdf:Property;
+    rdfs:label "Representations"@en;
+    rdfs:comment "Used to record the entity represented or depicted in the documented cultural heritage."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Representation.
+Cultural_Heritage_Object:is_described_by a rdf:Property;
+    rdfs:label "Descriptions"@en;
+    rdfs:comment "Link to the reified Statement collection."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Statement.
+Cultural_Heritage_Object:has_right a rdf:Property;
+    rdfs:label "Rights"@en;
+    rdfs:comment "Link to the reified Rights collection."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Rights.
+Cultural_Heritage_Object:has_representation a rdf:Property;
+    rdfs:label "Depicting Images"@en;
+    rdfs:comment "Used to record the existence of a digital image depicting the documented cultural heritage object."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Representation.
+Cultural_Heritage_Object:has_link a rdf:Property;
+    rdfs:label "Links"@en;
+    rdfs:comment "Used to identify the digital object that carries information about the documented cultural heritage object."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Link.
+Cultural_Heritage_Object:has_digital_reference a rdf:Property;
+    rdfs:label "Digital References"@en;
+    rdfs:comment "Link to the reified Digital Reference collection."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Digital_Reference.
+Cultural_Heritage_Object:has_source_reference a rdf:Property;
+    rdfs:label "Source References"@en;
+    rdfs:comment "This field is used to link the documented cultural heritage object to an instance of textual work which describes or documents it."@en;
+    rdfs:domain neo-schema:Cultural_Heritage_Object;
+    rdfs:range neo-schema:Referential_Status.
+neo-schema:Bibliographic_Record a rdfs:Class;
+    rdfs:label "Bibliographic Record";
+    rdfs:comment "A text-based work carried by physical or digital objects - reports, articles, catalogues."@en.
+Bibliographic_Record:has_name a rdf:Property;
+    rdfs:label "Names"@en;
+    rdfs:comment "Link to the reified Name collection."@en;
+    rdfs:domain neo-schema:Bibliographic_Record;
+    rdfs:range neo-schema:Name.
+Bibliographic_Record:has_identifier a rdf:Property;
+    rdfs:label "Identifiers"@en;
+    rdfs:comment "Link to the reified Identifier collection."@en;
+    rdfs:domain neo-schema:Bibliographic_Record;
+    rdfs:range neo-schema:Identifier.
+Bibliographic_Record:is_equivalent_to a rdf:Property;
+    rdfs:label "Equivalent Entity Record(s)"@en;
+    rdfs:comment "This field is used to document a URI which is meant to indicate an equivalence between the documented textual work and a resolvable, structured reference resource that stands as a document for this self same entity."@en;
+    rdfs:domain neo-schema:Bibliographic_Record;
+    rdfs:range rdfs:Resource.
+Bibliographic_Record:has_type a rdf:Property;
+    rdfs:label "Document Type(s)"@en;
+    rdfs:comment "Link to the reified Type collection."@en;
+    rdfs:domain neo-schema:Bibliographic_Record;
+    rdfs:range neo-schema:Document_Types.
+Bibliographic_Record:has_classification_status a rdf:Property;
+    rdfs:label "Classification Status"@en;
+    rdfs:comment "Link to the reified Classification Status collection."@en;
+    rdfs:domain neo-schema:Bibliographic_Record;
+    rdfs:range neo-schema:Classification_Status.
+Bibliographic_Record:has_text_content a rdf:Property;
+    rdfs:label "Text Content"@en;
+    rdfs:domain neo-schema:Bibliographic_Record;
+    rdfs:range xsd:string.
+Bibliographic_Record:has_format a rdf:Property;
+    rdfs:label "Format(s)"@en;
+    rdfs:comment "This field is used to indicate the format of a textual work."@en;
+    rdfs:domain neo-schema:Bibliographic_Record;
+    rdfs:range xsd:string.
+Bibliographic_Record:has_language a rdf:Property;
+    rdfs:label "Language(s)"@en;
+    rdfs:comment "This field is used to link the documented textual work to the language in which it is expressed."@en;
+    rdfs:domain neo-schema:Bibliographic_Record;
+    rdfs:range neo-schema:Languages.
+Bibliographic_Record:is_translation_of a rdf:Property;
+    rdfs:label "Translation Of"@en;
+    rdfs:domain neo-schema:Bibliographic_Record;
+    rdfs:range neo-schema:Bibliographic_Record.
+Bibliographic_Record:has_dimension a rdf:Property;
+    rdfs:label "Dimension(s)"@en;
+    rdfs:comment "Link to the reified Dimension collection."@en;
+    rdfs:domain neo-schema:Bibliographic_Record;
+    rdfs:range neo-schema:Dimension.
+Bibliographic_Record:has_creation_event a rdf:Property;
+    rdfs:label "Creation Event"@en;
+    rdfs:comment "Link to the reified Creation collection."@en;
+    rdfs:domain neo-schema:Bibliographic_Record;
+    rdfs:range neo-schema:Creation.
+Bibliographic_Record:has_publication_event a rdf:Property;
+    rdfs:label "Publication"@en;
+    rdfs:comment "Link to the reified Publication collection."@en;
+    rdfs:domain neo-schema:Bibliographic_Record;
+    rdfs:range neo-schema:Publication.
+Bibliographic_Record:is_part_of a rdf:Property;
+    rdfs:label "Part of Bibliographic Resource"@en;
+    rdfs:comment "This field is used to link the documented textual work to another instance of textual work of which it is a part."@en;
+    rdfs:domain neo-schema:Bibliographic_Record;
+    rdfs:range neo-schema:Bibliographic_Record.
+Bibliographic_Record:has_subject a rdf:Property;
+    rdfs:label "Subject(s)"@en;
+    rdfs:comment "This field is used to link the documented information object to the subject it is about."@en;
+    rdfs:domain neo-schema:Bibliographic_Record;
+    rdfs:range neo-schema:Subjects.
+Bibliographic_Record:has_real_world_subject a rdf:Property;
+    rdfs:label "Real World Subject(s)"@en;
+    rdfs:domain neo-schema:Bibliographic_Record.
+Bibliographic_Record:is_described_by a rdf:Property;
+    rdfs:label "Descriptions"@en;
+    rdfs:comment "Link to the reified Statement collection."@en;
+    rdfs:domain neo-schema:Bibliographic_Record;
+    rdfs:range neo-schema:Statement.
+Bibliographic_Record:has_right a rdf:Property;
+    rdfs:label "Rights"@en;
+    rdfs:comment "Link to the reified Rights collection."@en;
+    rdfs:domain neo-schema:Bibliographic_Record;
+    rdfs:range neo-schema:Rights.
+Bibliographic_Record:has_representation a rdf:Property;
+    rdfs:label "Depicting Images"@en;
+    rdfs:comment "This field  is used to record the existence of an image which depicts the documented textual work."@en;
+    rdfs:domain neo-schema:Bibliographic_Record;
+    rdfs:range neo-schema:Representation.
+Bibliographic_Record:has_link a rdf:Property;
+    rdfs:label "Links"@en;
+    rdfs:domain neo-schema:Bibliographic_Record;
+    rdfs:range neo-schema:Link.
+Bibliographic_Record:has_digital_reference a rdf:Property;
+    rdfs:label "Digital References"@en;
+    rdfs:comment "Link to the reified Digital Reference collection."@en;
+    rdfs:domain neo-schema:Bibliographic_Record;
+    rdfs:range neo-schema:Digital_Reference.
+Bibliographic_Record:has_source_reference a rdf:Property;
+    rdfs:label "Source References"@en;
+    rdfs:comment "This field is used to link the documented object to an instance of textual work which describes or documents it."@en;
+    rdfs:domain neo-schema:Bibliographic_Record;
+    rdfs:range neo-schema:Referential_Status.
+neo-schema:Abstract_Work a rdfs:Class;
+    rdfs:label "Abstract Work";
+    rdfs:comment "A conceptual or intellectual work that exists independently of a particular physical or digital carrier. "@en.
+Abstract_Work:has_name a rdf:Property;
+    rdfs:label "Names"@en;
+    rdfs:comment "Link to the reified Name collection."@en;
+    rdfs:domain neo-schema:Abstract_Work;
+    rdfs:range neo-schema:Name.
+Abstract_Work:has_identifier a rdf:Property;
+    rdfs:label "Identifiers"@en;
+    rdfs:comment "Link to the reified Identifier collection."@en;
+    rdfs:domain neo-schema:Abstract_Work;
+    rdfs:range neo-schema:Identifier.
+Abstract_Work:is_equivalent_to a rdf:Property;
+    rdfs:label "Equivalent Entity Record(s)"@en;
+    rdfs:comment "This field is used to document a URI which is meant to indicate an equivalence between the documented abstract work and a resolvable, structured reference resource that stands as a document for this self same entity."@en;
+    rdfs:domain neo-schema:Abstract_Work;
+    rdfs:range rdfs:Resource.
+Abstract_Work:has_type a rdf:Property;
+    rdfs:label "Abstract Work Type(s)"@en;
+    rdfs:comment "Link to the reified Abstract Work Type controlled list."@en;
+    rdfs:domain neo-schema:Abstract_Work;
+    rdfs:range neo-schema:Abstract_Work_Types.
+Abstract_Work:has_classification_status a rdf:Property;
+    rdfs:label "Classification Status"@en;
+    rdfs:comment "Link to the reified Classification Status collection."@en;
+    rdfs:domain neo-schema:Abstract_Work;
+    rdfs:range neo-schema:Classification_Status.
+Abstract_Work:has_dimension a rdf:Property;
+    rdfs:label "Dimension(s)"@en;
+    rdfs:comment "Link to the reified Dimension collection."@en;
+    rdfs:domain neo-schema:Abstract_Work;
+    rdfs:range neo-schema:Dimension.
+Abstract_Work:has_creation_event a rdf:Property;
+    rdfs:label "Creation Event"@en;
+    rdfs:comment "Link to the reified Creation collection."@en;
+    rdfs:domain neo-schema:Abstract_Work;
+    rdfs:range neo-schema:Creation.
+Abstract_Work:has_inventory_event a rdf:Property;
+    rdfs:label "Inventory Event(s)"@en;
+    rdfs:domain neo-schema:Abstract_Work;
+    rdfs:range neo-schema:Inventory_Event.
+Abstract_Work:has_link a rdf:Property;
+    rdfs:label "Links"@en;
+    rdfs:comment "Used to identify the digital object that carries information about the documented abstract work.\n"@en;
+    rdfs:domain neo-schema:Abstract_Work;
+    rdfs:range neo-schema:Link.
+Abstract_Work:has_real_world_subject a rdf:Property;
+    rdfs:label "Real World Subject(s)"@en;
+    rdfs:comment "This field is used to link the documented abstract work to the entity it is about."@en;
+    rdfs:domain neo-schema:Abstract_Work.
+Abstract_Work:has_subject a rdf:Property;
+    rdfs:label "Subject(s)"@en;
+    rdfs:comment "This field is used to link the documented abstract work to the subject it is about."@en;
+    rdfs:domain neo-schema:Abstract_Work;
+    rdfs:range neo-schema:Subjects.
+Abstract_Work:is_described_by a rdf:Property;
+    rdfs:label "Descriptions"@en;
+    rdfs:comment "Link to the reified Statement collection."@en;
+    rdfs:domain neo-schema:Abstract_Work;
+    rdfs:range neo-schema:Statement.
+Abstract_Work:has_right a rdf:Property;
+    rdfs:label "Rights"@en;
+    rdfs:domain neo-schema:Abstract_Work;
+    rdfs:range neo-schema:Rights.
+Abstract_Work:has_representation a rdf:Property;
+    rdfs:label "Depicting Images"@en;
+    rdfs:comment "Used to record the existence of a digital image depicting the documented abstract work."@en;
+    rdfs:domain neo-schema:Abstract_Work;
+    rdfs:range neo-schema:Representation.
+Abstract_Work:has_digital_reference a rdf:Property;
+    rdfs:label "Digital References"@en;
+    rdfs:comment "Link to the reified Digital Reference collection."@en;
+    rdfs:domain neo-schema:Abstract_Work;
+    rdfs:range neo-schema:Digital_Reference.
+Abstract_Work:has_source_reference a rdf:Property;
+    rdfs:label "Source References"@en;
+    rdfs:comment "This field is used to link the documented abstract work to an instance of textual work which describes or documents it."@en;
+    rdfs:domain neo-schema:Abstract_Work;
+    rdfs:range neo-schema:Referential_Status.
+Abstract_Work:has_ownership_status a rdf:Property;
+    rdfs:label "Ownership"@en;
+    rdfs:domain neo-schema:Abstract_Work;
+    rdfs:range neo-schema:Ownership_Status.
+neo-schema:Digital_Media a rdfs:Class;
+    rdfs:label "Digital Media";
+    rdfs:comment "Any digital resource output by a single process: images, documents, video, audio, data.\n"@en.
+Digital_Media:has_name a rdf:Property;
+    rdfs:label "Names"@en;
+    rdfs:comment "Link to the reified Name collection."@en;
+    rdfs:domain neo-schema:Digital_Media;
+    rdfs:range neo-schema:Name.
+Digital_Media:has_identifier a rdf:Property;
+    rdfs:label "Identifiers"@en;
+    rdfs:comment "Link to the reified Identifier collection."@en;
+    rdfs:domain neo-schema:Digital_Media;
+    rdfs:range neo-schema:Identifier.
+Digital_Media:is_equivalent_to a rdf:Property;
+    rdfs:label "Equivalent Entity Record(s)"@en;
+    rdfs:comment "This field is used to document a URI which is meant to indicate an equivalence between the documented digital object and a resolvable, structured reference resource that stands as a document for this self same entity."@en;
+    rdfs:domain neo-schema:Digital_Media;
+    rdfs:range rdfs:Resource.
+Digital_Media:has_access_point a rdf:Property;
+    rdfs:label "Access Point(s)"@en;
+    rdfs:comment "This field is used to indicate a URL at which a digital object acn be found."@en;
+    rdfs:domain neo-schema:Digital_Media;
+    rdfs:range neo-schema:Link.
+Digital_Media:has_type a rdf:Property;
+    rdfs:label "Digital Media Type(s)"@en;
+    rdfs:comment "Link to the reified digital object type controlled list."@en;
+    rdfs:domain neo-schema:Digital_Media;
+    rdfs:range neo-schema:Digital_Types.
+Digital_Media:has_classification_status a rdf:Property;
+    rdfs:label "Classification Status"@en;
+    rdfs:comment "Link to the reified Classification Status collection."@en;
+    rdfs:domain neo-schema:Digital_Media;
+    rdfs:range neo-schema:Classification_Status.
+Digital_Media:has_format a rdf:Property;
+    rdfs:label "Format(s)"@en;
+    rdfs:comment "This field is used to indicate the format of a digital object."@en;
+    rdfs:domain neo-schema:Digital_Media;
+    rdfs:range xsd:string.
+Digital_Media:has_dimension a rdf:Property;
+    rdfs:label "Dimension(s)"@en;
+    rdfs:comment "Link to the reified Dimension collection."@en;
+    rdfs:domain neo-schema:Digital_Media;
+    rdfs:range neo-schema:Dimension.
+Digital_Media:has_digital_creation_event a rdf:Property;
+    rdfs:label "Creation Event"@en;
+    rdfs:comment "Link to the reified Creation collection."@en;
+    rdfs:domain neo-schema:Digital_Media;
+    rdfs:range neo-schema:Digital_Creation.
+Digital_Media:has_curation_activity a rdf:Property;
+    rdfs:label "Curation Activity(s)"@en;
+    rdfs:domain neo-schema:Digital_Media;
+    rdfs:range neo-schema:Curation.
+Digital_Media:has_digital_service a rdf:Property;
+    rdfs:label "Digital Service(s)"@en;
+    rdfs:comment "This field is used to indicate access points which a digital service provides for a digital object that it serves."@en;
+    rdfs:domain neo-schema:Digital_Media;
+    rdfs:range neo-schema:Digital_Service.
+Digital_Media:is_part_of a rdf:Property;
+    rdfs:label "Part of Digital Media"@en;
+    rdfs:comment "This field is used to link the documented digital object to another digital object of which it forms a part."@en;
+    rdfs:domain neo-schema:Digital_Media;
+    rdfs:range neo-schema:Digital_Media.
+Digital_Media:is_described_by a rdf:Property;
+    rdfs:label "Descriptions"@en;
+    rdfs:comment "Link to the reified Statement collection."@en;
+    rdfs:domain neo-schema:Digital_Media;
+    rdfs:range neo-schema:Statement.
+Digital_Media:has_right a rdf:Property;
+    rdfs:label "Rights"@en;
+    rdfs:comment "Link to the reified Rights collection."@en;
+    rdfs:domain neo-schema:Digital_Media;
+    rdfs:range neo-schema:Rights.
+Digital_Media:has_representation a rdf:Property;
+    rdfs:label "Depicting Images"@en;
+    rdfs:comment "Used to record the existence of a digital image depicting the documented digital object ."@en;
+    rdfs:domain neo-schema:Digital_Media;
+    rdfs:range neo-schema:Representation.
+Digital_Media:has_source_reference a rdf:Property;
+    rdfs:label "Source References"@en;
+    rdfs:comment "This field is used to link the documented digital object to an instance of textual work which describes or documents it."@en;
+    rdfs:domain neo-schema:Digital_Media;
+    rdfs:range neo-schema:Referential_Status.
+neo-schema:Software a rdfs:Class;
+    rdfs:label "Software";
+    rdfs:comment "Volatile and persistent software as a heritage object.\n"@en.
+Software:has_name a rdf:Property;
+    rdfs:label "Names"@en;
+    rdfs:comment "Link to the reified Name collection."@en;
+    rdfs:domain neo-schema:Software;
+    rdfs:range neo-schema:Name.
+Software:has_identifier a rdf:Property;
+    rdfs:label "Identifiers"@en;
+    rdfs:comment "Link to the reified Identifier collection."@en;
+    rdfs:domain neo-schema:Software;
+    rdfs:range neo-schema:Identifier.
+Software:is_equivalent_to a rdf:Property;
+    rdfs:label "Equivalent Entity Record(s)"@en;
+    rdfs:domain neo-schema:Software;
+    rdfs:range rdfs:Resource.
+Software:has_type a rdf:Property;
+    rdfs:label "Software Type(s)"@en;
+    rdfs:comment "Link to the reified software Type controlled list."@en;
+    rdfs:domain neo-schema:Software;
+    rdfs:range neo-schema:Software_Types.
+Software:has_classification_status a rdf:Property;
+    rdfs:label "Classification Status"@en;
+    rdfs:comment "Link to the reified Classification Status collection."@en;
+    rdfs:domain neo-schema:Software;
+    rdfs:range neo-schema:Classification_Status.
+Software:has_dimension a rdf:Property;
+    rdfs:label "Dimension(s)"@en;
+    rdfs:comment "Link to the reified Dimension collection."@en;
+    rdfs:domain neo-schema:Software;
+    rdfs:range neo-schema:Dimension.
+Software:has_access_point a rdf:Property;
+    rdfs:label "Access Point(s)"@en;
+    rdfs:comment "This field is used to indicate a URL at which a digital resource can be found."@en;
+    rdfs:domain neo-schema:Software;
+    rdfs:range neo-schema:Link.
+Software:is_described_by a rdf:Property;
+    rdfs:label "Descriptions"@en;
+    rdfs:comment "Link to the reified Statement collection."@en;
+    rdfs:domain neo-schema:Software;
+    rdfs:range neo-schema:Statement.
+Software:has_right a rdf:Property;
+    rdfs:label "Rights"@en;
+    rdfs:comment "Link to the reified Right collection."@en;
+    rdfs:domain neo-schema:Software;
+    rdfs:range neo-schema:Rights.
+Software:has_digital_reference a rdf:Property;
+    rdfs:label "Digital References"@en;
+    rdfs:comment "Link to the reified Digital Reference collection."@en;
+    rdfs:domain neo-schema:Software;
+    rdfs:range neo-schema:Digital_Reference.
+Software:has_source_reference a rdf:Property;
+    rdfs:label "Source References"@en;
+    rdfs:comment "This field is used to link the documented software to an instance of textual work in which it is documented or mentioned."@en;
+    rdfs:domain neo-schema:Software;
+    rdfs:range neo-schema:Referential_Status.
+Software:has_creation_event a rdf:Property;
+    rdfs:label "Creation Event"@en;
+    rdfs:domain neo-schema:Software;
+    rdfs:range neo-schema:Creation.
+Software:has_format a rdf:Property;
+    rdfs:label "Format(s)"@en;
+    rdfs:comment "Link to the Software Types controlled list, used to indicate the format of the software."@en;
+    rdfs:domain neo-schema:Software;
+    rdfs:range neo-schema:Software_Types.
+neo-schema:Description a rdfs:Class;
+    rdfs:label "Description";
+    rdfs:comment "Reified 'Description' collection (WP2.3): a group of related fields modelled as its own Subject."@en.
+Description:Software_Description a rdf:Property;
+    rdfs:label "Software Description";
+    rdfs:comment "This field is used to record the string value of the description describing the documented software."@en;
+    rdfs:domain neo-schema:Description;
+    rdfs:range xsd:string.
+Description:Description_Type a rdf:Property;
+    rdfs:label "Description Type";
+    rdfs:comment "This field is used to record the formal type of the description used to describe the documented software."@en;
+    rdfs:domain neo-schema:Description;
+    rdfs:range xsd:string.
+neo-schema:Ethnicity a rdfs:Class;
+    rdfs:label "Ethnicity";
+    rdfs:comment "Reified 'Ethnicity' collection (WP2.3): a group of related fields modelled as its own Subject."@en.
+Ethnicity:Ethnicity a rdf:Property;
+    rdfs:label "Ethnicity";
+    rdfs:comment "This field is used to record the ethnicity of the documented person."@en;
+    rdfs:domain neo-schema:Ethnicity;
+    rdfs:range xsd:string.
+Ethnicity:Ethnicity_Metatype a rdf:Property;
+    rdfs:label "Ethnicity Metatype";
+    rdfs:comment "This field is used to document the type of a formal type of the ethnicity of a person."@en;
+    rdfs:domain neo-schema:Ethnicity;
+    rdfs:range xsd:string.
+neo-schema:Family_Relations a rdfs:Class;
+    rdfs:label "Family Relations";
+    rdfs:comment "A field that records a family relationship between two persons"@en.
+Family_Relations:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Family_Relations;
+    rdfs:range rdfs:Resource.
+neo-schema:Gender a rdfs:Class;
+    rdfs:label "Gender";
+    rdfs:comment "Reified 'Gender' collection (WP2.3): a group of related fields modelled as its own Subject."@en.
+Gender:Gender a rdf:Property;
+    rdfs:label "Gender";
+    rdfs:comment "This field is used to record the gender of the documented person."@en;
+    rdfs:domain neo-schema:Gender;
+    rdfs:range xsd:string.
+Gender:Gender_Metatype a rdf:Property;
+    rdfs:label "Gender Metatype";
+    rdfs:comment "This field is used to document the type of a formal type of the gender of a person."@en;
+    rdfs:domain neo-schema:Gender;
+    rdfs:range xsd:string.
+neo-schema:Nationality a rdfs:Class;
+    rdfs:label "Nationality";
+    rdfs:comment "Reified 'Nationality' collection (WP2.3): a group of related fields modelled as its own Subject."@en.
+Nationality:Nationality a rdf:Property;
+    rdfs:label "Nationality";
+    rdfs:comment "This field is used to record the nationality of the documented actor."@en;
+    rdfs:domain neo-schema:Nationality;
+    rdfs:range xsd:string.
+Nationality:Nationality_Metatype a rdf:Property;
+    rdfs:label "Nationality Metatype";
+    rdfs:comment "This field is used to document the type of a formal type of the nationality of a actor."@en;
+    rdfs:domain neo-schema:Nationality;
+    rdfs:range xsd:string.
+neo-schema:Type a rdfs:Class;
+    rdfs:label "Type";
+    rdfs:comment "Reified 'Type' collection (WP2.3): a group of related fields modelled as its own Subject."@en.
+Type:Type a rdf:Property;
+    rdfs:label "Type";
+    rdfs:comment "This field is used to record the formal type of the documented person."@en;
+    rdfs:domain neo-schema:Type;
+    rdfs:range xsd:string.
+Type:Type_Metatype a rdf:Property;
+    rdfs:label "Type Metatype";
+    rdfs:comment "This field is used to record the metatype attributed to a formal classification. The function of a metatype is to enable the programmatic distinction between different kinds of type applied to the same documented place."@en;
+    rdfs:domain neo-schema:Type;
+    rdfs:range xsd:string.
+neo-schema:Abstract_Work_Types a rdfs:Class;
+    rdfs:label "Abstract Work Types";
+    rdfs:comment "A controlled list of types used to classify abstract works according to their nature, form, or category."@en.
+Abstract_Work_Types:has_type_concept a rdf:Property;
+    rdfs:label "Type"@en;
+    rdfs:domain neo-schema:Abstract_Work_Types;
+    rdfs:range neo-schema:Concept.
+Abstract_Work_Types:has_type_metatype a rdf:Property;
+    rdfs:label "Type Metatype"@en;
+    rdfs:domain neo-schema:Abstract_Work_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Condition_State_Types a rdfs:Class;
+    rdfs:label "Condition State Types";
+    rdfs:comment "A controlled list of types used to classify the physical condition or state of an object."@en.
+Condition_State_Types:URI a rdf:Property;
+    rdfs:label "URI";
+    rdfs:domain neo-schema:Condition_State_Types;
+    rdfs:range rdfs:Resource.
+Condition_State_Types:has_condition_state_metatype a rdf:Property;
+    rdfs:label "Condition State Metatype"@en;
+    rdfs:domain neo-schema:Condition_State_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Contact_Point_Types a rdfs:Class;
+    rdfs:label "Contact Point Types";
+    rdfs:comment "A controlled list of types used to classify contact points according to their communication method or purpose."@en.
+Contact_Point_Types:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Contact_Point_Types;
+    rdfs:range rdfs:Resource.
+Contact_Point_Types:has_contact_point_metatype a rdf:Property;
+    rdfs:label "Contact Point Metatype"@en;
+    rdfs:domain neo-schema:Contact_Point_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Creation_Event_Types a rdfs:Class;
+    rdfs:label "Creation Event Types";
+    rdfs:comment "A controlled list of types used to classify creation events according to the nature or process of creation, production, or making of a work or object."@en.
+Creation_Event_Types:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Creation_Event_Types;
+    rdfs:range rdfs:Resource.
+Creation_Event_Types:has_creation_event_metatype a rdf:Property;
+    rdfs:label "Creation Event Metatype"@en;
+    rdfs:domain neo-schema:Creation_Event_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Custodial_Status_Types a rdfs:Class;
+    rdfs:label "Custodial Status Types";
+    rdfs:comment "A controlled list of types used to classify the custody status of an object or resource."@en.
+Custodial_Status_Types:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Custodial_Status_Types;
+    rdfs:range rdfs:Resource.
+Custodial_Status_Types:has_custodial_status_metatype a rdf:Property;
+    rdfs:label "Custodial Status Metatype"@en;
+    rdfs:domain neo-schema:Custodial_Status_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Custodial_Status a rdfs:Class;
+    rdfs:label "Custodial Status";
+    rdfs:comment "A collection of fields describing the current or historical custody of an object or resource."@en.
+Custodial_Status:has_custodial_status_timespan a rdf:Property;
+    rdfs:label "Custodial Status Timespan"@en;
+    rdfs:comment "Records the date associated with a change or period of custody of an object or resource."@en;
+    rdfs:domain neo-schema:Custodial_Status;
+    rdfs:range neo-schema:Timespan.
+Custodial_Status:has_custodian a rdf:Property;
+    rdfs:label "Custodian"@en;
+    rdfs:comment "Identifies the person or organisation responsible for the custody of an object or resource."@en;
+    rdfs:domain neo-schema:Custodial_Status.
+Custodial_Status:has_custodial_relation a rdf:Property;
+    rdfs:label "Custodial Status Relationship"@en;
+    rdfs:comment "Describes the relationship between two entities, persons, or resources."@en;
+    rdfs:domain neo-schema:Custodial_Status;
+    rdfs:range neo-schema:Relationship_Types.
+Custodial_Status:has_custodial_status_type a rdf:Property;
+    rdfs:label "Custodial Status Type"@en;
+    rdfs:comment "Describes the type of custodial status associated with an object or resource."@en;
+    rdfs:domain neo-schema:Custodial_Status;
+    rdfs:range neo-schema:Custodial_Status_Types.
+neo-schema:Destruction_Type a rdfs:Class;
+    rdfs:label "Destruction Type";
+    rdfs:comment "A controlled list of types used to classify the methods or circumstances of an object's destruction."@en.
+Destruction_Type:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Destruction_Type;
+    rdfs:range rdfs:Resource.
+Destruction_Type:has_destruction_metatype a rdf:Property;
+    rdfs:label "Destruction Metatype"@en;
+    rdfs:domain neo-schema:Destruction_Type;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Digital_Access_Types a rdfs:Class;
+    rdfs:label "Digital Access Types";
+    rdfs:comment "A controlled list of types used to classify the methods or conditions of access to digital resources."@en.
+Digital_Access_Types:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Digital_Access_Types;
+    rdfs:range rdfs:Resource.
+neo-schema:Birth a rdfs:Class;
+    rdfs:label "Birth";
+    rdfs:comment "This collection of fields enables the documentation of the parameters involved in the birth of an individual such as the time it occurred, where it happened and so on.\n"@en.
+Birth:has_birth_location a rdf:Property;
+    rdfs:label "Location of Birth"@en;
+    rdfs:comment "This field is used to link the documented event of birth to a location at which it occurred."@en;
+    rdfs:domain neo-schema:Birth;
+    rdfs:range neo-schema:Place.
+Birth:has_birth_timespan a rdf:Property;
+    rdfs:label "Date of Birth"@en;
+    rdfs:comment "This field is used to link the documented event of birth to an instance of time-span recording the temporal extent of the event ."@en;
+    rdfs:domain neo-schema:Birth;
+    rdfs:range neo-schema:Timespan.
+neo-schema:Contact_Point a rdfs:Class;
+    rdfs:label "Contact Point";
+    rdfs:comment "This collection of fields enables the documentation of information related to contact point data for a entity.\n\n"@en.
+Contact_Point:has_contact_point_content a rdf:Property;
+    rdfs:label "Contact Point"@en;
+    rdfs:comment "This field is used to record a contact point attributed to the documented entity."@en;
+    rdfs:domain neo-schema:Contact_Point;
+    rdfs:range xsd:string.
+Contact_Point:has_contact_point_type a rdf:Property;
+    rdfs:label "Contact Point Type"@en;
+    rdfs:comment "This field is used to record the type of the contact point attributed to the documented entity."@en;
+    rdfs:domain neo-schema:Contact_Point;
+    rdfs:range neo-schema:Contact_Point_Types.
+neo-schema:Creation a rdfs:Class;
+    rdfs:label "Creation";
+    rdfs:comment "This collection of fields enables the documentation of information describing the various parameters involved in the creation of a conceptual/abstract object. Such parameters typically include information such as actors involved, the location at which it took place, the method adopted in the creation and so on. Creation here has the sense of the origination of the conceptual object for the first time.\n"@en.
+Creation:has_creation_creator a rdf:Property;
+    rdfs:label "Creator"@en;
+    rdfs:comment "This field is used to link the documented entity creation activity to an actor responsible for carrying it out."@en;
+    rdfs:domain neo-schema:Creation.
+Creation:has_creation_creator_role a rdf:Property;
+    rdfs:label "Creator Role"@en;
+    rdfs:comment "This field is used to indicate the role played by a creator of the documented conceptual object.\n\n"@en;
+    rdfs:domain neo-schema:Creation;
+    rdfs:range neo-schema:Roles.
+Creation:has_creation_location a rdf:Property;
+    rdfs:label "Creation Event Location"@en;
+    rdfs:comment "This field is used to link the documented entity creation activity to a location at which it was carried out."@en;
+    rdfs:domain neo-schema:Creation;
+    rdfs:range neo-schema:Place.
+Creation:has_creation_used_object a rdf:Property;
+    rdfs:label "Creation Object Used"@en;
+    rdfs:comment "This field is used to link the documented entity creation activity to an instance of physical object used in the exercise of this activity in a manner consequential to its outcome.\n\n"@en;
+    rdfs:domain neo-schema:Creation;
+    rdfs:range neo-schema:Cultural_Heritage_Object.
+Creation:has_creation_technique a rdf:Property;
+    rdfs:label "Creation Event Technique"@en;
+    rdfs:comment "This field is used to indicate a kind of technique used in the execution of the documented entity creation activity."@en;
+    rdfs:domain neo-schema:Creation;
+    rdfs:range neo-schema:Techniques.
+Creation:has_creation_type a rdf:Property;
+    rdfs:label "Creation Event Type"@en;
+    rdfs:comment "This field is used to record the formal type of the documented entity creation activity."@en;
+    rdfs:domain neo-schema:Creation;
+    rdfs:range neo-schema:Creation_Event_Types.
+Creation:has_creation_source_reference a rdf:Property;
+    rdfs:label "Creation Event Source Reference"@en;
+    rdfs:comment "This field is used to link the documented entity creation activity to a textual source which documents the creation itself."@en;
+    rdfs:domain neo-schema:Creation.
+Creation:has_creation_timespan a rdf:Property;
+    rdfs:label "Date of Creation Event"@en;
+    rdfs:comment "This field is used to link the documented entity creation activity to an instance of time-span recording the temporal extent of the activity."@en;
+    rdfs:domain neo-schema:Creation;
+    rdfs:range neo-schema:Timespan.
+Creation:has_creation_period a rdf:Property;
+    rdfs:label "Creation During"@en;
+    rdfs:comment "This field is used to link the documented entity creation activity to the period during which it occurred.\n\n"@en;
+    rdfs:domain neo-schema:Creation;
+    rdfs:range neo-schema:Period.
+neo-schema:Death a rdfs:Class;
+    rdfs:label "Death";
+    rdfs:comment "This collection of fields enables the documentation of the parameters involved in the death of an individual such as the time it occurred, where it happened and so on.\n\n"@en.
+Death:has_death_location a rdf:Property;
+    rdfs:label "Location of Death"@en;
+    rdfs:comment "This field is used to link the documented event of death to a location at which it occurred."@en;
+    rdfs:domain neo-schema:Death;
+    rdfs:range neo-schema:Place.
+Death:has_death_timespan a rdf:Property;
+    rdfs:label "Date of Death"@en;
+    rdfs:comment "This field is used to link the documented event of death to an instance of time-span recording the temporal extent of the event."@en;
+    rdfs:domain neo-schema:Death;
+    rdfs:range neo-schema:Timespan.
+neo-schema:Dimension_Unit a rdfs:Class;
+    rdfs:label "Dimension Unit";
+    rdfs:comment "A controlled list of units of measurement used to express the dimensions of physical objects, including length, width, height, and depth."@en.
+Dimension_Unit:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Dimension_Unit;
+    rdfs:range rdfs:Resource.
+neo-schema:Dimension a rdfs:Class;
+    rdfs:label "Dimension";
+    rdfs:comment "This collection of fields enables the documentation of dimension information attributed to an entity. In particular, it allows the analytic description of measurement information relative to a documented entity.\n\n"@en.
+Dimension:has_dimension_value a rdf:Property;
+    rdfs:label "Dimension Value"@en;
+    rdfs:comment "This field is used to record the value for the documented instance of dimension ."@en;
+    rdfs:domain neo-schema:Dimension;
+    rdfs:range xsd:decimal.
+Dimension:has_dimension_upper_value a rdf:Property;
+    rdfs:label "Highest Possible Dimension Value"@en;
+    rdfs:comment "This field is used to record the highest possible value for a dimension when the value of the dimension is known as a range."@en;
+    rdfs:domain neo-schema:Dimension;
+    rdfs:range xsd:decimal.
+Dimension:has_dimension_lower_value a rdf:Property;
+    rdfs:label "Lowest Possible Dimension Value"@en;
+    rdfs:comment "This field is used to record the lowest possible value for a dimension when the value of the dimension is known as a range."@en;
+    rdfs:domain neo-schema:Dimension;
+    rdfs:range xsd:decimal.
+Dimension:has_dimension_unit a rdf:Property;
+    rdfs:label "Dimension Unit"@en;
+    rdfs:comment "This field is used to record the unit for the documented instance of dimension."@en;
+    rdfs:domain neo-schema:Dimension;
+    rdfs:range neo-schema:Dimension_Unit.
+Dimension:has_dimension_type a rdf:Property;
+    rdfs:label "Dimension Type"@en;
+    rdfs:comment "This field is used to record the formal type of the documented dimension."@en;
+    rdfs:domain neo-schema:Dimension;
+    rdfs:range neo-schema:Dimension_Type.
+Dimension:has_dimension_source_reference a rdf:Property;
+    rdfs:label "Dimension Source Reference"@en;
+    rdfs:comment "This field is used to link the documented dimension to a statement that describes it."@en;
+    rdfs:domain neo-schema:Dimension.
+Dimension:has_dimension_statement a rdf:Property;
+    rdfs:label "Dimension Statement"@en;
+    rdfs:domain neo-schema:Dimension;
+    rdfs:range neo-schema:Statement.
+neo-schema:Document_Types a rdfs:Class;
+    rdfs:label "Document Types";
+    rdfs:comment "A controlled list of types used to classify documents according to their format, purpose, or nature."@en.
+Document_Types:has_type_concept a rdf:Property;
+    rdfs:label "Type"@en;
+    rdfs:domain neo-schema:Document_Types;
+    rdfs:range neo-schema:Concept.
+Document_Types:has_type_metatype a rdf:Property;
+    rdfs:label "Type Metatype"@en;
+    rdfs:domain neo-schema:Document_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Ethnicity_Types a rdfs:Class;
+    rdfs:label "Ethnicity Types";
+    rdfs:comment "A controlled list of terms used to classify ethnic groups or ethnic affiliations."@en.
+Ethnicity_Types:has_ethnicity_type a rdf:Property;
+    rdfs:label "Ethnicity"@en;
+    rdfs:domain neo-schema:Ethnicity_Types;
+    rdfs:range neo-schema:Concept.
+Ethnicity_Types:has_ethnicity_metatype a rdf:Property;
+    rdfs:label "Ethnicity Metatype"@en;
+    rdfs:domain neo-schema:Ethnicity_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Event_Types a rdfs:Class;
+    rdfs:label "Event Types";
+    rdfs:comment "A controlled list of types used to classify events according to their nature, purpose, or function."@en.
+Event_Types:has_type_concept a rdf:Property;
+    rdfs:label "Type"@en;
+    rdfs:domain neo-schema:Event_Types;
+    rdfs:range neo-schema:Concept.
+Event_Types:has_type_metatype a rdf:Property;
+    rdfs:label "Type Metatype"@en;
+    rdfs:domain neo-schema:Event_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Family_Relation_Status a rdfs:Class;
+    rdfs:label "Family Relation Status";
+    rdfs:comment "This collection of fields enables the documentation of the family status that holds between a person and another person, recording further information about that familial status in regards to the contextual and temporal extent of its validity.\n\n"@en.
+Family_Relation_Status:has_family_relative a rdf:Property;
+    rdfs:label "Family Relative"@en;
+    rdfs:comment "This field is used to link the documented person to another person with whom they are related via a particular familial status."@en;
+    rdfs:domain neo-schema:Family_Relation_Status;
+    rdfs:range neo-schema:Person.
+Family_Relation_Status:has_ascribed_family_relation a rdf:Property;
+    rdfs:label "Family Relation"@en;
+    rdfs:comment "This field is used to record the property, as a formal type, represented in the familial status ascribed to the documented person."@en;
+    rdfs:domain neo-schema:Family_Relation_Status;
+    rdfs:range neo-schema:Family_Relations.
+Family_Relation_Status:has_family_relation_type a rdf:Property;
+    rdfs:label "Family Relation Type"@en;
+    rdfs:comment "This field is used to record the formal type of the family status ascribed to the documented person."@en;
+    rdfs:domain neo-schema:Family_Relation_Status;
+    rdfs:range neo-schema:Relationship_Types.
+neo-schema:Family_Relation_Types a rdfs:Class;
+    rdfs:label "Family Relation Types";
+    rdfs:comment "A controlled list of types used to describe family relationships between persons."@en.
+Family_Relation_Types:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Family_Relation_Types;
+    rdfs:range rdfs:Resource.
+Family_Relation_Types:has_family_relation_metatype a rdf:Property;
+    rdfs:label "Family Relation Metatype"@en;
+    rdfs:domain neo-schema:Family_Relation_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Gender_Types a rdfs:Class;
+    rdfs:label "Gender Types";
+    rdfs:comment "A controlled list of terms used to describe or classify gender identities."@en.
+Gender_Types:has_gender_type a rdf:Property;
+    rdfs:label "Gender"@en;
+    rdfs:domain neo-schema:Gender_Types;
+    rdfs:range neo-schema:Concept.
+Gender_Types:has_gender_metatype a rdf:Property;
+    rdfs:label "Gender Metatype"@en;
+    rdfs:domain neo-schema:Gender_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Group_Dissolution a rdfs:Class;
+    rdfs:label "Group Dissolution";
+    rdfs:comment "A collection of fields describing the dissolution and termination of a group."@en.
+Group_Dissolution:has_dissolution_timespan a rdf:Property;
+    rdfs:label "Date of Group Dissolution Event"@en;
+    rdfs:comment "Records the date on which a group was dissolved."@en;
+    rdfs:domain neo-schema:Group_Dissolution;
+    rdfs:range neo-schema:Timespan.
+Group_Dissolution:has_dissolution_location a rdf:Property;
+    rdfs:label "Dissolution Location"@en;
+    rdfs:comment "Identifies the location where a group was dissolved."@en;
+    rdfs:domain neo-schema:Group_Dissolution;
+    rdfs:range neo-schema:Place.
+neo-schema:Group_Formation a rdfs:Class;
+    rdfs:label "Group Formation";
+    rdfs:comment "A collection of fields describing the formation and establishment of a group."@en.
+Group_Formation:has_formation_timespan a rdf:Property;
+    rdfs:label "Date of Group Formation Event"@en;
+    rdfs:comment "Records the date on which a group was formed."@en;
+    rdfs:domain neo-schema:Group_Formation;
+    rdfs:range neo-schema:Timespan.
+Group_Formation:has_formation_actor a rdf:Property;
+    rdfs:label "Formation Actor"@en;
+    rdfs:comment "Identifies the type of actor involved in the formation of a group."@en;
+    rdfs:domain neo-schema:Group_Formation.
+Group_Formation:has_formation_location a rdf:Property;
+    rdfs:label "Formation Location"@en;
+    rdfs:comment "Identifies the location where a group was formed."@en;
+    rdfs:domain neo-schema:Group_Formation;
+    rdfs:range neo-schema:Place.
+neo-schema:Group_Types a rdfs:Class;
+    rdfs:label "Group Types";
+    rdfs:comment "A controlled list of types used to classify groups according to their nature, composition, or purpose."@en.
+Group_Types:has_type_concept a rdf:Property;
+    rdfs:label "Type"@en;
+    rdfs:domain neo-schema:Group_Types;
+    rdfs:range neo-schema:Concept.
+Group_Types:has_type_metatype a rdf:Property;
+    rdfs:label "Type Metatype"@en;
+    rdfs:domain neo-schema:Group_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Identifier_Types a rdfs:Class;
+    rdfs:label "Identifier Types";
+    rdfs:comment "A controlled list of types used to classify identifiers according to their nature or purpose."@en.
+Identifier_Types:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Identifier_Types;
+    rdfs:range rdfs:Resource.
+Identifier_Types:has_identifier_metatype a rdf:Property;
+    rdfs:label "Identifier Metatype"@en;
+    rdfs:domain neo-schema:Identifier_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Identifier a rdfs:Class;
+    rdfs:label "Identifier";
+    rdfs:comment "This collection of fields enables the documentation of the identifiers attributed to an entity.\n\n"@en.
+Identifier:has_identifier_content a rdf:Property;
+    rdfs:label "Identifier"@en;
+    rdfs:comment "This field is used to record an identifier attributed to the documented entity ."@en;
+    rdfs:domain neo-schema:Identifier;
+    rdfs:range xsd:string.
+Identifier:has_identifier_type a rdf:Property;
+    rdfs:label "Identifier Type"@en;
+    rdfs:comment "This field is used to record the type of the identifier attributed to the documented entity."@en;
+    rdfs:domain neo-schema:Identifier;
+    rdfs:range neo-schema:Identifier_Types.
+Identifier:has_identifier_source_reference a rdf:Property;
+    rdfs:label "Source Reference Work for Identifier"@en;
+    rdfs:comment "This field is used to link to a source text in which the identifier denoting the documented entity is used."@en;
+    rdfs:domain neo-schema:Identifier.
+neo-schema:Languages a rdfs:Class;
+    rdfs:label "Languages";
+    rdfs:comment "A controlled list of languages used to identify the language associated with a name, entity, resource, or descriptive value."@en.
+Languages:has_language_type a rdf:Property;
+    rdfs:label "Language"@en;
+    rdfs:domain neo-schema:Languages;
+    rdfs:range neo-schema:Concept.
+Languages:has_language_metatype a rdf:Property;
+    rdfs:label "Language Metatype"@en;
+    rdfs:domain neo-schema:Languages;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Material_Types a rdfs:Class;
+    rdfs:label "Material Types";
+    rdfs:comment "A controlled list of types used to classify materials according to their composition or physical nature."@en.
+Material_Types:has_material_type a rdf:Property;
+    rdfs:label "Material"@en;
+    rdfs:domain neo-schema:Material_Types;
+    rdfs:range neo-schema:Concept.
+Material_Types:has_material_statement a rdf:Property;
+    rdfs:label "Material Statement"@en;
+    rdfs:domain neo-schema:Material_Types;
+    rdfs:range neo-schema:Statement.
+Material_Types:has_material_metatype a rdf:Property;
+    rdfs:label "Material Metatype"@en;
+    rdfs:domain neo-schema:Material_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Metatypes a rdfs:Class;
+    rdfs:label "Metatypes";
+    rdfs:comment "A controlled list of metatypes used to classify and define the types or categories of other types, providing a higher-level classification structure."@en.
+Metatypes:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Metatypes;
+    rdfs:range rdfs:Resource.
+neo-schema:Name_Type a rdfs:Class;
+    rdfs:label "Name Type";
+    rdfs:comment "A controlled list of name types used to classify and specify the nature or category of a name associated with an entity or resource."@en.
+Name_Type:URI a rdf:Property;
+    rdfs:label "URI";
+    rdfs:domain neo-schema:Name_Type;
+    rdfs:range rdfs:Resource.
+Name_Type:has_name_metatype a rdf:Property;
+    rdfs:label "Name Metatype"@en;
+    rdfs:domain neo-schema:Name_Type;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Name a rdfs:Class;
+    rdfs:label "Name";
+    rdfs:comment "This collection of fields enables the documentation of the names attributed to an entity.\n\n"@en.
+Name:has_name_content a rdf:Property;
+    rdfs:label "Name"@en;
+    rdfs:comment "This field is used to record the string value of the name attributed to the documented entity."@en;
+    rdfs:domain neo-schema:Name;
+    rdfs:range xsd:string.
+Name:has_name_type a rdf:Property;
+    rdfs:label "Name Type"@en;
+    rdfs:comment "This field is used to record the type of the name attributed to the documented entity."@en;
+    rdfs:domain neo-schema:Name;
+    rdfs:range neo-schema:Name_Type.
+Name:has_name_language a rdf:Property;
+    rdfs:label "Name Language"@en;
+    rdfs:comment "This field is used to record the language of the name attributed to the documented entity."@en;
+    rdfs:domain neo-schema:Name;
+    rdfs:range neo-schema:Languages.
+Name:has_name_source_reference a rdf:Property;
+    rdfs:label "Source Reference Work for Name"@en;
+    rdfs:comment "This field is used to link to a source text in which the name denoting the documented entity is used."@en;
+    rdfs:domain neo-schema:Name.
+Name:has_name_data_assignment a rdf:Property;
+    rdfs:label "Name Data Assignment"@en;
+    rdfs:comment "This field is used to indicate the details of the name attributed to the documented entity.\n\n"@en;
+    rdfs:domain neo-schema:Name;
+    rdfs:range neo-schema:Data_Assignment.
+neo-schema:Nationality_Types a rdfs:Class;
+    rdfs:label "Nationality Types";
+    rdfs:comment "A controlled list of types used to classify nationalities associated with persons."@en.
+Nationality_Types:has_nationality_type a rdf:Property;
+    rdfs:label "Nationality"@en;
+    rdfs:domain neo-schema:Nationality_Types;
+    rdfs:range neo-schema:Concept.
+Nationality_Types:has_nationality_metatype a rdf:Property;
+    rdfs:label "Nationality Metatype"@en;
+    rdfs:domain neo-schema:Nationality_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Person_Types a rdfs:Class;
+    rdfs:label "Person Types";
+    rdfs:comment "A controlled list of types used to classify persons according to their roles, status, or characteristics."@en.
+Person_Types:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Person_Types;
+    rdfs:range rdfs:Resource.
+neo-schema:Place_Types a rdfs:Class;
+    rdfs:label "Place Types";
+    rdfs:comment "A controlled list of types used to classify places according to their nature, function, or geographical characteristics."@en.
+Place_Types:has_type_concept a rdf:Property;
+    rdfs:label "Type"@en;
+    rdfs:domain neo-schema:Place_Types;
+    rdfs:range neo-schema:Concept.
+Place_Types:has_type_metatype a rdf:Property;
+    rdfs:label "Type Metatype"@en;
+    rdfs:domain neo-schema:Place_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Production_Types a rdfs:Class;
+    rdfs:label "Production Types";
+    rdfs:comment "A controlled list of types used to classify production processes according to their nature or method."@en.
+Production_Types:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Production_Types;
+    rdfs:range rdfs:Resource.
+Production_Types:has_production_metatype a rdf:Property;
+    rdfs:label "Production Metatype"@en;
+    rdfs:domain neo-schema:Production_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Production a rdfs:Class;
+    rdfs:label "Production";
+    rdfs:comment "This collection of fields enables the documentation of the parameters involved in the production of a physical thing - e.g. artwork or built work - such as the time it occurred, where it happened, who carried out the production and so on.\n\n"@en.
+Production:has_production_creator a rdf:Property;
+    rdfs:label "Creator in Production Event"@en;
+    rdfs:comment "This field is used to link the documented production activity to an actor responsible for carrying it out."@en;
+    rdfs:domain neo-schema:Production.
+Production:has_production_creator_role a rdf:Property;
+    rdfs:label "Creator Role"@en;
+    rdfs:comment "Specifies the role of an actor in a production event."@en;
+    rdfs:domain neo-schema:Production;
+    rdfs:range neo-schema:Roles.
+Production:has_production_location a rdf:Property;
+    rdfs:label "Location of Production Event"@en;
+    rdfs:comment "This field is used to link the documented production activity to a location at which it was carried out."@en;
+    rdfs:domain neo-schema:Production;
+    rdfs:range neo-schema:Place.
+Production:has_production_used_object a rdf:Property;
+    rdfs:label "Object used in Production Event"@en;
+    rdfs:comment "This field is used to link the documented production activity to an instance of physical object used in the exercise of this activity in a manner consequential to its outcome."@en;
+    rdfs:domain neo-schema:Production;
+    rdfs:range neo-schema:Cultural_Heritage_Object.
+Production:has_production_technique a rdf:Property;
+    rdfs:label "Production Event Technique"@en;
+    rdfs:comment "This field is used to indicate a kind of technique used in the execution of the documented  production activity."@en;
+    rdfs:domain neo-schema:Production;
+    rdfs:range neo-schema:Techniques.
+Production:has_production_causal_event a rdf:Property;
+    rdfs:label "Related Event Causal to Production Event"@en;
+    rdfs:comment "This field is used to link the documented production activity to another event which was the causal reason behind its coming to be."@en;
+    rdfs:domain neo-schema:Production;
+    rdfs:range neo-schema:Event.
+Production:has_production_type a rdf:Property;
+    rdfs:label "Production Event Type"@en;
+    rdfs:comment "This field is used to record the formal type of the documented production activity."@en;
+    rdfs:domain neo-schema:Production;
+    rdfs:range neo-schema:Production_Types.
+Production:has_production_source_reference a rdf:Property;
+    rdfs:label "Production Event Source Reference"@en;
+    rdfs:comment "This field is used to link the documented production activity to a textual source which documents the activity itself."@en;
+    rdfs:domain neo-schema:Production.
+Production:has_production_timespan a rdf:Property;
+    rdfs:label "Date of Production Event"@en;
+    rdfs:comment "This field is used to link the documented production activity to an instance of time-span recording the temporal extent of the activity."@en;
+    rdfs:domain neo-schema:Production;
+    rdfs:range neo-schema:Timespan.
+Production:has_production_statement a rdf:Property;
+    rdfs:label "Production Statement"@en;
+    rdfs:comment "This field is used to link the documented production activity to a statement that describes it.\n\n"@en;
+    rdfs:domain neo-schema:Production;
+    rdfs:range neo-schema:Statement.
+Production:has_production_period a rdf:Property;
+    rdfs:label "Production Period"@en;
+    rdfs:comment "This field is used to link the documented entity production activity to the period during which it occurred.\n\n"@en;
+    rdfs:domain neo-schema:Production;
+    rdfs:range neo-schema:Period.
+Production:has_production_data_assignment a rdf:Property;
+    rdfs:label "Production Data Assignment"@en;
+    rdfs:domain neo-schema:Production;
+    rdfs:range neo-schema:Data_Assignment.
+neo-schema:Professional_Activity_Types a rdfs:Class;
+    rdfs:label "Professional Activity Types";
+    rdfs:comment "A controlled list of types used to classify professional activities according to their nature or function."@en.
+Professional_Activity_Types:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Professional_Activity_Types;
+    rdfs:range rdfs:Resource.
+Professional_Activity_Types:Metatype a rdf:Property;
+    rdfs:label "Metatype";
+    rdfs:comment "This field is used to record the type of the formal type of the professional activity undertaken by the documented actor."@en;
+    rdfs:domain neo-schema:Professional_Activity_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Professional_Activity a rdfs:Class;
+    rdfs:label "Professional Activity";
+    rdfs:comment "This collection of fields enables the documentation of the parameters involved in the professional activity of a person or group such as the time of its occurrence, its kind and so on.\n\n"@en.
+Professional_Activity:has_professional_activity_actor a rdf:Property;
+    rdfs:label "Actor in Professional Activity"@en;
+    rdfs:comment "This field is used to link the documented actor's professional activity to other actors  involved in carrying it out."@en;
+    rdfs:domain neo-schema:Professional_Activity.
+Professional_Activity:has_professional_activity_location a rdf:Property;
+    rdfs:label "Location of Professional Activity"@en;
+    rdfs:comment "This field is used to link the documented actor's professional activity to a location at which it was carried out."@en;
+    rdfs:domain neo-schema:Professional_Activity;
+    rdfs:range neo-schema:Place.
+Professional_Activity:has_professional_activity_used_object a rdf:Property;
+    rdfs:label "Professional Activity Used Object"@en;
+    rdfs:comment "This field is used to link the documented actor's professional activity to an instance of physical object used in the exercise of this activity in a manner consequential to its outcome.\n\n"@en;
+    rdfs:domain neo-schema:Professional_Activity;
+    rdfs:range neo-schema:Cultural_Heritage_Object.
+Professional_Activity:has_professional_activity_type a rdf:Property;
+    rdfs:label "Professional Activity Type"@en;
+    rdfs:comment "This field is used to record the formal type of the documented actor's professional activity."@en;
+    rdfs:domain neo-schema:Professional_Activity;
+    rdfs:range neo-schema:Professional_Activity_Types.
+Professional_Activity:has_professional_activity_metatype a rdf:Property;
+    rdfs:label "Professional Activity Metatype"@en;
+    rdfs:domain neo-schema:Professional_Activity;
+    rdfs:range neo-schema:Metatypes.
+Professional_Activity:has_professional_activity_source_reference a rdf:Property;
+    rdfs:label "Source Reference Work for Professional Activity"@en;
+    rdfs:comment "This field is used to link the documented actor's professional activity to a textual source which documents the professional itself."@en;
+    rdfs:domain neo-schema:Professional_Activity.
+Professional_Activity:has_professional_activity_timespan a rdf:Property;
+    rdfs:label "Date of Professional Activity"@en;
+    rdfs:comment "This field is used to link the documented actor's professional activity to an instance of time-span recording the temporal extent of the activity."@en;
+    rdfs:domain neo-schema:Professional_Activity;
+    rdfs:range neo-schema:Timespan.
+Professional_Activity:has_professional_activity_statement a rdf:Property;
+    rdfs:label "Professional Activity Statement"@en;
+    rdfs:comment "This field is used to link the documented actor's professional activity to a statement that describes it.\n\n"@en;
+    rdfs:domain neo-schema:Professional_Activity;
+    rdfs:range neo-schema:Statement.
+neo-schema:Publication_Type a rdfs:Class;
+    rdfs:label "Publication Type";
+    rdfs:comment "A controlled list of publication types used to classify publications according to their format, nature, or medium of publication."@en.
+Publication_Type:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Publication_Type;
+    rdfs:range rdfs:Resource.
+Publication_Type:has_publication_metatype a rdf:Property;
+    rdfs:label "Publication Metatype"@en;
+    rdfs:domain neo-schema:Publication_Type;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Publication a rdfs:Class;
+    rdfs:label "Publication";
+    rdfs:comment "This collection of fields enables the documentation of the parameters involved in the publication of an information object - e.g. textual work or visual work - such as the time it occurred, where it happened, who carried out the production and so on.\n\n"@en.
+Publication:has_publication_actor a rdf:Property;
+    rdfs:label "Publication Actor"@en;
+    rdfs:comment "This field is used to link the documented event of publication to an actor responsible for carrying it out."@en;
+    rdfs:domain neo-schema:Publication.
+Publication:has_publication_actor_role a rdf:Property;
+    rdfs:label "Publication Actor Role"@en;
+    rdfs:comment "This field is used to link an activity forming part of the publication process to the person or group participating in a specified role, including any notes or data assignments documenting the source or rationale for the role attribution."@en;
+    rdfs:domain neo-schema:Publication;
+    rdfs:range neo-schema:Roles.
+Publication:has_publication_location a rdf:Property;
+    rdfs:label "Location of Publication Event"@en;
+    rdfs:comment "This field is used to link the documented event of publication to a location at which it was carried out."@en;
+    rdfs:domain neo-schema:Publication;
+    rdfs:range neo-schema:Place.
+Publication:has_publication_causal_event a rdf:Property;
+    rdfs:label "Related Event Causal to Publication"@en;
+    rdfs:comment "This field is used to link the documented publication activity to another event which was the causal reason behind its coming to be."@en;
+    rdfs:domain neo-schema:Publication;
+    rdfs:range neo-schema:Event.
+Publication:has_publication_type a rdf:Property;
+    rdfs:label "Publication Type"@en;
+    rdfs:comment "This field is used to record the formal type of the documented event of publication."@en;
+    rdfs:domain neo-schema:Publication;
+    rdfs:range neo-schema:Publication_Type.
+Publication:has_publication_timespan a rdf:Property;
+    rdfs:label "Date for Publication Event"@en;
+    rdfs:comment "This field is used to link the documented event of publication to an instance of time-span recording the temporal extent of the activity."@en;
+    rdfs:domain neo-schema:Publication;
+    rdfs:range neo-schema:Timespan.
+Publication:has_publication_statement a rdf:Property;
+    rdfs:label "Publication Statement"@en;
+    rdfs:domain neo-schema:Publication;
+    rdfs:range neo-schema:Statement.
+neo-schema:Relationship_Types a rdfs:Class;
+    rdfs:label "Relationship Types";
+    rdfs:comment "A controlled list of types used to classify relationships between entities, persons, or resources."@en.
+Relationship_Types:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Relationship_Types;
+    rdfs:range rdfs:Resource.
+Relationship_Types:has_relationship_metatype a rdf:Property;
+    rdfs:label "Relationship Metatype"@en;
+    rdfs:domain neo-schema:Relationship_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Right_Types a rdfs:Class;
+    rdfs:label "Right Types";
+    rdfs:comment "A controlled list of types used to classify the rights associated with an object, work, or resource."@en.
+Right_Types:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Right_Types;
+    rdfs:range rdfs:Resource.
+Right_Types:has_right_metatype a rdf:Property;
+    rdfs:label "Right Metatype"@en;
+    rdfs:domain neo-schema:Right_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Rights a rdfs:Class;
+    rdfs:label "Rights";
+    rdfs:comment "This collection of fields enables the documentation of rights that hold over a given legal object.\n\n"@en.
+Rights:has_right_holder a rdf:Property;
+    rdfs:label "Right Holder"@en;
+    rdfs:comment "This field is used to link to an actor who possesses the documented right."@en;
+    rdfs:domain neo-schema:Rights.
+Rights:has_right_type a rdf:Property;
+    rdfs:label "Right Type"@en;
+    rdfs:comment "This field is used to indicate the type of documented right ."@en;
+    rdfs:domain neo-schema:Rights;
+    rdfs:range neo-schema:Right_Types.
+Rights:has_right_statement a rdf:Property;
+    rdfs:label "Rights Statement"@en;
+    rdfs:comment "This collection of fields is used to document related statements about the document right held over some object."@en;
+    rdfs:domain neo-schema:Rights;
+    rdfs:range neo-schema:Statement.
+neo-schema:Roles a rdfs:Class;
+    rdfs:label "Roles";
+    rdfs:comment "A controlled list of roles used to define the functions or responsibilities performed by persons or organisations in relation to events, activities, or entities."@en.
+Roles:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Roles;
+    rdfs:range rdfs:Resource.
+Roles:has_role_metatype a rdf:Property;
+    rdfs:label "Role Metatype"@en;
+    rdfs:domain neo-schema:Roles;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Software_Types a rdfs:Class;
+    rdfs:label "Software Types";
+    rdfs:comment "A controlled list of types used to classify software according to its function, purpose, or application."@en.
+Software_Types:has_type_concept a rdf:Property;
+    rdfs:label "Type"@en;
+    rdfs:domain neo-schema:Software_Types;
+    rdfs:range neo-schema:Concept.
+Software_Types:has_type_metatype a rdf:Property;
+    rdfs:label "Type Metatype"@en;
+    rdfs:domain neo-schema:Software_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Statement_Types a rdfs:Class;
+    rdfs:label "Statement Types";
+    rdfs:comment "A controlled list of statement types used to classify statements according to their nature, purpose, or function."@en.
+Statement_Types:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Statement_Types;
+    rdfs:range rdfs:Resource.
+Statement_Types:Metatype a rdf:Property;
+    rdfs:label "Metatype";
+    rdfs:domain neo-schema:Statement_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Statement a rdfs:Class;
+    rdfs:label "Statement";
+    rdfs:comment "This collection of fields enables the documentation of free text descriptions that have been written about an entity.\n\n"@en.
+Statement:has_statement_content a rdf:Property;
+    rdfs:label "Statement"@en;
+    rdfs:comment "This field is used to record the actual textual content of the statement describing the documented entity."@en;
+    rdfs:domain neo-schema:Statement;
+    rdfs:range xsd:string.
+Statement:has_statement_type a rdf:Property;
+    rdfs:label "Statement Type"@en;
+    rdfs:comment "This field is used to record the formal type of the statement made about the documented entity."@en;
+    rdfs:domain neo-schema:Statement;
+    rdfs:range neo-schema:Statement_Types.
+Statement:has_statement_metatype a rdf:Property;
+    rdfs:label "Statement Type Metatype"@en;
+    rdfs:domain neo-schema:Statement;
+    rdfs:range neo-schema:Metatypes.
+Statement:has_statement_language a rdf:Property;
+    rdfs:label "Statement Language"@en;
+    rdfs:comment "This field is used to record the language of the statement describing the documented entity."@en;
+    rdfs:domain neo-schema:Statement;
+    rdfs:range neo-schema:Languages.
+Statement:has_statement_source_reference a rdf:Property;
+    rdfs:label "Statement Source Reference"@en;
+    rdfs:comment "This field is used to link to a source text from which the statement describing the documented entity is derived."@en;
+    rdfs:domain neo-schema:Statement.
+Statement:has_statement_data_assignment a rdf:Property;
+    rdfs:label "Statement Data Assignment"@en;
+    rdfs:comment "This field is used to link the documented entity to an assignment of the statement.\n\n"@en;
+    rdfs:domain neo-schema:Statement;
+    rdfs:range neo-schema:Data_Assignment.
+neo-schema:Subject_Types a rdfs:Class;
+    rdfs:label "Subject Types";
+    rdfs:comment "A controlled list of subject types used to classify the subjects or topics represented, described, or referred to in a resource or work."@en.
+Subject_Types:has_type_concept a rdf:Property;
+    rdfs:label "Type"@en;
+    rdfs:domain neo-schema:Subject_Types;
+    rdfs:range neo-schema:Concept.
+Subject_Types:has_type_metatype a rdf:Property;
+    rdfs:label "Type Metatype"@en;
+    rdfs:domain neo-schema:Subject_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Techniques a rdfs:Class;
+    rdfs:label "Techniques";
+    rdfs:comment "A controlled list of techniques used to describe the methods or processes employed in the creation, production, treatment, or modification of an object or work."@en.
+Techniques:has_technique_type a rdf:Property;
+    rdfs:label "Technique"@en;
+    rdfs:domain neo-schema:Techniques;
+    rdfs:range neo-schema:Concept.
+Techniques:has_technique_metatype a rdf:Property;
+    rdfs:label "Technique Metatype"@en;
+    rdfs:domain neo-schema:Techniques;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Timespan a rdfs:Class;
+    rdfs:label "Timespan";
+    rdfs:comment "This collection of fields enables the documentation of temporal attributes, such as beginning and end dates, which have been attributed to an event.\n\n"@en.
+Timespan:has_timespan_begin_of_the_begin a rdf:Property;
+    rdfs:label "Begin of the Begin"@en;
+    rdfs:comment "This field is used to record the earliest possible start date for the timespan of the documented event.\n\n"@en;
+    rdfs:domain neo-schema:Timespan.
+Timespan:has_timespan_end_of_the_end a rdf:Property;
+    rdfs:label "End of the End"@en;
+    rdfs:comment "This field is used to record the latest possible end date for the timespan of the documented event.\n\n"@en;
+    rdfs:domain neo-schema:Timespan.
+Timespan:has_timespan_type a rdf:Property;
+    rdfs:label "Timespan Type"@en;
+    rdfs:domain neo-schema:Timespan;
+    rdfs:range neo-schema:Concept.
+Timespan:has_timespan_statement a rdf:Property;
+    rdfs:label "Timespan Statement"@en;
+    rdfs:domain neo-schema:Timespan;
+    rdfs:range neo-schema:Statement.
+neo-schema:Types_Depicted a rdfs:Class;
+    rdfs:label "Types Depicted";
+    rdfs:comment "Identifies the type of entity or subject depicted in an image."@en.
+Types_Depicted:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Types_Depicted;
+    rdfs:range rdfs:Resource.
+neo-schema:Destruction a rdfs:Class;
+    rdfs:label "Destruction";
+    rdfs:comment "This collection of fields enables the documentation of the parameters involved in the destruction of a physical thing - e.g. artwork or built work - such as the time it occurred, where it happened, who carried out the production and so on.\n"@en.
+Destruction:has_destruction_location a rdf:Property;
+    rdfs:label "Location of Destruction Event"@en;
+    rdfs:comment "This field is used to link the documented event of destruction to a location at which it occurred."@en;
+    rdfs:domain neo-schema:Destruction;
+    rdfs:range neo-schema:Place.
+Destruction:has_destruction_causal_event a rdf:Property;
+    rdfs:label "Related Event Causal to Destruction Event"@en;
+    rdfs:comment "This field is used to link the documented event of destruction to another event which was the causal reason behind its coming to pass."@en;
+    rdfs:domain neo-schema:Destruction;
+    rdfs:range neo-schema:Event.
+Destruction:has_destruction_type a rdf:Property;
+    rdfs:label "Destruction Event Type"@en;
+    rdfs:comment "This field is used to record the formal type of the documented event of destruction."@en;
+    rdfs:domain neo-schema:Destruction;
+    rdfs:range neo-schema:Destruction_Type.
+Destruction:has_destruction_source_reference a rdf:Property;
+    rdfs:label "Destruction Event Source Reference"@en;
+    rdfs:comment "This field is used to link the documented event of destruction to a textual source which documents the event itself."@en;
+    rdfs:domain neo-schema:Destruction.
+Destruction:has_destruction_timespan a rdf:Property;
+    rdfs:label "Date of Destruction Event"@en;
+    rdfs:comment "This field is used to link the documented event of destruction to an instance of time-span recording the temporal extent of the event."@en;
+    rdfs:domain neo-schema:Destruction;
+    rdfs:range neo-schema:Timespan.
+neo-schema:Digital_Reference_Type a rdfs:Class;
+    rdfs:label "Digital Reference Type";
+    rdfs:comment "A controlled list of digital reference types used to classify digital references according to their nature, format, or function, such as URLs, digital identifiers, or links to online resources."@en.
+Digital_Reference_Type:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Digital_Reference_Type;
+    rdfs:range rdfs:Resource.
+Digital_Reference_Type:has_digital_reference_metatype a rdf:Property;
+    rdfs:label "Digital Reference Metatype"@en;
+    rdfs:domain neo-schema:Digital_Reference_Type;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Digital_Reference a rdfs:Class;
+    rdfs:label "Digital Reference";
+    rdfs:comment "This collection of fields enables the documentation of digital reference information with regards to an object of documentation.\n"@en.
+Digital_Reference:refers_to_digital_media a rdf:Property;
+    rdfs:label "Digital Reference"@en;
+    rdfs:comment "This field is used to link the documented entity to a digital object which describes it."@en;
+    rdfs:domain neo-schema:Digital_Reference;
+    rdfs:range neo-schema:Digital_Media.
+Digital_Reference:has_digital_reference_url a rdf:Property;
+    rdfs:label "Digital Reference URL"@en;
+    rdfs:comment "This field is used to record the web address of a digital object which describes the documented entity."@en;
+    rdfs:domain neo-schema:Digital_Reference;
+    rdfs:range rdfs:Resource.
+Digital_Reference:has_digital_reference_type a rdf:Property;
+    rdfs:label "Digital Reference Type"@en;
+    rdfs:comment "This field is used to indicate the type of a a digital object, expressed as a uri, which describes the documented entity."@en;
+    rdfs:domain neo-schema:Digital_Reference;
+    rdfs:range neo-schema:Digital_Reference_Type.
+neo-schema:Digital_Types a rdfs:Class;
+    rdfs:label "Digital Types";
+    rdfs:comment "A controlled list of types used to classify digital resources according to their format, nature, or function."@en.
+Digital_Types:has_type_concept a rdf:Property;
+    rdfs:label "Type"@en;
+    rdfs:domain neo-schema:Digital_Types;
+    rdfs:range neo-schema:Concept.
+Digital_Types:has_type_metatype a rdf:Property;
+    rdfs:label "Type Metatype"@en;
+    rdfs:domain neo-schema:Digital_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Dimension_Type a rdfs:Class;
+    rdfs:label "Dimension Type";
+    rdfs:comment "A controlled list of dimension types used to specify the particular measurement of an object, such as height, width, length, depth, or diameter."@en.
+Dimension_Type:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Dimension_Type;
+    rdfs:range rdfs:Resource.
+Dimension_Type:has_dimension_metatype a rdf:Property;
+    rdfs:label "Dimension Metatype"@en;
+    rdfs:domain neo-schema:Dimension_Type;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Acquisition_Types a rdfs:Class;
+    rdfs:label "Acquisition Types";
+    rdfs:comment "A controlled list of types used to classify acquisition events."@en.
+Acquisition_Types:URI a rdf:Property;
+    rdfs:label "URI";
+    rdfs:domain neo-schema:Acquisition_Types;
+    rdfs:range rdfs:Resource.
+Acquisition_Types:Metatype a rdf:Property;
+    rdfs:label "Metatype";
+    rdfs:domain neo-schema:Acquisition_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Acquisition a rdfs:Class;
+    rdfs:label "Acquisition";
+    rdfs:comment "This collection of fields enables the documentation of the parameters involved in the acquisition of legal title for a physical thing - e.g. an artwork or built work - by one actor from another one, such as the time when it occurred, where it happened, who carried out the action and so on."@en.
+Acquisition:has_acquisition_actor a rdf:Property;
+    rdfs:label "Acquisition Actor"@en;
+    rdfs:comment "This field is used to link the documented acquisition to an actor responsible for carrying it out.\n\n"@en;
+    rdfs:domain neo-schema:Acquisition.
+Acquisition:has_acquisition_actor_role a rdf:Property;
+    rdfs:label "Acquisition Actor's Role"@en;
+    rdfs:comment "Specifies the role of an actor in an acquisition event."@en;
+    rdfs:domain neo-schema:Acquisition;
+    rdfs:range neo-schema:Roles.
+Acquisition:has_acquisition_location a rdf:Property;
+    rdfs:label "Acquisition Location"@en;
+    rdfs:domain neo-schema:Acquisition;
+    rdfs:range neo-schema:Place.
+Acquisition:has_acquisition_technique a rdf:Property;
+    rdfs:label "Acquisition Technique"@en;
+    rdfs:comment "This field is used to indicate the technique used in the Acquisition activity.\n\n"@en;
+    rdfs:domain neo-schema:Acquisition;
+    rdfs:range neo-schema:Techniques.
+Acquisition:has_acquisition_type a rdf:Property;
+    rdfs:label "Acquisition Type"@en;
+    rdfs:comment "This field is used to record the formal type of the documented acquisition.\n\n"@en;
+    rdfs:domain neo-schema:Acquisition;
+    rdfs:range neo-schema:Acquisition_Types.
+Acquisition:has_acquisition_timespan a rdf:Property;
+    rdfs:label "Acquisition Timespan"@en;
+    rdfs:comment "This field is used to link the documented acquisition to an instance of time-span recording the temporal extent of the activity.\n\n"@en;
+    rdfs:domain neo-schema:Acquisition;
+    rdfs:range neo-schema:Timespan.
+Acquisition:has_acquisition_statement a rdf:Property;
+    rdfs:label "Acquisition Statement"@en;
+    rdfs:comment "This field is used to link the documented acquisition to a statement that describes it.\n\n"@en;
+    rdfs:domain neo-schema:Acquisition;
+    rdfs:range neo-schema:Statement.
+neo-schema:Archival_Object_Types a rdfs:Class;
+    rdfs:label "Archival Object Types";
+    rdfs:comment "A controlled list of types used to classify archival objects."@en.
+Archival_Object_Types:has_type_concept a rdf:Property;
+    rdfs:label "Type"@en;
+    rdfs:domain neo-schema:Archival_Object_Types;
+    rdfs:range neo-schema:Concept.
+Archival_Object_Types:has_type_metatype a rdf:Property;
+    rdfs:label "Type Metatype"@en;
+    rdfs:domain neo-schema:Archival_Object_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Data_Assignment a rdfs:Class;
+    rdfs:label "Data Assignment";
+    rdfs:comment "This collection of fields enables the documentation of an action of attributing a piece of data to an object of documentation within the project.\n\n"@en.
+Data_Assignment:has_data_assignment_actor a rdf:Property;
+    rdfs:label "Data Assignment Actor"@en;
+    rdfs:comment "This field is used to indicate the actor responsible for the event of data assignment."@en;
+    rdfs:domain neo-schema:Data_Assignment.
+Data_Assignment:has_data_assignment_actor_role a rdf:Property;
+    rdfs:label "Data Assignment Actor's Role"@en;
+    rdfs:comment "Specifies the role of an actor in a data assignment."@en;
+    rdfs:domain neo-schema:Data_Assignment;
+    rdfs:range neo-schema:Roles.
+Data_Assignment:has_data_assignment_technique a rdf:Property;
+    rdfs:label "Data Assignment Technique"@en;
+    rdfs:domain neo-schema:Data_Assignment;
+    rdfs:range neo-schema:Techniques.
+Data_Assignment:has_data_assignment_type a rdf:Property;
+    rdfs:label "Data Assignment Type"@en;
+    rdfs:comment "This field is used to indicate the type of the event of data assignment.\n"@en;
+    rdfs:domain neo-schema:Data_Assignment;
+    rdfs:range neo-schema:Data_Assignment_Types.
+Data_Assignment:has_data_assignment_assigned_type a rdf:Property;
+    rdfs:label "Data Assignment Assigned Type"@en;
+    rdfs:domain neo-schema:Data_Assignment;
+    rdfs:range neo-schema:Concept.
+Data_Assignment:has_data_assignment_used_object a rdf:Property;
+    rdfs:label "Data Assignment Object Used"@en;
+    rdfs:comment "This field is used to link to an object that was specifically used in the context of the event of the data assignment.\n"@en;
+    rdfs:domain neo-schema:Data_Assignment;
+    rdfs:range neo-schema:Cultural_Heritage_Object.
+Data_Assignment:has_data_assignment_documentation a rdf:Property;
+    rdfs:label "Data Assignment Documented in"@en;
+    rdfs:domain neo-schema:Data_Assignment;
+    rdfs:range neo-schema:Bibliographic_Record.
+Data_Assignment:has_data_assignment_timespan a rdf:Property;
+    rdfs:label "Data Assignment Timespan"@en;
+    rdfs:comment "This field is used to indicate the timespan for the event of data assignment.\n\n"@en;
+    rdfs:domain neo-schema:Data_Assignment;
+    rdfs:range neo-schema:Timespan.
+Data_Assignment:has_data_assignment_statement a rdf:Property;
+    rdfs:label "Data Assignment Statement"@en;
+    rdfs:comment "This field is used to document free text statements about the event of data assignment.\n\n"@en;
+    rdfs:domain neo-schema:Data_Assignment;
+    rdfs:range neo-schema:Statement.
+neo-schema:Dating_Status a rdfs:Class;
+    rdfs:label "Dating Status";
+    rdfs:comment "A collection of fields used to document the dating status of an entity."@en.
+Dating_Status:is_dated_to a rdf:Property;
+    rdfs:label "Dated To"@en;
+    rdfs:comment "Links to the Period model to record the period to which the entity is dated."@en;
+    rdfs:domain neo-schema:Dating_Status;
+    rdfs:range neo-schema:Period.
+Dating_Status:has_dating_data_assignment a rdf:Property;
+    rdfs:label "Dating Status Data Assignment"@en;
+    rdfs:comment "Links to the Data Assignment model to record the data assignment associated with the dating status."@en;
+    rdfs:domain neo-schema:Dating_Status;
+    rdfs:range neo-schema:Data_Assignment.
+neo-schema:Digital_CHO_Types a rdfs:Class;
+    rdfs:label "Digital CHO Types";
+    rdfs:comment "A controlled list of types used to classify digital cultural heritage objects."@en.
+Digital_CHO_Types:has_type_concept a rdf:Property;
+    rdfs:label "Type"@en;
+    rdfs:domain neo-schema:Digital_CHO_Types;
+    rdfs:range neo-schema:Concept.
+Digital_CHO_Types:has_type_metatype a rdf:Property;
+    rdfs:label "Type Metatype"@en;
+    rdfs:domain neo-schema:Digital_CHO_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Digital_CHO a rdfs:Class;
+    rdfs:label "Digital CHO";
+    rdfs:comment "A digital object intentionally created as art. "@en.
+Digital_CHO:has_name a rdf:Property;
+    rdfs:label "Names"@en;
+    rdfs:comment "Link to the reified Name collection."@en;
+    rdfs:domain neo-schema:Digital_CHO;
+    rdfs:range neo-schema:Name.
+Digital_CHO:has_identifier a rdf:Property;
+    rdfs:label "Identifiers"@en;
+    rdfs:comment "Link to the reified Identifier collection."@en;
+    rdfs:domain neo-schema:Digital_CHO;
+    rdfs:range neo-schema:Identifier.
+Digital_CHO:is_equivalent_to a rdf:Property;
+    rdfs:label "Equivalent Entity Record(s)"@en;
+    rdfs:comment "This field is used to document a URI which is meant to indicate an equivalence between the documented digital cultural heritage object and a resolvable, structured reference resource that stands as a document for this self same entity."@en;
+    rdfs:domain neo-schema:Digital_CHO;
+    rdfs:range rdfs:Resource.
+Digital_CHO:has_type a rdf:Property;
+    rdfs:label "Digital CHO Type(s)"@en;
+    rdfs:comment "Link to the reified Digital Cultural Heritage Type controlled list."@en;
+    rdfs:domain neo-schema:Digital_CHO;
+    rdfs:range neo-schema:Digital_CHO_Types.
+Digital_CHO:has_classification_status a rdf:Property;
+    rdfs:label "Classification Status"@en;
+    rdfs:comment "Link to the reified Classification Status collection."@en;
+    rdfs:domain neo-schema:Digital_CHO;
+    rdfs:range neo-schema:Classification_Status.
+Digital_CHO:has_counterpart a rdf:Property;
+    rdfs:label "Counterpart(s)"@en;
+    rdfs:comment "Used to document the similarity between two entities, including its contextual and temporal validity."@en;
+    rdfs:domain neo-schema:Digital_CHO;
+    rdfs:range neo-schema:Similarity_Status.
+Digital_CHO:has_access_point a rdf:Property;
+    rdfs:label "Access Point(s)"@en;
+    rdfs:comment "This field is used to indicate a URL at which a digital resource can be found.\n\n"@en;
+    rdfs:domain neo-schema:Digital_CHO;
+    rdfs:range neo-schema:Link.
+Digital_CHO:has_digital_creation_event a rdf:Property;
+    rdfs:label "Creation Event"@en;
+    rdfs:comment "Link to the reified Creation collection."@en;
+    rdfs:domain neo-schema:Digital_CHO;
+    rdfs:range neo-schema:Digital_Creation.
+Digital_CHO:has_dimension a rdf:Property;
+    rdfs:label "Dimension(s)"@en;
+    rdfs:comment "Link to the reified Dimension collection."@en;
+    rdfs:domain neo-schema:Digital_CHO;
+    rdfs:range neo-schema:Dimension.
+Digital_CHO:has_ownership_status a rdf:Property;
+    rdfs:label "Ownership Status"@en;
+    rdfs:comment "Links to the Ownership Status collection to document an actor's ownership of an object and its contextual and temporal validity."@en;
+    rdfs:domain neo-schema:Digital_CHO;
+    rdfs:range neo-schema:Ownership_Status.
+Digital_CHO:has_inventory_event a rdf:Property;
+    rdfs:label "Inventory Event(s)"@en;
+    rdfs:comment "Used to document an inventory event involving an object at a specific point in time within a broader activity, such as a provenance event."@en;
+    rdfs:domain neo-schema:Digital_CHO;
+    rdfs:range neo-schema:Inventory_Event.
+Digital_CHO:has_reconstruction_event a rdf:Property;
+    rdfs:label "Reconstruction(s)"@en;
+    rdfs:comment "Links to the Reconstruction collection to document the associated reconstruction."@en;
+    rdfs:domain neo-schema:Digital_CHO;
+    rdfs:range neo-schema:Reconstruction.
+Digital_CHO:has_part a rdf:Property;
+    rdfs:label "Digital Media Component(s)"@en;
+    rdfs:comment "This field is used to link the documented digital cultural heritage object to digital object of which it forms a part.\n\n"@en;
+    rdfs:domain neo-schema:Digital_CHO;
+    rdfs:range neo-schema:Digital_Media.
+Digital_CHO:is_part_of_work a rdf:Property;
+    rdfs:label "Part of Abstract Work(s)"@en;
+    rdfs:domain neo-schema:Digital_CHO;
+    rdfs:range neo-schema:Abstract_Work.
+Digital_CHO:is_described_by a rdf:Property;
+    rdfs:label "Descriptions"@en;
+    rdfs:comment "Link to the reified Statement collection."@en;
+    rdfs:domain neo-schema:Digital_CHO;
+    rdfs:range neo-schema:Statement.
+Digital_CHO:has_right a rdf:Property;
+    rdfs:label "Rights"@en;
+    rdfs:comment "Link to the reified Right collection."@en;
+    rdfs:domain neo-schema:Digital_CHO;
+    rdfs:range neo-schema:Rights.
+Digital_CHO:has_representation a rdf:Property;
+    rdfs:label "Depicting Images"@en;
+    rdfs:domain neo-schema:Digital_CHO;
+    rdfs:range neo-schema:Representation.
+Digital_CHO:has_link a rdf:Property;
+    rdfs:label "Links"@en;
+    rdfs:domain neo-schema:Digital_CHO;
+    rdfs:range neo-schema:Link.
+Digital_CHO:has_digital_reference a rdf:Property;
+    rdfs:label "Digital References"@en;
+    rdfs:comment "Link to the reified Digital Reference collection."@en;
+    rdfs:domain neo-schema:Digital_CHO;
+    rdfs:range neo-schema:Digital_Reference.
+Digital_CHO:has_source_reference a rdf:Property;
+    rdfs:label "Source References"@en;
+    rdfs:comment "This field is used to link the documented digital cultural heritage object to an instance of textual work which describes or documents it."@en;
+    rdfs:domain neo-schema:Digital_CHO;
+    rdfs:range neo-schema:Referential_Status.
+neo-schema:Digital_Service_Types a rdfs:Class;
+    rdfs:label "Digital Service Types";
+    rdfs:comment "A controlled list of types used to classify digital services."@en.
+Digital_Service_Types:URI a rdf:Property;
+    rdfs:label "URI";
+    rdfs:domain neo-schema:Digital_Service_Types;
+    rdfs:range rdfs:Resource.
+Digital_Service_Types:has_digital_service_metatype a rdf:Property;
+    rdfs:label "Digital Service Metatype"@en;
+    rdfs:domain neo-schema:Digital_Service_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Digital_Service a rdfs:Class;
+    rdfs:label "Digital Service";
+    rdfs:comment "This collection of fields enables the documentation a digital service that enables access to a digital object.\n\n"@en.
+Digital_Service:has_digital_service_access_point a rdf:Property;
+    rdfs:label "Digital Service Access Point"@en;
+    rdfs:comment "This field is used to indicate access points which a digital service provides for a digital object that it serves.\n\n"@en;
+    rdfs:domain neo-schema:Digital_Service;
+    rdfs:range rdfs:Resource.
+Digital_Service:has_digital_service_conformance a rdf:Property;
+    rdfs:label "Digital Service Conformance"@en;
+    rdfs:comment "This field is used to link the digital resource provision service to a string that describes the kind of standard to which it conforms.\n\n"@en;
+    rdfs:domain neo-schema:Digital_Service;
+    rdfs:range neo-schema:Digital_Media.
+Digital_Service:has_digital_service_statement a rdf:Property;
+    rdfs:label "Statement about Digital Service"@en;
+    rdfs:comment "This field is used to link the documented digital resource provision service to a statement that describes it.\n\n"@en;
+    rdfs:domain neo-schema:Digital_Service;
+    rdfs:range neo-schema:Statement.
+Digital_Service:has_digital_service_type a rdf:Property;
+    rdfs:label "Digital Service Type"@en;
+    rdfs:comment "This field is used to record the formal type of the documented digital resource provision service.\n\n"@en;
+    rdfs:domain neo-schema:Digital_Service;
+    rdfs:range neo-schema:Digital_Service_Types.
+neo-schema:Inscription_Position_Types a rdfs:Class;
+    rdfs:label "Inscription Position Types";
+    rdfs:comment "A controlled list of types used to classify the positions of inscriptions."@en.
+Inscription_Position_Types:URI a rdf:Property;
+    rdfs:label "URI";
+    rdfs:domain neo-schema:Inscription_Position_Types;
+    rdfs:range rdfs:Resource.
+Inscription_Position_Types:has_inscription_position_metatype a rdf:Property;
+    rdfs:label "Inscription Position Metatype"@en;
+    rdfs:domain neo-schema:Inscription_Position_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Inscription_Types a rdfs:Class;
+    rdfs:label "Inscription Types";
+    rdfs:comment "A controlled list of types used to classify inscriptions."@en.
+Inscription_Types:URI a rdf:Property;
+    rdfs:label "URI";
+    rdfs:domain neo-schema:Inscription_Types;
+    rdfs:range rdfs:Resource.
+Inscription_Types:has_inscription_metatype a rdf:Property;
+    rdfs:label "Inscription Metatype"@en;
+    rdfs:domain neo-schema:Inscription_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Inscription a rdfs:Class;
+    rdfs:label "Inscription";
+    rdfs:comment "A collection of fields used to document an inscription on an entity."@en.
+Inscription:has_inscription_content a rdf:Property;
+    rdfs:label "Inscription"@en;
+    rdfs:comment "Used to record the content of an inscription."@en;
+    rdfs:domain neo-schema:Inscription;
+    rdfs:range xsd:string.
+Inscription:has_inscription_type a rdf:Property;
+    rdfs:label "Inscription Type"@en;
+    rdfs:comment "Used to classify the type of inscription."@en;
+    rdfs:domain neo-schema:Inscription;
+    rdfs:range neo-schema:Inscription_Types.
+Inscription:has_inscription_position a rdf:Property;
+    rdfs:label "Inscription Position"@en;
+    rdfs:comment "Used to record the position of the inscription on the entity."@en;
+    rdfs:domain neo-schema:Inscription;
+    rdfs:range neo-schema:Inscription_Position_Types.
+Inscription:has_inscription_technique a rdf:Property;
+    rdfs:label "Inscription Technique"@en;
+    rdfs:domain neo-schema:Inscription;
+    rdfs:range neo-schema:Techniques.
+Inscription:has_inscription_statement a rdf:Property;
+    rdfs:label "Inscription Statement"@en;
+    rdfs:comment "Used to record the statement or text contained in an inscription."@en;
+    rdfs:domain neo-schema:Inscription;
+    rdfs:range neo-schema:Statement.
+Inscription:has_inscription_language a rdf:Property;
+    rdfs:label "Inscription Language"@en;
+    rdfs:domain neo-schema:Inscription;
+    rdfs:range neo-schema:Languages.
+Inscription:has_inscription_source_reference a rdf:Property;
+    rdfs:label "Inscription Source Reference"@en;
+    rdfs:domain neo-schema:Inscription.
+neo-schema:Modification a rdfs:Class;
+    rdfs:label "Modification";
+    rdfs:comment "This collection of fields enables the documentation of a modification event that has occurred to a physical object.\n\n"@en.
+Modification:has_modification_actor a rdf:Property;
+    rdfs:label "Modification Actor"@en;
+    rdfs:comment "This field is used to link the documented modification activity to an actor responsible for carrying it out.\n\n"@en;
+    rdfs:domain neo-schema:Modification.
+Modification:has_modification_actor_role a rdf:Property;
+    rdfs:label "Modification Actor's Role"@en;
+    rdfs:comment "Specifies the role of an actor in a modification event."@en;
+    rdfs:domain neo-schema:Modification;
+    rdfs:range neo-schema:Roles.
+Modification:has_modification_location a rdf:Property;
+    rdfs:label "Modification Location"@en;
+    rdfs:comment "This field is used to link the documented modification activity to a location at which it was carried out.\n\n"@en;
+    rdfs:domain neo-schema:Modification;
+    rdfs:range neo-schema:Place.
+Modification:has_modification_timespan a rdf:Property;
+    rdfs:label "Modification Timespan"@en;
+    rdfs:comment "This field is used to link the documented modification activity to an instance of time-span recording the temporal extent of the activity.\n\n"@en;
+    rdfs:domain neo-schema:Modification;
+    rdfs:range neo-schema:Timespan.
+Modification:has_modification_statement a rdf:Property;
+    rdfs:label "Modification Statement"@en;
+    rdfs:comment "This field is used to link the documented modification activity to a statement that describes it.\n\n"@en;
+    rdfs:domain neo-schema:Modification;
+    rdfs:range neo-schema:Statement.
+neo-schema:Object_Types a rdfs:Class;
+    rdfs:label "Object Types";
+    rdfs:comment "A controlled list of types used to classify objects."@en.
+Object_Types:has_type_concept a rdf:Property;
+    rdfs:label "Type"@en;
+    rdfs:domain neo-schema:Object_Types;
+    rdfs:range neo-schema:Concept.
+Object_Types:has_type_metatype a rdf:Property;
+    rdfs:label "Type Metatype"@en;
+    rdfs:domain neo-schema:Object_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Ownership_Context_Types a rdfs:Class;
+    rdfs:label "Ownership Context Types";
+    rdfs:comment "A controlled list of types used to classify the context of ownership."@en.
+Ownership_Context_Types:URI a rdf:Property;
+    rdfs:label "URI";
+    rdfs:domain neo-schema:Ownership_Context_Types;
+    rdfs:range rdfs:Resource.
+Ownership_Context_Types:has_ownership_context_metatype a rdf:Property;
+    rdfs:label "Ownership Context Metatype"@en;
+    rdfs:domain neo-schema:Ownership_Context_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Ownership_Status a rdfs:Class;
+    rdfs:label "Ownership Status";
+    rdfs:comment "This collection of fields enables the documentation of an actor's ownership of an object, recording further information about that ownership status in regards to the contextual and temporal extent of its validity.\n\n"@en.
+Ownership_Status:has_owner a rdf:Property;
+    rdfs:label "Owner"@en;
+    rdfs:comment "This field is used to link the documented entity to a person whose custodianship is attributed to it in the ownership status.\n\n"@en;
+    rdfs:domain neo-schema:Ownership_Status.
+Ownership_Status:has_owner_role a rdf:Property;
+    rdfs:label "Owner's Role"@en;
+    rdfs:comment "Specifies the role of an actor as the owner of an object."@en;
+    rdfs:domain neo-schema:Ownership_Status;
+    rdfs:range neo-schema:Roles.
+Ownership_Status:has_ownership_geographic_scope a rdf:Property;
+    rdfs:label "Ownership Status Geographic Scope"@en;
+    rdfs:comment "This field is used to record the geographic extent of the Ownership Status ascribed to the documented entity.\n\n"@en;
+    rdfs:domain neo-schema:Ownership_Status;
+    rdfs:range neo-schema:Place.
+Ownership_Status:has_ownership_context_type a rdf:Property;
+    rdfs:label "Ownership Context Type"@en;
+    rdfs:comment "This field is used to record the type of event that provides a context of the documented entity's ownership status.\n\n"@en;
+    rdfs:domain neo-schema:Ownership_Status;
+    rdfs:range neo-schema:Ownership_Context_Types.
+Ownership_Status:has_ownership_timespan a rdf:Property;
+    rdfs:label "Ownership Timespan"@en;
+    rdfs:comment "This field is used to link the documented entity's ownership status to an instance of time-span recording the temporal extent of that status.\n\n"@en;
+    rdfs:domain neo-schema:Ownership_Status;
+    rdfs:range neo-schema:Timespan.
+Ownership_Status:has_ownership_statement a rdf:Property;
+    rdfs:label "Ownership Statement"@en;
+    rdfs:comment "This field is used to link the documented entity's ownership status to a statement that describes it.\n\n"@en;
+    rdfs:domain neo-schema:Ownership_Status;
+    rdfs:range neo-schema:Statement.
+neo-schema:Period a rdfs:Class;
+    rdfs:label "Period";
+    rdfs:comment "A span of time with its own historical or cultural coherence - an era, a style, a phase.\n"@en.
+Period:has_name a rdf:Property;
+    rdfs:label "Names"@en;
+    rdfs:comment "Link to the reified Name collection."@en;
+    rdfs:domain neo-schema:Period;
+    rdfs:range neo-schema:Name.
+Period:has_identifier a rdf:Property;
+    rdfs:label "Identifiers"@en;
+    rdfs:comment "Link to the reified Identifier collection."@en;
+    rdfs:domain neo-schema:Period;
+    rdfs:range neo-schema:Identifier.
+Period:is_equivalent_to a rdf:Property;
+    rdfs:label "Equivalent Entity Record(s)"@en;
+    rdfs:comment "This field is used to document a URI which is meant to indicate an equivalence between the documented period and a resolvable, structured reference resource that stands as a document for this self same entity."@en;
+    rdfs:domain neo-schema:Period;
+    rdfs:range rdfs:Resource.
+Period:has_type a rdf:Property;
+    rdfs:label "Period Type"@en;
+    rdfs:comment "Link to the reified period Type controlled list."@en;
+    rdfs:domain neo-schema:Period;
+    rdfs:range neo-schema:Period_Types.
+Period:has_classification_status a rdf:Property;
+    rdfs:label "Classification Status"@en;
+    rdfs:comment "Link to the reified Classification Status collection."@en;
+    rdfs:domain neo-schema:Period;
+    rdfs:range neo-schema:Classification_Status.
+Period:has_timespan a rdf:Property;
+    rdfs:label "Timespan"@en;
+    rdfs:comment "Used to document the temporal extent of a period, including its beginning and end dates."@en;
+    rdfs:domain neo-schema:Period;
+    rdfs:range neo-schema:Timespan.
+Period:is_part_of a rdf:Property;
+    rdfs:label "Part of Period"@en;
+    rdfs:comment "This field is used to link the documented period to the broader period of which it forms a part."@en;
+    rdfs:domain neo-schema:Period;
+    rdfs:range neo-schema:Period.
+Period:has_digital_reference a rdf:Property;
+    rdfs:label "Digital References"@en;
+    rdfs:comment "Link to the reified Digital Reference collection."@en;
+    rdfs:domain neo-schema:Period;
+    rdfs:range neo-schema:Digital_Reference.
+Period:has_source_reference a rdf:Property;
+    rdfs:label "Source References"@en;
+    rdfs:comment "This field is used to link the documented period to an instance of textual work which describes or documents it."@en;
+    rdfs:domain neo-schema:Period;
+    rdfs:range neo-schema:Referential_Status.
+neo-schema:Physical_Locative_Status a rdfs:Class;
+    rdfs:label "Physical Locative Status";
+    rdfs:comment "This collection of fields enables the documentation of a physical object's location, recording further information about that locative status in regards to the contextual and temporal extent of its validity.\n\n"@en.
+Physical_Locative_Status:has_physical_location a rdf:Property;
+    rdfs:label "Ascribed Location"@en;
+    rdfs:comment "This field is used to link the documented entity to a place, attributed to the entity in the physical locative status.\n\n"@en;
+    rdfs:domain neo-schema:Physical_Locative_Status;
+    rdfs:range neo-schema:Place.
+Physical_Locative_Status:has_physical_locative_relation a rdf:Property;
+    rdfs:label "Ascribed Physical Locative Relation"@en;
+    rdfs:comment "This field is used to record the property type that corresponds to the institutional fact modelling contained in the collection.\n\n"@en;
+    rdfs:domain neo-schema:Physical_Locative_Status;
+    rdfs:range neo-schema:Relationship_Types.
+Physical_Locative_Status:has_physical_locative_timespan a rdf:Property;
+    rdfs:label "Physical Locative Status Timespan"@en;
+    rdfs:comment "This field is used to link the documented entity's physical locative status to an instance of time-span recording the temporal extent of that status.\n\n"@en;
+    rdfs:domain neo-schema:Physical_Locative_Status;
+    rdfs:range neo-schema:Timespan.
+Physical_Locative_Status:has_physical_locative_statement a rdf:Property;
+    rdfs:label "Physical Locative Status Statement"@en;
+    rdfs:comment "This field is used to link the documented entity's physical locative status to a statement that describes it.\n\n"@en;
+    rdfs:domain neo-schema:Physical_Locative_Status;
+    rdfs:range neo-schema:Statement.
+neo-schema:Provenance_Types a rdfs:Class;
+    rdfs:label "Provenance Types";
+    rdfs:comment "A controlled list of types used to classify provenance information."@en.
+Provenance_Types:has_type_concept a rdf:Property;
+    rdfs:label "Type"@en;
+    rdfs:domain neo-schema:Provenance_Types;
+    rdfs:range neo-schema:Concept.
+Provenance_Types:has_type_metatype a rdf:Property;
+    rdfs:label "Type Metatype"@en;
+    rdfs:domain neo-schema:Provenance_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Provenance a rdfs:Class;
+    rdfs:label "Provenance";
+    rdfs:comment "A provenance event involving the gift, acquisition, inheritance, or transfer of an object.\n"@en.
+Provenance:has_name a rdf:Property;
+    rdfs:label "Names"@en;
+    rdfs:comment "Link to the reified Name collection."@en;
+    rdfs:domain neo-schema:Provenance;
+    rdfs:range neo-schema:Name.
+Provenance:has_identifier a rdf:Property;
+    rdfs:label "Identifiers"@en;
+    rdfs:comment "Link to the reified Identifier collection."@en;
+    rdfs:domain neo-schema:Provenance;
+    rdfs:range neo-schema:Identifier.
+Provenance:is_equivalent_to a rdf:Property;
+    rdfs:label "Equivalent Entity Record(s)"@en;
+    rdfs:comment "This field is used to document a URI which is meant to indicate an equivalence between the documented provenance and a resolvable, structured reference resource that stands as a document for this self same entity."@en;
+    rdfs:domain neo-schema:Provenance;
+    rdfs:range rdfs:Resource.
+Provenance:has_type a rdf:Property;
+    rdfs:label "Provenance Type(s)"@en;
+    rdfs:comment "Link to the reified provenance Type controlled list."@en;
+    rdfs:domain neo-schema:Provenance;
+    rdfs:range neo-schema:Provenance_Types.
+Provenance:has_classification_status a rdf:Property;
+    rdfs:label "Classification Status"@en;
+    rdfs:comment "Link to the reified Classification Status collection."@en;
+    rdfs:domain neo-schema:Provenance;
+    rdfs:range neo-schema:Classification_Status.
+Provenance:has_acquisition_event a rdf:Property;
+    rdfs:label "Acquisition(s)"@en;
+    rdfs:comment "Link to the reified acquisition collection."@en;
+    rdfs:domain neo-schema:Provenance;
+    rdfs:range neo-schema:Acquisition.
+Provenance:has_custody_transfer_event a rdf:Property;
+    rdfs:label "Transfer(s) of Custody"@en;
+    rdfs:comment "Link to the reified transfer of custody collection."@en;
+    rdfs:domain neo-schema:Provenance;
+    rdfs:range neo-schema:Transfer_of_Custody.
+Provenance:has_evental_locative_status a rdf:Property;
+    rdfs:label "Location"@en;
+    rdfs:comment "Link to the reified evental locative status collection."@en;
+    rdfs:domain neo-schema:Provenance;
+    rdfs:range neo-schema:Evental_Locative_Status.
+Provenance:is_described_by a rdf:Property;
+    rdfs:label "Descriptions"@en;
+    rdfs:comment "Link to the reified statement collection."@en;
+    rdfs:domain neo-schema:Provenance;
+    rdfs:range neo-schema:Statement.
+Provenance:has_digital_reference a rdf:Property;
+    rdfs:label "Digital References"@en;
+    rdfs:comment "Link to the reified Digital Reference collection."@en;
+    rdfs:domain neo-schema:Provenance;
+    rdfs:range neo-schema:Digital_Reference.
+Provenance:has_source_reference a rdf:Property;
+    rdfs:label "Source References"@en;
+    rdfs:comment "This field is used to link the documented provenance to an instance of textual work which describes or documents it."@en;
+    rdfs:domain neo-schema:Provenance;
+    rdfs:range neo-schema:Referential_Status.
+neo-schema:Reconstruction a rdfs:Class;
+    rdfs:label "Reconstruction";
+    rdfs:comment "A collection of fields used to document a reconstruction, including its details and associated information."@en.
+Reconstruction:has_reconstruction_actor a rdf:Property;
+    rdfs:label "Reconstruction Actor"@en;
+    rdfs:comment "Links to the an actor to record the actor involved in the reconstruction."@en;
+    rdfs:domain neo-schema:Reconstruction.
+Reconstruction:has_reconstruction_actor_role a rdf:Property;
+    rdfs:label "Reconstruction Actor Role"@en;
+    rdfs:comment "Specifies the role of an actor in the reconstruction."@en;
+    rdfs:domain neo-schema:Reconstruction;
+    rdfs:range neo-schema:Roles.
+Reconstruction:has_reconstruction_timespan a rdf:Property;
+    rdfs:label "Reconstruction Timespan"@en;
+    rdfs:comment "Used to record the time span during which the reconstruction took place."@en;
+    rdfs:domain neo-schema:Reconstruction;
+    rdfs:range neo-schema:Timespan.
+Reconstruction:has_reconstruction_statement a rdf:Property;
+    rdfs:label "Reconstruction Statement"@en;
+    rdfs:comment "Used to record a description or statement about the reconstruction."@en;
+    rdfs:domain neo-schema:Reconstruction;
+    rdfs:range neo-schema:Statement.
+neo-schema:Set a rdfs:Class;
+    rdfs:label "Set";
+    rdfs:comment "A group of items brought together and managed as a whole - a collection or holding. "@en.
+Set:has_name a rdf:Property;
+    rdfs:label "Names"@en;
+    rdfs:comment "Link to the reified Name collection."@en;
+    rdfs:domain neo-schema:Set;
+    rdfs:range neo-schema:Name.
+Set:has_identifier a rdf:Property;
+    rdfs:label "Identifiers"@en;
+    rdfs:comment "Link to the reified Identifier collection."@en;
+    rdfs:domain neo-schema:Set;
+    rdfs:range neo-schema:Identifier.
+Set:is_equivalent_to a rdf:Property;
+    rdfs:label "Equivalent Entity Record(s)"@en;
+    rdfs:comment "This field is used to document a URI which is meant to indicate an equivalence between the documented set and a resolvable, structured reference resource that stands as a document for this self same entity."@en;
+    rdfs:domain neo-schema:Set;
+    rdfs:range rdfs:Resource.
+Set:has_type a rdf:Property;
+    rdfs:label "Set Type"@en;
+    rdfs:comment "Link to the reified set Type controlled list."@en;
+    rdfs:domain neo-schema:Set;
+    rdfs:range neo-schema:Set_Types.
+Set:has_classification_status a rdf:Property;
+    rdfs:label "Classification Status"@en;
+    rdfs:comment "Link to the reified Classification Status collection."@en;
+    rdfs:domain neo-schema:Set;
+    rdfs:range neo-schema:Classification_Status.
+Set:has_link a rdf:Property;
+    rdfs:label "Links"@en;
+    rdfs:comment "Used to identify the digital object that carries information about the documented set."@en;
+    rdfs:domain neo-schema:Set;
+    rdfs:range neo-schema:Link.
+Set:has_creation_event a rdf:Property;
+    rdfs:label "Creation Event"@en;
+    rdfs:domain neo-schema:Set;
+    rdfs:range neo-schema:Creation.
+Set:has_representation a rdf:Property;
+    rdfs:label "Depicting Images"@en;
+    rdfs:domain neo-schema:Set;
+    rdfs:range neo-schema:Representation.
+Set:has_digital_reference a rdf:Property;
+    rdfs:label "Digital References"@en;
+    rdfs:comment "Link to the reified Digital Reference collection."@en;
+    rdfs:domain neo-schema:Set;
+    rdfs:range neo-schema:Digital_Reference.
+Set:has_source_reference a rdf:Property;
+    rdfs:label "Source References"@en;
+    rdfs:comment "This field is used to link the documented set to an instance of textual work which describes or documents it."@en;
+    rdfs:domain neo-schema:Set;
+    rdfs:range neo-schema:Referential_Status.
+neo-schema:Similarity_Status a rdfs:Class;
+    rdfs:label "Similarity Status";
+    rdfs:comment "This collection of fields enables the documentation of the similarity that holds between two two entities, recording further information about that similarity status in regards to the contextual and temporal extent of its validity.\n\n"@en.
+Similarity_Status:is_similar_to a rdf:Property;
+    rdfs:label "Similar to"@en;
+    rdfs:comment "This field is used to link the documented entity to another entity, to which it is considered to be the same or similar.\n\n"@en;
+    rdfs:domain neo-schema:Similarity_Status.
+Similarity_Status:has_similarity_relation a rdf:Property;
+    rdfs:label "Similarity Status Relation"@en;
+    rdfs:comment "This field is used to record the property type that corresponds to the institutional fact modelling contained in the collection.\n\n"@en;
+    rdfs:domain neo-schema:Similarity_Status;
+    rdfs:range neo-schema:Relationship_Types.
+Similarity_Status:has_similarity_timespan a rdf:Property;
+    rdfs:label "Similarity Status Timespan"@en;
+    rdfs:comment "This field is used to link the documented entity's similarity status to an instance of time-span recording the temporal extent of that status.\n\n"@en;
+    rdfs:domain neo-schema:Similarity_Status;
+    rdfs:range neo-schema:Timespan.
+Similarity_Status:has_similarity_statement a rdf:Property;
+    rdfs:label "Similarity Status Statement"@en;
+    rdfs:comment "This field is used to link the documented entity's similarity status to a statement that describes it.\n\n"@en;
+    rdfs:domain neo-schema:Similarity_Status;
+    rdfs:range neo-schema:Statement.
+neo-schema:Site_Relation a rdfs:Class;
+    rdfs:label "Site Relation";
+    rdfs:comment "A collection of fields used to document relationships between a site and other entities."@en.
+Site_Relation:has_site_relation_target a rdf:Property;
+    rdfs:label "Relation Range"@en;
+    rdfs:comment "Used to identify the entity involved in the site relation."@en;
+    rdfs:domain neo-schema:Site_Relation;
+    rdfs:range neo-schema:Site.
+Site_Relation:has_site_stratigraphic_relation a rdf:Property;
+    rdfs:label "Stratigraphic Relation"@en;
+    rdfs:comment "Used to specify the type of stratigraphic relation."@en;
+    rdfs:domain neo-schema:Site_Relation;
+    rdfs:range neo-schema:Site_Stratigraphic_Relation_Type.
+Site_Relation:has_site_physical_relation a rdf:Property;
+    rdfs:label "Physical Relation"@en;
+    rdfs:comment "Used to specify the type of physical relation."@en;
+    rdfs:domain neo-schema:Site_Relation;
+    rdfs:range neo-schema:Site_Physical_Relation_Type.
+Site_Relation:has_site_relation_timespan a rdf:Property;
+    rdfs:label "Relation Timespan"@en;
+    rdfs:comment "Used to record the time span during which the relationship applies."@en;
+    rdfs:domain neo-schema:Site_Relation;
+    rdfs:range neo-schema:Timespan.
+neo-schema:Site_Types a rdfs:Class;
+    rdfs:label "Site Types";
+    rdfs:comment "A controlled list of types used to classify sites."@en.
+Site_Types:has_type_concept a rdf:Property;
+    rdfs:label "Type"@en;
+    rdfs:domain neo-schema:Site_Types;
+    rdfs:range neo-schema:Concept.
+Site_Types:has_type_metatype a rdf:Property;
+    rdfs:label "Type Metatype"@en;
+    rdfs:domain neo-schema:Site_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Site a rdfs:Class;
+    rdfs:label "Site";
+    rdfs:comment "A place containing archaeological remains typically declared an archaeological site.\n"@en.
+Site:has_name a rdf:Property;
+    rdfs:label "Names"@en;
+    rdfs:comment "Link to the reified Name collection."@en;
+    rdfs:domain neo-schema:Site;
+    rdfs:range neo-schema:Name.
+Site:has_identifier a rdf:Property;
+    rdfs:label "Identifiers"@en;
+    rdfs:comment "Link to the reified Identifier collection."@en;
+    rdfs:domain neo-schema:Site;
+    rdfs:range neo-schema:Identifier.
+Site:is_equivalent_to a rdf:Property;
+    rdfs:label "Equivalent Entity Record(s)"@en;
+    rdfs:comment "This field is used to document a URI which is meant to indicate an equivalence between the documented site and a resolvable, structured reference resource that stands as a document for this self same entity."@en;
+    rdfs:domain neo-schema:Site;
+    rdfs:range rdfs:Resource.
+Site:has_type a rdf:Property;
+    rdfs:label "Site Type(s)"@en;
+    rdfs:comment "Link to the reified site Type controlled list."@en;
+    rdfs:domain neo-schema:Site;
+    rdfs:range neo-schema:Site_Types.
+Site:has_classification_status a rdf:Property;
+    rdfs:label "Classification Status"@en;
+    rdfs:comment "Link to the reified Classification Status collection."@en;
+    rdfs:domain neo-schema:Site;
+    rdfs:range neo-schema:Classification_Status.
+Site:has_dimension a rdf:Property;
+    rdfs:label "Dimension(s)"@en;
+    rdfs:comment "Link to the reified Dimension collection."@en;
+    rdfs:domain neo-schema:Site;
+    rdfs:range neo-schema:Dimension.
+Site:has_condition_state a rdf:Property;
+    rdfs:label "Condition State(s)"@en;
+    rdfs:comment "This field is used to indicate a condition state type that has been attributed to the documented site."@en;
+    rdfs:domain neo-schema:Site;
+    rdfs:range neo-schema:Condition_State.
+Site:has_dating_status a rdf:Property;
+    rdfs:label "Dating Status"@en;
+    rdfs:comment "Used to record the dating information associated with the entity."@en;
+    rdfs:domain neo-schema:Site;
+    rdfs:range neo-schema:Dating_Status.
+Site:has_physical_locative_status a rdf:Property;
+    rdfs:label "Location"@en;
+    rdfs:domain neo-schema:Site;
+    rdfs:range neo-schema:Physical_Locative_Status.
+Site:is_part_of a rdf:Property;
+    rdfs:label "Part of Site(s)"@en;
+    rdfs:domain neo-schema:Site;
+    rdfs:range neo-schema:Site.
+Site:has_site_relation a rdf:Property;
+    rdfs:label "Site Relation(s)"@en;
+    rdfs:comment "Link to the reified site relation collection."@en;
+    rdfs:domain neo-schema:Site;
+    rdfs:range neo-schema:Site_Relation.
+Site:is_described_by a rdf:Property;
+    rdfs:label "Descriptions"@en;
+    rdfs:comment "Link to the reified Statement collection."@en;
+    rdfs:domain neo-schema:Site;
+    rdfs:range neo-schema:Statement.
+Site:has_representation a rdf:Property;
+    rdfs:label "Depicting Images"@en;
+    rdfs:domain neo-schema:Site;
+    rdfs:range neo-schema:Representation.
+Site:has_link a rdf:Property;
+    rdfs:label "Links"@en;
+    rdfs:comment "Used to identify the digital object that carries information about the documented site."@en;
+    rdfs:domain neo-schema:Site;
+    rdfs:range neo-schema:Link.
+Site:has_digital_reference a rdf:Property;
+    rdfs:label "Digital References"@en;
+    rdfs:comment "Link to the reified Digital Reference collection."@en;
+    rdfs:domain neo-schema:Site;
+    rdfs:range neo-schema:Digital_Reference.
+Site:has_source_reference a rdf:Property;
+    rdfs:label "Source References"@en;
+    rdfs:comment "This field is used to link the documented site to an instance of textual work which describes or documents it."@en;
+    rdfs:domain neo-schema:Site;
+    rdfs:range neo-schema:Referential_Status.
+neo-schema:Social_Relation_Status a rdfs:Class;
+    rdfs:label "Social Relation Status";
+    rdfs:comment "This collection of fields enables the documentation of a social relation that holds between two actors, recording further information about that status in regards to the contextual and temporal extent of its validity."@en.
+Social_Relation_Status:has_social_relation_target a rdf:Property;
+    rdfs:label "Social Relation Status Target"@en;
+    rdfs:comment "This field is used to link the documented entity to another actor, in relation to whom it holds the social relation status attributed to it."@en;
+    rdfs:domain neo-schema:Social_Relation_Status.
+Social_Relation_Status:has_ascribed_social_relation a rdf:Property;
+    rdfs:label "Ascribed Social Relation"@en;
+    rdfs:comment "This field is used to record the property type that corresponds to the institutional fact modelling contained in the collection."@en;
+    rdfs:domain neo-schema:Social_Relation_Status;
+    rdfs:range neo-schema:Relationship_Types.
+Social_Relation_Status:has_social_relation_timespan a rdf:Property;
+    rdfs:label "Social Relation Status Timespan"@en;
+    rdfs:comment "This field is used to link the documented entity's social relation status to an instance of time-span recording the temporal extent of that status."@en;
+    rdfs:domain neo-schema:Social_Relation_Status;
+    rdfs:range neo-schema:Timespan.
+Social_Relation_Status:has_social_relation_statement a rdf:Property;
+    rdfs:label "Social Relation Status Statement"@en;
+    rdfs:comment "This field is used to link the documented entity's social relation status to a statement that describes it."@en;
+    rdfs:domain neo-schema:Social_Relation_Status;
+    rdfs:range neo-schema:Statement.
+neo-schema:Text_Carried_Types a rdfs:Class;
+    rdfs:label "Text Carried Types";
+    rdfs:comment "A controlled list of types used to classify text carried by an entity."@en.
+Text_Carried_Types:URI a rdf:Property;
+    rdfs:label "URI";
+    rdfs:domain neo-schema:Text_Carried_Types;
+    rdfs:range rdfs:Resource.
+Text_Carried_Types:has_text_carried_metatype a rdf:Property;
+    rdfs:label "Text Carried Metatype"@en;
+    rdfs:domain neo-schema:Text_Carried_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Text_Carried a rdfs:Class;
+    rdfs:label "Text Carried";
+    rdfs:comment "A collection of fields used to document text-bearing content and its type."@en.
+Text_Carried:has_text_carried_content a rdf:Property;
+    rdfs:label "Text Carried"@en;
+    rdfs:comment "Used to record the text carried by an entity."@en;
+    rdfs:domain neo-schema:Text_Carried;
+    rdfs:range xsd:string.
+Text_Carried:has_text_carried_type a rdf:Property;
+    rdfs:label "Text Carried Type"@en;
+    rdfs:comment "Used to classify the type of text carried by an entity."@en;
+    rdfs:domain neo-schema:Text_Carried;
+    rdfs:range neo-schema:Text_Carried_Types.
+neo-schema:Transfer_of_Custody a rdfs:Class;
+    rdfs:label "Transfer of Custody";
+    rdfs:comment "This collection of fields enables the documentation of the parameters involved in the transfer of custody of a physical thing - e.g. an artwork or built work - from one actor to another actor, such as the time it occurred, where it happened, who carried out the action and so on.\n\n"@en.
+Transfer_of_Custody:has_custody_transfer_recipient a rdf:Property;
+    rdfs:label "Custody Received"@en;
+    rdfs:comment "This field is used to link the documented transfer of custody to the actor to whom the custody was transferred.\n\n"@en;
+    rdfs:domain neo-schema:Transfer_of_Custody.
+Transfer_of_Custody:has_custody_transfer_source a rdf:Property;
+    rdfs:label "Custody Received From"@en;
+    rdfs:comment "This field is used to link the documented transfer of custody to the actor from custody was transferred.\n\n"@en;
+    rdfs:domain neo-schema:Transfer_of_Custody.
+Transfer_of_Custody:has_custody_transfer_timespan a rdf:Property;
+    rdfs:label "Transfer of Custody Timespan"@en;
+    rdfs:comment "This field is used to link the documented transfer of custody to an instance of time-span recording the temporal extent of the activity.\n\n"@en;
+    rdfs:domain neo-schema:Transfer_of_Custody;
+    rdfs:range neo-schema:Timespan.
+Transfer_of_Custody:has_custody_transfer_statement a rdf:Property;
+    rdfs:label "Transfer of Custody Statement"@en;
+    rdfs:comment "This field is used to link the documented transfer of custody to a statement that describes it.\n\n"@en;
+    rdfs:domain neo-schema:Transfer_of_Custody;
+    rdfs:range neo-schema:Statement.
+neo-schema:Archival_Object a rdfs:Class;
+    rdfs:label "Archival Object";
+    rdfs:comment "A unit of archival description - fonds, series, file or item - kept by an archive."@en.
+Archival_Object:has_name a rdf:Property;
+    rdfs:label "Names"@en;
+    rdfs:comment "Link to the reified Name collection."@en;
+    rdfs:domain neo-schema:Archival_Object;
+    rdfs:range neo-schema:Name.
+Archival_Object:has_identifier a rdf:Property;
+    rdfs:label "Identifiers"@en;
+    rdfs:comment "Link to the reified Identifier collection."@en;
+    rdfs:domain neo-schema:Archival_Object;
+    rdfs:range neo-schema:Identifier.
+Archival_Object:is_equivalent_to a rdf:Property;
+    rdfs:label "Equivalent Entity Record(s)"@en;
+    rdfs:comment "This field is used to document a URI which is meant to indicate an equivalence between the documented archival object and a resolvable, structured reference resource that stands as a document for this self same entity."@en;
+    rdfs:domain neo-schema:Archival_Object;
+    rdfs:range rdfs:Resource.
+Archival_Object:has_type a rdf:Property;
+    rdfs:label "Archival Object Type(s)"@en;
+    rdfs:comment "Link to the reified Archival Object Types controlled lists."@en;
+    rdfs:domain neo-schema:Archival_Object;
+    rdfs:range neo-schema:Archival_Object_Types.
+Archival_Object:has_classification_status a rdf:Property;
+    rdfs:label "Classification Status"@en;
+    rdfs:comment "Link to the reified Classification Status collection."@en;
+    rdfs:domain neo-schema:Archival_Object;
+    rdfs:range neo-schema:Classification_Status.
+Archival_Object:has_condition_state a rdf:Property;
+    rdfs:label "Condition State(s)"@en;
+    rdfs:comment "This field is used to indicate a condition state type that has been attributed to the documented archival object."@en;
+    rdfs:domain neo-schema:Archival_Object;
+    rdfs:range neo-schema:Condition_State.
+Archival_Object:has_counterpart a rdf:Property;
+    rdfs:label "Counterpart(s)"@en;
+    rdfs:comment "Link to the reified Similarity Status collection."@en;
+    rdfs:domain neo-schema:Archival_Object;
+    rdfs:range neo-schema:Similarity_Status.
+Archival_Object:has_production_event a rdf:Property;
+    rdfs:label "Production"@en;
+    rdfs:comment "Link to the reified production collection."@en;
+    rdfs:domain neo-schema:Archival_Object;
+    rdfs:range neo-schema:Production.
+Archival_Object:has_dimension a rdf:Property;
+    rdfs:label "Dimension(s)"@en;
+    rdfs:comment "Link to the reified Dimension collection."@en;
+    rdfs:domain neo-schema:Archival_Object;
+    rdfs:range neo-schema:Dimension.
+Archival_Object:has_physical_locative_status a rdf:Property;
+    rdfs:label "Permanent Location"@en;
+    rdfs:comment "This field is used to link the documented archival object with the instance of place that stands as its permanent location.\n\n"@en;
+    rdfs:domain neo-schema:Archival_Object;
+    rdfs:range neo-schema:Physical_Locative_Status.
+Archival_Object:is_member_of_set a rdf:Property;
+    rdfs:label "Part of Collection"@en;
+    rdfs:comment "This field is used to link the documented archival object to a set of which it is a member.\n\n"@en;
+    rdfs:domain neo-schema:Archival_Object;
+    rdfs:range neo-schema:Set.
+Archival_Object:carries_text a rdf:Property;
+    rdfs:label "Text(s) Carried"@en;
+    rdfs:comment "Link to the reified text carried collection."@en;
+    rdfs:domain neo-schema:Archival_Object;
+    rdfs:range neo-schema:Text_Carried.
+Archival_Object:is_described_by a rdf:Property;
+    rdfs:label "Descriptions"@en;
+    rdfs:comment "Link to the reified Statement collection."@en;
+    rdfs:domain neo-schema:Archival_Object;
+    rdfs:range neo-schema:Statement.
+Archival_Object:has_right a rdf:Property;
+    rdfs:label "Rights"@en;
+    rdfs:comment "Link to the reified Rights collection."@en;
+    rdfs:domain neo-schema:Archival_Object;
+    rdfs:range neo-schema:Rights.
+Archival_Object:has_representation a rdf:Property;
+    rdfs:label "Depicting Images"@en;
+    rdfs:domain neo-schema:Archival_Object;
+    rdfs:range neo-schema:Representation.
+Archival_Object:has_digital_reference a rdf:Property;
+    rdfs:label "Digital References"@en;
+    rdfs:comment "Link to the reified Digital Reference collection."@en;
+    rdfs:domain neo-schema:Archival_Object;
+    rdfs:range neo-schema:Digital_Reference.
+Archival_Object:has_link a rdf:Property;
+    rdfs:label "Links"@en;
+    rdfs:comment "Used to identify the digital object that carries information about the documented archival object."@en;
+    rdfs:domain neo-schema:Archival_Object;
+    rdfs:range neo-schema:Link.
+Archival_Object:has_source_reference a rdf:Property;
+    rdfs:label "Source References"@en;
+    rdfs:comment "This field is used to link the documented archival object to an instance of textual work which describes or documents it."@en;
+    rdfs:domain neo-schema:Archival_Object;
+    rdfs:range neo-schema:Referential_Status.
+neo-schema:Ascribed_Classification_Types a rdfs:Class;
+    rdfs:label "Ascribed Classification Types";
+    rdfs:comment "A controlled list of types used to classify ascribed classifications."@en.
+Ascribed_Classification_Types:URI a rdf:Property;
+    rdfs:label "URI";
+    rdfs:domain neo-schema:Ascribed_Classification_Types;
+    rdfs:range rdfs:Resource.
+Ascribed_Classification_Types:has_classification_metatype a rdf:Property;
+    rdfs:label "Classification Metatype"@en;
+    rdfs:domain neo-schema:Ascribed_Classification_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Classification_Status_Type a rdfs:Class;
+    rdfs:label "Classification Status Type";
+    rdfs:comment "A controlled list of types used to classify classification statuses."@en.
+Classification_Status_Type:URI a rdf:Property;
+    rdfs:label "URI";
+    rdfs:domain neo-schema:Classification_Status_Type;
+    rdfs:range rdfs:Resource.
+Classification_Status_Type:has_classification_status_metatype a rdf:Property;
+    rdfs:label "Classification Status Metatype"@en;
+    rdfs:domain neo-schema:Classification_Status_Type;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Classification_Status a rdfs:Class;
+    rdfs:label "Classification Status";
+    rdfs:comment "This collection of fields enables the documentation of the classification status that holds for an entity, recording further information about that classificatory status in regards to the contextual and temporal extent of its validity.\n"@en.
+Classification_Status:has_classification a rdf:Property;
+    rdfs:label "Classification"@en;
+    rdfs:comment "This field is used to record the classification, as a formal type, of the documented entity.\n\n"@en;
+    rdfs:domain neo-schema:Classification_Status;
+    rdfs:range neo-schema:Ascribed_Classification_Types.
+Classification_Status:has_classification_type a rdf:Property;
+    rdfs:label "Classification Type"@en;
+    rdfs:comment "This field is used to record the formal type of the documented entity's classificatory status.\n\n"@en;
+    rdfs:domain neo-schema:Classification_Status;
+    rdfs:range neo-schema:Classification_Status_Type.
+Classification_Status:has_classification_timespan a rdf:Property;
+    rdfs:label "Classification Timespan"@en;
+    rdfs:comment "This field is used to link the documented entity's classificatory status to an instance of time-span recording the temporal extent of that status.\n\n"@en;
+    rdfs:domain neo-schema:Classification_Status;
+    rdfs:range neo-schema:Timespan.
+Classification_Status:has_classification_statement a rdf:Property;
+    rdfs:label "Classification Statement"@en;
+    rdfs:comment "This field is used to link the documented entity's classificatory status to a statement that describes it.\n\n"@en;
+    rdfs:domain neo-schema:Classification_Status;
+    rdfs:range neo-schema:Statement.
+neo-schema:Data_Assignment_Types a rdfs:Class;
+    rdfs:label "Data Assignment Types";
+    rdfs:comment "A controlled list of types used to classify data assignments."@en.
+Data_Assignment_Types:URL a rdf:Property;
+    rdfs:label "URL";
+    rdfs:domain neo-schema:Data_Assignment_Types;
+    rdfs:range rdfs:Resource.
+Data_Assignment_Types:has_data_assignment_metatype a rdf:Property;
+    rdfs:label "Data Assignment Metatype"@en;
+    rdfs:domain neo-schema:Data_Assignment_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Residential_Status a rdfs:Class;
+    rdfs:label "Residential Status".
+Residential_Status:has_residence a rdf:Property;
+    rdfs:label "Ascribed Residence"@en;
+    rdfs:domain neo-schema:Residential_Status;
+    rdfs:range neo-schema:Place.
+Residential_Status:has_residential_relation a rdf:Property;
+    rdfs:label "Ascribed Residential Relation"@en;
+    rdfs:domain neo-schema:Residential_Status;
+    rdfs:range neo-schema:Concept.
+Residential_Status:has_residential_timespan a rdf:Property;
+    rdfs:label "Residential Status Timespan"@en;
+    rdfs:domain neo-schema:Residential_Status;
+    rdfs:range neo-schema:Timespan.
+Residential_Status:has_residential_statement a rdf:Property;
+    rdfs:label "Residential Status Statement"@en;
+    rdfs:domain neo-schema:Residential_Status;
+    rdfs:range neo-schema:Statement.
+neo-schema:Condition_State a rdfs:Class;
+    rdfs:label "Condition State".
+Condition_State:has_condition_state_type a rdf:Property;
+    rdfs:label "Condition State"@en;
+    rdfs:domain neo-schema:Condition_State;
+    rdfs:range neo-schema:Condition_State_Types.
+Condition_State:has_condition_state_timespan a rdf:Property;
+    rdfs:label "Condition State Timespan"@en;
+    rdfs:domain neo-schema:Condition_State;
+    rdfs:range neo-schema:Timespan.
+Condition_State:has_condition_state_statement a rdf:Property;
+    rdfs:label "Condition State Statement"@en;
+    rdfs:domain neo-schema:Condition_State;
+    rdfs:range neo-schema:Statement.
+neo-schema:Curation a rdfs:Class;
+    rdfs:label "Curation".
+Curation:has_curator a rdf:Property;
+    rdfs:label "Curator"@en;
+    rdfs:domain neo-schema:Curation.
+Curation:has_curator_role a rdf:Property;
+    rdfs:label "Curator Role"@en;
+    rdfs:domain neo-schema:Curation;
+    rdfs:range neo-schema:Roles.
+Curation:has_curation_timespan a rdf:Property;
+    rdfs:label "Curation Date"@en;
+    rdfs:domain neo-schema:Curation;
+    rdfs:range neo-schema:Timespan.
+Curation:has_curation_type a rdf:Property;
+    rdfs:label "Curation Type"@en;
+    rdfs:domain neo-schema:Curation;
+    rdfs:range neo-schema:Concept.
+neo-schema:Digital_Creation a rdfs:Class;
+    rdfs:label "Digital Creation".
+Digital_Creation:has_creation_creator a rdf:Property;
+    rdfs:label "Creator"@en;
+    rdfs:domain neo-schema:Digital_Creation.
+Digital_Creation:has_creation_creator_role a rdf:Property;
+    rdfs:label "Creator Role"@en;
+    rdfs:domain neo-schema:Digital_Creation;
+    rdfs:range neo-schema:Roles.
+Digital_Creation:has_creation_location a rdf:Property;
+    rdfs:label "Creation Event Location"@en;
+    rdfs:domain neo-schema:Digital_Creation;
+    rdfs:range neo-schema:Place.
+Digital_Creation:has_creation_used_object a rdf:Property;
+    rdfs:label "Creation Object Used"@en;
+    rdfs:domain neo-schema:Digital_Creation;
+    rdfs:range neo-schema:Cultural_Heritage_Object.
+Digital_Creation:has_creation_technique a rdf:Property;
+    rdfs:label "Creation Event Technique"@en;
+    rdfs:domain neo-schema:Digital_Creation;
+    rdfs:range neo-schema:Techniques.
+Digital_Creation:has_creation_type a rdf:Property;
+    rdfs:label "Creation Event Type"@en;
+    rdfs:domain neo-schema:Digital_Creation;
+    rdfs:range neo-schema:Creation_Event_Types.
+Digital_Creation:has_creation_source_reference a rdf:Property;
+    rdfs:label "Creation Event Source Reference"@en;
+    rdfs:domain neo-schema:Digital_Creation.
+Digital_Creation:has_creation_timespan a rdf:Property;
+    rdfs:label "Date of Creation Event"@en;
+    rdfs:domain neo-schema:Digital_Creation;
+    rdfs:range neo-schema:Timespan.
+Digital_Creation:has_creation_period a rdf:Property;
+    rdfs:label "Creation During"@en;
+    rdfs:domain neo-schema:Digital_Creation;
+    rdfs:range neo-schema:Period.
+neo-schema:Evental_Locative_Status a rdfs:Class;
+    rdfs:label "Evental Locative Status".
+Evental_Locative_Status:has_evental_location a rdf:Property;
+    rdfs:label "Ascribed Location"@en;
+    rdfs:domain neo-schema:Evental_Locative_Status;
+    rdfs:range neo-schema:Place.
+Evental_Locative_Status:has_evental_locative_relation a rdf:Property;
+    rdfs:label "Ascribed Evental Locative Relation"@en;
+    rdfs:domain neo-schema:Evental_Locative_Status;
+    rdfs:range neo-schema:Concept.
+Evental_Locative_Status:has_evental_locative_timespan a rdf:Property;
+    rdfs:label "Evental Locative Status Timespan"@en;
+    rdfs:domain neo-schema:Evental_Locative_Status;
+    rdfs:range neo-schema:Timespan.
+Evental_Locative_Status:has_evental_locative_statement a rdf:Property;
+    rdfs:label "Evental Locative Status Statement"@en;
+    rdfs:domain neo-schema:Evental_Locative_Status;
+    rdfs:range neo-schema:Statement.
+neo-schema:Exercise_of_Role a rdfs:Class;
+    rdfs:label "Exercise of Role".
+Exercise_of_Role:has_role_type a rdf:Property;
+    rdfs:label "Exercise of Role Type"@en;
+    rdfs:domain neo-schema:Exercise_of_Role;
+    rdfs:range neo-schema:Roles.
+Exercise_of_Role:has_role_actor a rdf:Property;
+    rdfs:label "Exercise of Role Actor"@en;
+    rdfs:domain neo-schema:Exercise_of_Role.
+neo-schema:Link a rdfs:Class;
+    rdfs:label "Link";
+    rdfs:comment "This collection of fields enables the description of the digital object through which the resource is digitally carried or shown."@en.
+Link:has_link_content a rdf:Property;
+    rdfs:label "Link"@en;
+    rdfs:comment "This field is used to provide the URI from which the digital object can be retrieved."@en;
+    rdfs:domain neo-schema:Link;
+    rdfs:range rdfs:Resource.
+Link:has_link_type a rdf:Property;
+    rdfs:label "Link Type"@en;
+    rdfs:comment "This field is used to specify the classifications assigned to the digital object."@en;
+    rdfs:domain neo-schema:Link;
+    rdfs:range neo-schema:Concept.
+Link:has_link_format a rdf:Property;
+    rdfs:label "Link Format"@en;
+    rdfs:comment "This field is used to specify the media type of the digital object, such as image/jpeg."@en;
+    rdfs:domain neo-schema:Link;
+    rdfs:range xsd:string.
+Link:has_link_conformance a rdf:Property;
+    rdfs:label "Link Conforms to"@en;
+    rdfs:comment "This field is used to specify an external specification or standard to which the digital object conforms."@en;
+    rdfs:domain neo-schema:Link;
+    rdfs:range neo-schema:Digital_Media.
+Link:has_link_statement a rdf:Property;
+    rdfs:label "Statement about Link"@en;
+    rdfs:comment "This field is used to provide statements or information about the digital object."@en;
+    rdfs:domain neo-schema:Link;
+    rdfs:range neo-schema:Statement.
+neo-schema:Representation a rdfs:Class;
+    rdfs:label "Representation".
+Representation:has_representation_image a rdf:Property;
+    rdfs:label "Image"@en;
+    rdfs:comment "This field is used to link to the digital image itself."@en;
+    rdfs:domain neo-schema:Representation;
+    rdfs:range neo-schema:Digital_Media.
+Representation:depicts_entity a rdf:Property;
+    rdfs:label "Depicted Entity"@en;
+    rdfs:domain neo-schema:Representation.
+Representation:is_about_subject a rdf:Property;
+    rdfs:label "About"@en;
+    rdfs:domain neo-schema:Representation;
+    rdfs:range neo-schema:Subjects.
+neo-schema:Spatial_Reference a rdfs:Class;
+    rdfs:label "Spatial Reference".
+Spatial_Reference:has_spatial_reference_coordinates a rdf:Property;
+    rdfs:label "Place Coordinate"@en;
+    rdfs:domain neo-schema:Spatial_Reference;
+    rdfs:range xsd:string.
+Spatial_Reference:has_spatial_reference_type a rdf:Property;
+    rdfs:label "Place Coordinate Type"@en;
+    rdfs:domain neo-schema:Spatial_Reference;
+    rdfs:range neo-schema:Concept.
+Spatial_Reference:has_spatial_reference_coordinate_system a rdf:Property;
+    rdfs:label "Place Coordinate System"@en;
+    rdfs:domain neo-schema:Spatial_Reference;
+    rdfs:range neo-schema:Concept.
+Spatial_Reference:has_spatial_reference_statement a rdf:Property;
+    rdfs:label "Place Coordinate Statement"@en;
+    rdfs:domain neo-schema:Spatial_Reference;
+    rdfs:range neo-schema:Statement.
+neo-schema:Site_Stratigraphic_Relation_Type a rdfs:Class;
+    rdfs:label "Site Stratigraphic Relation Type";
+    rdfs:comment "A controlled list of terms used to classify stratigraphic relations between sites."@en.
+Site_Stratigraphic_Relation_Type:has_site_stratigraphic_relation_type a rdf:Property;
+    rdfs:label "Stratigraphic Relation Type"@en;
+    rdfs:domain neo-schema:Site_Stratigraphic_Relation_Type;
+    rdfs:range neo-schema:Concept.
+Site_Stratigraphic_Relation_Type:has_site_stratigraphic_relation_metatype a rdf:Property;
+    rdfs:label "Stratigraphic Relation Metatype"@en;
+    rdfs:domain neo-schema:Site_Stratigraphic_Relation_Type;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Site_Physical_Relation_Type a rdfs:Class;
+    rdfs:label "Site Physical Relation Type";
+    rdfs:comment "A controlled list of terms used to classify physical relations between sites."@en.
+Site_Physical_Relation_Type:has_site_physical_relation_type a rdf:Property;
+    rdfs:label "Physical Relation Type"@en;
+    rdfs:domain neo-schema:Site_Physical_Relation_Type;
+    rdfs:range neo-schema:Concept.
+Site_Physical_Relation_Type:has_site_physical_relation_metatype a rdf:Property;
+    rdfs:label "Physical Relation Metatype"@en;
+    rdfs:domain neo-schema:Site_Physical_Relation_Type;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Referential_Status a rdfs:Class;
+    rdfs:label "Referential Status".
+Referential_Status:refers_to_bibliographic_record a rdf:Property;
+    rdfs:label "Bibliographic Reference"@en;
+    rdfs:domain neo-schema:Referential_Status;
+    rdfs:range neo-schema:Bibliographic_Record.
+Referential_Status:has_referential_status_type a rdf:Property;
+    rdfs:label "Referential Status Type"@en;
+    rdfs:domain neo-schema:Referential_Status;
+    rdfs:range neo-schema:Concept.
+neo-schema:Set_Types a rdfs:Class;
+    rdfs:label "Set Types";
+    rdfs:comment "A controlled list of types used to classify sets."@en.
+Set_Types:has_type_concept a rdf:Property;
+    rdfs:label "Type"@en;
+    rdfs:domain neo-schema:Set_Types;
+    rdfs:range neo-schema:Concept.
+Set_Types:has_type_metatype a rdf:Property;
+    rdfs:label "Type Metatype"@en;
+    rdfs:domain neo-schema:Set_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Period_Types a rdfs:Class;
+    rdfs:label "Period Types";
+    rdfs:comment "A controlled list of types used to classify periods."@en.
+Period_Types:has_type_concept a rdf:Property;
+    rdfs:label "Type"@en;
+    rdfs:domain neo-schema:Period_Types;
+    rdfs:range neo-schema:Concept.
+Period_Types:has_type_metatype a rdf:Property;
+    rdfs:label "Type Metatype"@en;
+    rdfs:domain neo-schema:Period_Types;
+    rdfs:range neo-schema:Metatypes.
+neo-schema:Inventory_Event a rdfs:Class;
+    rdfs:label "Inventory Event".
+Inventory_Event:has_inventory_actor a rdf:Property;
+    rdfs:label "Inventory Actor"@en;
+    rdfs:domain neo-schema:Inventory_Event.
+Inventory_Event:has_inventory_actor_role a rdf:Property;
+    rdfs:label "Inventory Actor's Role"@en;
+    rdfs:domain neo-schema:Inventory_Event;
+    rdfs:range neo-schema:Roles.
+Inventory_Event:has_inventory_timespan a rdf:Property;
+    rdfs:label "Inventory Timespan"@en;
+    rdfs:domain neo-schema:Inventory_Event;
+    rdfs:range neo-schema:Timespan.
+Inventory_Event:has_inventory_statement a rdf:Property;
+    rdfs:label "Inventory Statement"@en;
+    rdfs:domain neo-schema:Inventory_Event;
+    rdfs:range neo-schema:Statement.

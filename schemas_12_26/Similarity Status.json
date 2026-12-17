@@ -1,0 +1,69 @@
+{
+	"description": "This collection of fields enables the documentation of the similarity that holds between two two entities, recording further information about that similarity status in regards to the contextual and temporal extent of its validity.\n\n",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"is_similar_to": {
+			"type": "relation",
+			"description": "This field is used to link the documented entity to another entity, to which it is considered to be the same or similar.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Person",
+				"Organization",
+				"Subjects",
+				"Place",
+				"Cultural Heritage Object",
+				"Digital CHO",
+				"Event",
+				"Bibliographic Record",
+				"Site",
+				"Abstract Work",
+				"Archival Object",
+				"Digital Media",
+				"Set",
+				"Provenance",
+				"Period",
+				"Software"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Similar to"
+			}
+		},
+		"has_similarity_relation": {
+			"type": "relation",
+			"description": "This field is used to record the property type that corresponds to the institutional fact modelling contained in the collection.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Relationship Types"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Similarity Status Relation"
+			}
+		},
+		"has_similarity_timespan": {
+			"type": "relation",
+			"description": "This field is used to link the documented entity's similarity status to an instance of time-span recording the temporal extent of that status.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Timespan"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Similarity Status Timespan"
+			}
+		},
+		"has_similarity_statement": {
+			"type": "relation",
+			"description": "This field is used to link the documented entity's similarity status to a statement that describes it.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Similarity Status Statement"
+			}
+		}
+	}
+}

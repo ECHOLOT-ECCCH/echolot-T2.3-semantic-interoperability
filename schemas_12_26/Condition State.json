@@ -1,0 +1,42 @@
+{
+	"description": "",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_condition_state_type": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Condition State Types"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Condition State"
+			}
+		},
+		"has_condition_state_timespan": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Timespan"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Condition State Timespan"
+			}
+		},
+		"has_condition_state_statement": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Condition State Statement"
+			}
+		}
+	}
+}

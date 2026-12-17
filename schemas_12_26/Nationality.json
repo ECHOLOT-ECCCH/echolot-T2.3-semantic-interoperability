@@ -1,0 +1,19 @@
+{
+	"description": "Reified 'Nationality' collection (WP2.3): a group of related fields modelled as its own Subject.",
+	"propertyDefinitions": {
+		"Nationality": {
+			"type": "select",
+			"description": "This field is used to record the nationality of the documented actor.",
+			"required": false,
+			"options": [],
+			"multiple": false
+		},
+		"Nationality Metatype": {
+			"type": "select",
+			"description": "This field is used to document the type of a formal type of the nationality of a actor.",
+			"required": false,
+			"options": [],
+			"multiple": false
+		}
+	}
+}

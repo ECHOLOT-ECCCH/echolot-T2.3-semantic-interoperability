@@ -1,0 +1,54 @@
+{
+	"description": "",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_residence": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Place"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Ascribed Residence"
+			}
+		},
+		"has_residential_relation": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Concept"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Ascribed Residential Relation"
+			}
+		},
+		"has_residential_timespan": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Timespan"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Residential Status Timespan"
+			}
+		},
+		"has_residential_statement": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Residential Status Statement"
+			}
+		}
+	}
+}

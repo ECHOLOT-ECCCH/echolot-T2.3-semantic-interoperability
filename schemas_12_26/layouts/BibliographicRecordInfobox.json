@@ -1,0 +1,25 @@
+{
+	"schema": "Bibliographic Record",
+	"type": "infobox",
+	"description": "Bibliographic record: name, type, format, content, creator.",
+	"displayRules": [
+		{
+			"property": "has_name"
+		},
+		{
+			"property": "has_type"
+		},
+		{
+			"property": "has_format"
+		},
+		{
+			"property": "has_text_content"
+		},
+		{
+			"property": "Creator"
+		},
+		{
+			"property": "Date of Creation Event"
+		}
+	]
+}

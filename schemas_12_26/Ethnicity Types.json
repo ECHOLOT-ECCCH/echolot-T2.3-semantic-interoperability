@@ -1,0 +1,34 @@
+{
+	"description": "A controlled list of terms used to classify ethnic groups or ethnic affiliations.",
+	"propertyDefinitions": {
+		"has_ethnicity_type": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Concept"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Ethnicity"
+			}
+		},
+		"has_ethnicity_metatype": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"default": [
+				{
+					"target": "sF1gYNUirbUC5g3"
+				}
+			],
+			"targetSchemas": [
+				"Metatypes"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Ethnicity Metatype"
+			}
+		}
+	}
+}

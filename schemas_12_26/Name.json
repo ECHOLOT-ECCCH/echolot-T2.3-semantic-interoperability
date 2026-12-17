@@ -1,0 +1,67 @@
+{
+	"description": "This collection of fields enables the documentation of the names attributed to an entity.\n\n",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_name_content": {
+			"type": "text",
+			"description": "This field is used to record the string value of the name attributed to the documented entity.",
+			"required": true,
+			"multiple": false,
+			"uniqueItems": false,
+			"minLength": 1,
+			"maxLength": 500,
+			"labels": {
+				"en": "Name"
+			}
+		},
+		"has_name_type": {
+			"type": "relation",
+			"description": "This field is used to record the type of the name attributed to the documented entity.",
+			"required": false,
+			"targetSchemas": [
+				"Name Type"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Name Type"
+			}
+		},
+		"has_name_language": {
+			"type": "relation",
+			"description": "This field is used to record the language of the name attributed to the documented entity.",
+			"required": false,
+			"targetSchemas": [
+				"Languages"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Name Language"
+			}
+		},
+		"has_name_source_reference": {
+			"type": "relation",
+			"description": "This field is used to link to a source text in which the name denoting the documented entity is used.",
+			"required": false,
+			"targetSchemas": [
+				"Bibliographic Record",
+				"Abstract Work"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Source Reference Work for Name"
+			}
+		},
+		"has_name_data_assignment": {
+			"type": "relation",
+			"description": "This field is used to indicate the details of the name attributed to the documented entity.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Data Assignment"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Name Data Assignment"
+			}
+		}
+	}
+}

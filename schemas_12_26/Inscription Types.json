@@ -1,0 +1,29 @@
+{
+	"description": "A controlled list of types used to classify inscriptions.",
+	"propertyDefinitions": {
+		"URI": {
+			"type": "url",
+			"description": "",
+			"required": false,
+			"multiple": false,
+			"uniqueItems": false
+		},
+		"has_inscription_metatype": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Metatypes"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Inscription Metatype"
+			},
+			"default": [
+				{
+					"target": "s8CH9eSJX1ui3sj"
+				}
+			]
+		}
+	}
+}

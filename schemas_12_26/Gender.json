@@ -1,0 +1,19 @@
+{
+	"description": "Reified 'Gender' collection (WP2.3): a group of related fields modelled as its own Subject.",
+	"propertyDefinitions": {
+		"Gender": {
+			"type": "select",
+			"description": "This field is used to record the gender of the documented person.",
+			"required": false,
+			"options": [],
+			"multiple": false
+		},
+		"Gender Metatype": {
+			"type": "select",
+			"description": "This field is used to document the type of a formal type of the gender of a person.",
+			"required": false,
+			"options": [],
+			"multiple": false
+		}
+	}
+}

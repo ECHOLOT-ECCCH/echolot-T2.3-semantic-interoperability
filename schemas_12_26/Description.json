@@ -1,0 +1,19 @@
+{
+	"description": "Reified 'Description' collection (WP2.3): a group of related fields modelled as its own Subject.",
+	"propertyDefinitions": {
+		"Software Description": {
+			"type": "text",
+			"description": "This field is used to record the string value of the description describing the documented software.",
+			"required": false,
+			"multiple": false,
+			"uniqueItems": false
+		},
+		"Description Type": {
+			"type": "select",
+			"description": "This field is used to record the formal type of the description used to describe the documented software.",
+			"required": false,
+			"options": [],
+			"multiple": false
+		}
+	}
+}

@@ -1,0 +1,30 @@
+{
+	"description": "A collection of fields used to document the dating status of an entity.",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"is_dated_to": {
+			"type": "relation",
+			"description": "Links to the Period model to record the period to which the entity is dated.",
+			"required": false,
+			"targetSchemas": [
+				"Period"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Dated To"
+			}
+		},
+		"has_dating_data_assignment": {
+			"type": "relation",
+			"description": "Links to the Data Assignment model to record the data assignment associated with the dating status.",
+			"required": false,
+			"targetSchemas": [
+				"Data Assignment"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Dating Status Data Assignment"
+			}
+		}
+	}
+}

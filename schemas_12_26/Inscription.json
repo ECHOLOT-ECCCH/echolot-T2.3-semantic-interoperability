@@ -1,0 +1,89 @@
+{
+	"description": "A collection of fields used to document an inscription on an entity.",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_inscription_content": {
+			"type": "text",
+			"description": "Used to record the content of an inscription.",
+			"required": false,
+			"multiple": false,
+			"uniqueItems": false,
+			"labels": {
+				"en": "Inscription"
+			}
+		},
+		"has_inscription_type": {
+			"type": "relation",
+			"description": "Used to classify the type of inscription.",
+			"required": false,
+			"targetSchemas": [
+				"Inscription Types"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Inscription Type"
+			}
+		},
+		"has_inscription_position": {
+			"type": "relation",
+			"description": "Used to record the position of the inscription on the entity.",
+			"required": false,
+			"targetSchemas": [
+				"Inscription Position Types"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Inscription Position"
+			}
+		},
+		"has_inscription_technique": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Techniques"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Inscription Technique"
+			}
+		},
+		"has_inscription_statement": {
+			"type": "relation",
+			"description": "Used to record the statement or text contained in an inscription.",
+			"required": false,
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Inscription Statement"
+			}
+		},
+		"has_inscription_language": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Languages"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Inscription Language"
+			}
+		},
+		"has_inscription_source_reference": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Bibliographic Record",
+				"Abstract Work"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Inscription Source Reference"
+			}
+		}
+	}
+}

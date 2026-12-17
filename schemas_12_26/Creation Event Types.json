@@ -1,0 +1,29 @@
+{
+	"description": "A controlled list of types used to classify creation events according to the nature or process of creation, production, or making of a work or object.",
+	"propertyDefinitions": {
+		"URL": {
+			"type": "url",
+			"description": "",
+			"required": false,
+			"multiple": false,
+			"uniqueItems": false
+		},
+		"has_creation_event_metatype": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Metatypes"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Creation Event Metatype"
+			},
+			"default": [
+				{
+					"target": "sc65FgaEjPh62Rk"
+				}
+			]
+		}
+	}
+}

@@ -1,0 +1,67 @@
+{
+	"description": "This collection of fields enables the documentation of a modification event that has occurred to a physical object.\n\n",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_modification_actor": {
+			"type": "relation",
+			"description": "This field is used to link the documented modification activity to an actor responsible for carrying it out.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Person",
+				"Organization"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Modification Actor"
+			}
+		},
+		"has_modification_actor_role": {
+			"type": "relation",
+			"description": "Specifies the role of an actor in a modification event.",
+			"required": false,
+			"targetSchemas": [
+				"Roles"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Modification Actor's Role"
+			}
+		},
+		"has_modification_location": {
+			"type": "relation",
+			"description": "This field is used to link the documented modification activity to a location at which it was carried out.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Place"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Modification Location"
+			}
+		},
+		"has_modification_timespan": {
+			"type": "relation",
+			"description": "This field is used to link the documented modification activity to an instance of time-span recording the temporal extent of the activity.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Timespan"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Modification Timespan"
+			}
+		},
+		"has_modification_statement": {
+			"type": "relation",
+			"description": "This field is used to link the documented modification activity to a statement that describes it.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Modification Statement"
+			}
+		}
+	}
+}

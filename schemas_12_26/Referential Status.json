@@ -1,0 +1,30 @@
+{
+	"description": "",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"refers_to_bibliographic_record": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Bibliographic Record"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Bibliographic Reference"
+			}
+		},
+		"has_referential_status_type": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Concept"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Referential Status Type"
+			}
+		}
+	}
+}

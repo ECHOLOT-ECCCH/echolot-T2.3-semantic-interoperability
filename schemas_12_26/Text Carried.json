@@ -1,0 +1,28 @@
+{
+	"description": "A collection of fields used to document text-bearing content and its type.",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_text_carried_content": {
+			"type": "text",
+			"description": "Used to record the text carried by an entity.",
+			"required": false,
+			"multiple": false,
+			"uniqueItems": false,
+			"labels": {
+				"en": "Text Carried"
+			}
+		},
+		"has_text_carried_type": {
+			"type": "relation",
+			"description": "Used to classify the type of text carried by an entity.",
+			"required": false,
+			"targetSchemas": [
+				"Text Carried Types"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Text Carried Type"
+			}
+		}
+	}
+}

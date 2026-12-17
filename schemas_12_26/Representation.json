@@ -1,0 +1,44 @@
+{
+	"description": "",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_representation_image": {
+			"type": "relation",
+			"description": "This field is used to link to the digital image itself.",
+			"required": false,
+			"targetSchemas": [
+				"Digital Media"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Image"
+			}
+		},
+		"depicts_entity": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Person",
+				"Place",
+				"Cultural Heritage Object"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Depicted Entity"
+			}
+		},
+		"is_about_subject": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Subjects"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "About"
+			}
+		}
+	}
+}

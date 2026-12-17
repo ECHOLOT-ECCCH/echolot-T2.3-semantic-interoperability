@@ -1,0 +1,55 @@
+{
+	"description": "This collection of fields enables the documentation of a social relation that holds between two actors, recording further information about that status in regards to the contextual and temporal extent of its validity.",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_social_relation_target": {
+			"type": "relation",
+			"description": "This field is used to link the documented entity to another actor, in relation to whom it holds the social relation status attributed to it.",
+			"required": false,
+			"targetSchemas": [
+				"Person",
+				"Organization"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Social Relation Status Target"
+			}
+		},
+		"has_ascribed_social_relation": {
+			"type": "relation",
+			"description": "This field is used to record the property type that corresponds to the institutional fact modelling contained in the collection.",
+			"required": false,
+			"targetSchemas": [
+				"Relationship Types"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Ascribed Social Relation"
+			}
+		},
+		"has_social_relation_timespan": {
+			"type": "relation",
+			"description": "This field is used to link the documented entity's social relation status to an instance of time-span recording the temporal extent of that status.",
+			"required": false,
+			"targetSchemas": [
+				"Timespan"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Social Relation Status Timespan"
+			}
+		},
+		"has_social_relation_statement": {
+			"type": "relation",
+			"description": "This field is used to link the documented entity's social relation status to a statement that describes it.",
+			"required": false,
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Social Relation Status Statement"
+			}
+		}
+	}
+}

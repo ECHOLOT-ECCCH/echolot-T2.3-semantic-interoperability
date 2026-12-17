@@ -1,0 +1,55 @@
+{
+	"description": "A collection of fields used to document a reconstruction, including its details and associated information.",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_reconstruction_actor": {
+			"type": "relation",
+			"description": "Links to the an actor to record the actor involved in the reconstruction.",
+			"required": false,
+			"targetSchemas": [
+				"Person",
+				"Organization"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Reconstruction Actor"
+			}
+		},
+		"has_reconstruction_actor_role": {
+			"type": "relation",
+			"description": "Specifies the role of an actor in the reconstruction.",
+			"required": false,
+			"targetSchemas": [
+				"Roles"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Reconstruction Actor Role"
+			}
+		},
+		"has_reconstruction_timespan": {
+			"type": "relation",
+			"description": "Used to record the time span during which the reconstruction took place.",
+			"required": false,
+			"targetSchemas": [
+				"Timespan"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Reconstruction Timespan"
+			}
+		},
+		"has_reconstruction_statement": {
+			"type": "relation",
+			"description": "Used to record a description or statement about the reconstruction.",
+			"required": false,
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Reconstruction Statement"
+			}
+		}
+	}
+}

@@ -1,0 +1,116 @@
+{
+	"description": "",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_creation_creator": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Person",
+				"Organization"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Creator"
+			}
+		},
+		"has_creation_creator_role": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Roles"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Creator Role"
+			}
+		},
+		"has_creation_location": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Place"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Creation Event Location"
+			}
+		},
+		"has_creation_used_object": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Cultural Heritage Object"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Creation Object Used"
+			}
+		},
+		"has_creation_technique": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Techniques"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Creation Event Technique"
+			}
+		},
+		"has_creation_type": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Creation Event Types"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Creation Event Type"
+			}
+		},
+		"has_creation_source_reference": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Bibliographic Record",
+				"Abstract Work"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Creation Event Source Reference"
+			}
+		},
+		"has_creation_timespan": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Timespan"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Date of Creation Event"
+			}
+		},
+		"has_creation_period": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Period"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Creation During"
+			}
+		}
+	}
+}

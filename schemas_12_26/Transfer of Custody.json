@@ -1,0 +1,56 @@
+{
+	"description": "This collection of fields enables the documentation of the parameters involved in the transfer of custody of a physical thing - e.g. an artwork or built work - from one actor to another actor, such as the time it occurred, where it happened, who carried out the action and so on.\n\n",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_custody_transfer_recipient": {
+			"type": "relation",
+			"description": "This field is used to link the documented transfer of custody to the actor to whom the custody was transferred.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Person",
+				"Organization"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Custody Received"
+			}
+		},
+		"has_custody_transfer_source": {
+			"type": "relation",
+			"description": "This field is used to link the documented transfer of custody to the actor from custody was transferred.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Person",
+				"Organization"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Custody Received From"
+			}
+		},
+		"has_custody_transfer_timespan": {
+			"type": "relation",
+			"description": "This field is used to link the documented transfer of custody to an instance of time-span recording the temporal extent of the activity.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Timespan"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Transfer of Custody Timespan"
+			}
+		},
+		"has_custody_transfer_statement": {
+			"type": "relation",
+			"description": "This field is used to link the documented transfer of custody to a statement that describes it.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Transfer of Custody Statement"
+			}
+		}
+	}
+}

@@ -1,0 +1,55 @@
+{
+	"description": "",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_inventory_actor": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Person",
+				"Organization"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Inventory Actor"
+			}
+		},
+		"has_inventory_actor_role": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Roles"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Inventory Actor's Role"
+			}
+		},
+		"has_inventory_timespan": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Timespan"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Inventory Timespan"
+			}
+		},
+		"has_inventory_statement": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Inventory Statement"
+			}
+		}
+	}
+}

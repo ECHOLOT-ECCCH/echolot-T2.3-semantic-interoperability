@@ -1,0 +1,22 @@
+{
+	"schema": "Place",
+	"type": "infobox",
+	"description": "Place overview: name, type, coordinates, containing place.",
+	"displayRules": [
+		{
+			"property": "has_name"
+		},
+		{
+			"property": "has_type"
+		},
+		{
+			"property": "Coordinates"
+		},
+		{
+			"property": "is_part_of"
+		},
+		{
+			"property": "is_equivalent_to"
+		}
+	]
+}

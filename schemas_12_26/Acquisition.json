@@ -1,0 +1,91 @@
+{
+	"description": "This collection of fields enables the documentation of the parameters involved in the acquisition of legal title for a physical thing - e.g. an artwork or built work - by one actor from another one, such as the time when it occurred, where it happened, who carried out the action and so on.",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_acquisition_actor": {
+			"type": "relation",
+			"description": "This field is used to link the documented acquisition to an actor responsible for carrying it out.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Person",
+				"Organization"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Acquisition Actor"
+			}
+		},
+		"has_acquisition_actor_role": {
+			"type": "relation",
+			"description": "Specifies the role of an actor in an acquisition event.",
+			"required": false,
+			"targetSchemas": [
+				"Roles"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Acquisition Actor's Role"
+			}
+		},
+		"has_acquisition_location": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Place"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Acquisition Location"
+			}
+		},
+		"has_acquisition_technique": {
+			"type": "relation",
+			"description": "This field is used to indicate the technique used in the Acquisition activity.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Techniques"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Acquisition Technique"
+			}
+		},
+		"has_acquisition_type": {
+			"type": "relation",
+			"description": "This field is used to record the formal type of the documented acquisition.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Acquisition Types"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Acquisition Type"
+			}
+		},
+		"has_acquisition_timespan": {
+			"type": "relation",
+			"description": "This field is used to link the documented acquisition to an instance of time-span recording the temporal extent of the activity.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Timespan"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Acquisition Timespan"
+			}
+		},
+		"has_acquisition_statement": {
+			"type": "relation",
+			"description": "This field is used to link the documented acquisition to a statement that describes it.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Acquisition Statement"
+			}
+		}
+	}
+}

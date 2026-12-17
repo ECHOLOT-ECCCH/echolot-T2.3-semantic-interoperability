@@ -1,0 +1,62 @@
+{
+	"description": "This collection of fields enables the description of the digital object through which the resource is digitally carried or shown.",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_link_content": {
+			"description": "This field is used to provide the URI from which the digital object can be retrieved.",
+			"required": false,
+			"type": "url",
+			"labels": {
+				"en": "Link"
+			},
+			"multiple": false,
+			"uniqueItems": false
+		},
+		"has_link_type": {
+			"description": "This field is used to specify the classifications assigned to the digital object.",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Concept"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Link Type"
+			}
+		},
+		"has_link_format": {
+			"type": "text",
+			"description": "This field is used to specify the media type of the digital object, such as image/jpeg.",
+			"required": false,
+			"multiple": false,
+			"uniqueItems": false,
+			"labels": {
+				"en": "Link Format"
+			}
+		},
+		"has_link_conformance": {
+			"type": "relation",
+			"description": "This field is used to specify an external specification or standard to which the digital object conforms.",
+			"required": false,
+			"targetSchemas": [
+				"Digital Media"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Link Conforms to"
+			}
+		},
+		"has_link_statement": {
+			"type": "relation",
+			"description": "This field is used to provide statements or information about the digital object.",
+			"required": false,
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Statement about Link"
+			}
+		}
+	}
+}

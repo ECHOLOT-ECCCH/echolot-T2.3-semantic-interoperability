@@ -1,0 +1,34 @@
+{
+	"description": "A controlled list of types used to classify archival objects.",
+	"propertyDefinitions": {
+		"has_type_concept": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Concept"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Type"
+			}
+		},
+		"has_type_metatype": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"default": [
+				{
+					"target": "sF1mPtk14CfjET7"
+				}
+			],
+			"targetSchemas": [
+				"Metatypes"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Type Metatype"
+			}
+		}
+	}
+}

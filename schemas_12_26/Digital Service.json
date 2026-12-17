@@ -1,0 +1,52 @@
+{
+	"description": "This collection of fields enables the documentation a digital service that enables access to a digital object.\n\n",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_digital_service_access_point": {
+			"type": "url",
+			"description": "This field is used to indicate access points which a digital service provides for a digital object that it serves.\n\n",
+			"required": false,
+			"multiple": false,
+			"uniqueItems": false,
+			"labels": {
+				"en": "Digital Service Access Point"
+			}
+		},
+		"has_digital_service_conformance": {
+			"type": "relation",
+			"description": "This field is used to link the digital resource provision service to a string that describes the kind of standard to which it conforms.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Digital Media"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Digital Service Conformance"
+			}
+		},
+		"has_digital_service_statement": {
+			"type": "relation",
+			"description": "This field is used to link the documented digital resource provision service to a statement that describes it.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Statement about Digital Service"
+			}
+		},
+		"has_digital_service_type": {
+			"type": "relation",
+			"description": "This field is used to record the formal type of the documented digital resource provision service.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Digital Service Types"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Digital Service Type"
+			}
+		}
+	}
+}

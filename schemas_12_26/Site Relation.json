@@ -1,0 +1,54 @@
+{
+	"description": "A collection of fields used to document relationships between a site and other entities.",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_site_relation_target": {
+			"type": "relation",
+			"description": "Used to identify the entity involved in the site relation.",
+			"required": false,
+			"targetSchemas": [
+				"Site"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Relation Range"
+			}
+		},
+		"has_site_stratigraphic_relation": {
+			"type": "relation",
+			"description": "Used to specify the type of stratigraphic relation.",
+			"required": false,
+			"targetSchemas": [
+				"Site Stratigraphic Relation Type"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Stratigraphic Relation"
+			}
+		},
+		"has_site_physical_relation": {
+			"type": "relation",
+			"description": "Used to specify the type of physical relation.",
+			"required": false,
+			"targetSchemas": [
+				"Site Physical Relation Type"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Physical Relation"
+			}
+		},
+		"has_site_relation_timespan": {
+			"type": "relation",
+			"description": "Used to record the time span during which the relationship applies.",
+			"required": false,
+			"targetSchemas": [
+				"Timespan"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Relation Timespan"
+			}
+		}
+	}
+}

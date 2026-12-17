@@ -1,0 +1,34 @@
+{
+	"description": "A controlled list of terms used to classify physical relations between sites.",
+	"propertyDefinitions": {
+		"has_site_physical_relation_type": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Concept"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Physical Relation Type"
+			}
+		},
+		"has_site_physical_relation_metatype": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Metatypes"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Physical Relation Metatype"
+			},
+			"default": [
+				{
+					"target": "sFoHv6nmJjpPxry"
+				}
+			]
+		}
+	}
+}

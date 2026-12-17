@@ -1,0 +1,34 @@
+{
+	"schema": "Cultural Heritage Object",
+	"type": "infobox",
+	"description": "Object overview: type, material, maker, dimensions, location.",
+	"displayRules": [
+		{
+			"property": "has_name"
+		},
+		{
+			"property": "has_type"
+		},
+		{
+			"property": "has_material"
+		},
+		{
+			"property": "Creator in Production Event"
+		},
+		{
+			"property": "Date of Production Event"
+		},
+		{
+			"property": "Dimension Value"
+		},
+		{
+			"property": "has_physical_locative_status"
+		},
+		{
+			"property": "Current Owner"
+		},
+		{
+			"property": "has_representation"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"description": "Reified 'Ethnicity' collection (WP2.3): a group of related fields modelled as its own Subject.",
+	"propertyDefinitions": {
+		"Ethnicity": {
+			"type": "select",
+			"description": "This field is used to record the ethnicity of the documented person.",
+			"required": false,
+			"options": [],
+			"multiple": false
+		},
+		"Ethnicity Metatype": {
+			"type": "select",
+			"description": "This field is used to document the type of a formal type of the ethnicity of a person.",
+			"required": false,
+			"options": [],
+			"multiple": false
+		}
+	}
+}

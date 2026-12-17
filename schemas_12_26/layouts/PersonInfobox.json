@@ -1,0 +1,37 @@
+{
+	"schema": "Person",
+	"type": "infobox",
+	"description": "Person overview: identity, classification, birth/death, affiliation.",
+	"displayRules": [
+		{
+			"property": "has_name"
+		},
+		{
+			"property": "Type"
+		},
+		{
+			"property": "has_gender"
+		},
+		{
+			"property": "has_nationality"
+		},
+		{
+			"property": "Location of Birth"
+		},
+		{
+			"property": "Date of Birth"
+		},
+		{
+			"property": "Location of Death"
+		},
+		{
+			"property": "Date of Death"
+		},
+		{
+			"property": "is_member_of_group"
+		},
+		{
+			"property": "Source Reference Work for Name"
+		}
+	]
+}

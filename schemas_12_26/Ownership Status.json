@@ -1,0 +1,79 @@
+{
+	"description": "This collection of fields enables the documentation of an actor's ownership of an object, recording further information about that ownership status in regards to the contextual and temporal extent of its validity.\n\n",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_owner": {
+			"type": "relation",
+			"description": "This field is used to link the documented entity to a person whose custodianship is attributed to it in the ownership status.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Person",
+				"Organization"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Owner"
+			}
+		},
+		"has_owner_role": {
+			"type": "relation",
+			"description": "Specifies the role of an actor as the owner of an object.",
+			"required": false,
+			"targetSchemas": [
+				"Roles"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Owner's Role"
+			}
+		},
+		"has_ownership_geographic_scope": {
+			"type": "relation",
+			"description": "This field is used to record the geographic extent of the Ownership Status ascribed to the documented entity.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Place"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Ownership Status Geographic Scope"
+			}
+		},
+		"has_ownership_context_type": {
+			"type": "relation",
+			"description": "This field is used to record the type of event that provides a context of the documented entity's ownership status.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Ownership Context Types"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Ownership Context Type"
+			}
+		},
+		"has_ownership_timespan": {
+			"type": "relation",
+			"description": "This field is used to link the documented entity's ownership status to an instance of time-span recording the temporal extent of that status.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Timespan"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Ownership Timespan"
+			}
+		},
+		"has_ownership_statement": {
+			"type": "relation",
+			"description": "This field is used to link the documented entity's ownership status to a statement that describes it.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Ownership Statement"
+			}
+		}
+	}
+}

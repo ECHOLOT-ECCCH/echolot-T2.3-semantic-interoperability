@@ -1,0 +1,19 @@
+{
+	"description": "Reified 'Type' collection (WP2.3): a group of related fields modelled as its own Subject.",
+	"propertyDefinitions": {
+		"Type": {
+			"type": "select",
+			"description": "This field is used to record the formal type of the documented person.",
+			"required": false,
+			"options": [],
+			"multiple": false
+		},
+		"Type Metatype": {
+			"type": "select",
+			"description": "This field is used to record the metatype attributed to a formal classification. The function of a metatype is to enable the programmatic distinction between different kinds of type applied to the same documented place.",
+			"required": false,
+			"options": [],
+			"multiple": false
+		}
+	}
+}

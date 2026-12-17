@@ -1,0 +1,34 @@
+{
+	"description": "A controlled list of types used to classify abstract works according to their nature, form, or category.",
+	"propertyDefinitions": {
+		"has_type_concept": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Concept"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Type"
+			}
+		},
+		"has_type_metatype": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"default": [
+				{
+					"target": "sF1mDFBPNbnWaYo"
+				}
+			],
+			"targetSchemas": [
+				"Metatypes"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Type Metatype"
+			}
+		}
+	}
+}

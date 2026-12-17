@@ -1,0 +1,104 @@
+{
+	"description": "This collection of fields enables the documentation of the parameters involved in the professional activity of a person or group such as the time of its occurrence, its kind and so on.\n\n",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_professional_activity_actor": {
+			"type": "relation",
+			"description": "This field is used to link the documented actor's professional activity to other actors  involved in carrying it out.",
+			"required": false,
+			"targetSchemas": [
+				"Person",
+				"Organization"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Actor in Professional Activity"
+			}
+		},
+		"has_professional_activity_location": {
+			"type": "relation",
+			"description": "This field is used to link the documented actor's professional activity to a location at which it was carried out.",
+			"required": false,
+			"targetSchemas": [
+				"Place"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Location of Professional Activity"
+			}
+		},
+		"has_professional_activity_used_object": {
+			"type": "relation",
+			"description": "This field is used to link the documented actor's professional activity to an instance of physical object used in the exercise of this activity in a manner consequential to its outcome.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Cultural Heritage Object"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Professional Activity Used Object"
+			}
+		},
+		"has_professional_activity_type": {
+			"type": "relation",
+			"description": "This field is used to record the formal type of the documented actor's professional activity.",
+			"required": false,
+			"targetSchemas": [
+				"Professional Activity Types"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Professional Activity Type"
+			}
+		},
+		"has_professional_activity_metatype": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Metatypes"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Professional Activity Metatype"
+			}
+		},
+		"has_professional_activity_source_reference": {
+			"type": "relation",
+			"description": "This field is used to link the documented actor's professional activity to a textual source which documents the professional itself.",
+			"required": false,
+			"targetSchemas": [
+				"Bibliographic Record",
+				"Abstract Work"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Source Reference Work for Professional Activity"
+			}
+		},
+		"has_professional_activity_timespan": {
+			"type": "relation",
+			"description": "This field is used to link the documented actor's professional activity to an instance of time-span recording the temporal extent of the activity.",
+			"required": false,
+			"targetSchemas": [
+				"Timespan"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Date of Professional Activity"
+			}
+		},
+		"has_professional_activity_statement": {
+			"type": "relation",
+			"description": "This field is used to link the documented actor's professional activity to a statement that describes it.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Professional Activity Statement"
+			}
+		}
+	}
+}

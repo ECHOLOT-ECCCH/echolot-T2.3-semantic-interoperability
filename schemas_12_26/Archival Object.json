@@ -1,0 +1,219 @@
+{
+	"description": "A unit of archival description - fonds, series, file or item - kept by an archive.",
+	"propertyDefinitions": {
+		"has_name": {
+			"type": "relation",
+			"description": "Link to the reified Name collection.",
+			"required": false,
+			"targetSchemas": [
+				"Name"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Names"
+			}
+		},
+		"has_identifier": {
+			"type": "relation",
+			"description": "Link to the reified Identifier collection.",
+			"required": false,
+			"targetSchemas": [
+				"Identifier"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Identifiers"
+			}
+		},
+		"is_equivalent_to": {
+			"type": "url",
+			"description": "This field is used to document a URI which is meant to indicate an equivalence between the documented archival object and a resolvable, structured reference resource that stands as a document for this self same entity.",
+			"required": false,
+			"multiple": true,
+			"uniqueItems": false,
+			"labels": {
+				"en": "Equivalent Entity Record(s)"
+			}
+		},
+		"has_type": {
+			"type": "relation",
+			"description": "Link to the reified Archival Object Types controlled lists.",
+			"required": false,
+			"targetSchemas": [
+				"Archival Object Types"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Archival Object Type(s)"
+			}
+		},
+		"has_classification_status": {
+			"type": "relation",
+			"description": "Link to the reified Classification Status collection.",
+			"required": false,
+			"targetSchemas": [
+				"Classification Status"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Classification Status"
+			}
+		},
+		"has_condition_state": {
+			"type": "relation",
+			"description": "This field is used to indicate a condition state type that has been attributed to the documented archival object.",
+			"required": false,
+			"targetSchemas": [
+				"Condition State"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Condition State(s)"
+			}
+		},
+		"has_counterpart": {
+			"type": "relation",
+			"description": "Link to the reified Similarity Status collection.",
+			"required": false,
+			"targetSchemas": [
+				"Similarity Status"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Counterpart(s)"
+			}
+		},
+		"has_production_event": {
+			"type": "relation",
+			"description": "Link to the reified production collection.",
+			"required": false,
+			"targetSchemas": [
+				"Production"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Production"
+			}
+		},
+		"has_dimension": {
+			"type": "relation",
+			"description": "Link to the reified Dimension collection.",
+			"required": false,
+			"targetSchemas": [
+				"Dimension"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Dimension(s)"
+			}
+		},
+		"has_physical_locative_status": {
+			"type": "relation",
+			"description": "This field is used to link the documented archival object with the instance of place that stands as its permanent location.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Physical Locative Status"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Permanent Location"
+			}
+		},
+		"is_member_of_set": {
+			"type": "relation",
+			"description": "This field is used to link the documented archival object to a set of which it is a member.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Set"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Part of Collection"
+			}
+		},
+		"carries_text": {
+			"type": "relation",
+			"description": "Link to the reified text carried collection.",
+			"required": false,
+			"targetSchemas": [
+				"Text Carried"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Text(s) Carried"
+			}
+		},
+		"is_described_by": {
+			"type": "relation",
+			"description": "Link to the reified Statement collection.",
+			"required": false,
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Descriptions"
+			}
+		},
+		"has_right": {
+			"type": "relation",
+			"description": "Link to the reified Rights collection.",
+			"required": false,
+			"targetSchemas": [
+				"Rights"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Rights"
+			}
+		},
+		"has_representation": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Representation"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Depicting Images"
+			}
+		},
+		"has_digital_reference": {
+			"type": "relation",
+			"description": "Link to the reified Digital Reference collection.",
+			"required": false,
+			"targetSchemas": [
+				"Digital Reference"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Digital References"
+			}
+		},
+		"has_link": {
+			"type": "relation",
+			"description": "Used to identify the digital object that carries information about the documented archival object.",
+			"required": false,
+			"targetSchemas": [
+				"Link"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Links"
+			}
+		},
+		"has_source_reference": {
+			"type": "relation",
+			"description": "This field is used to link the documented archival object to an instance of textual work which describes or documents it.",
+			"required": false,
+			"targetSchemas": [
+				"Referential Status"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Source References"
+			}
+		}
+	}
+}

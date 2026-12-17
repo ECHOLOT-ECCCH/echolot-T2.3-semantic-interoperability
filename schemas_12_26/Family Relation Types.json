@@ -1,0 +1,29 @@
+{
+	"description": "A controlled list of types used to describe family relationships between persons.",
+	"propertyDefinitions": {
+		"URL": {
+			"type": "url",
+			"description": "",
+			"required": false,
+			"multiple": false,
+			"uniqueItems": false
+		},
+		"has_family_relation_metatype": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Metatypes"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Family Relation Metatype"
+			},
+			"default": [
+				{
+					"target": "s2Z5kkdQceoQS6m"
+				}
+			]
+		}
+	}
+}

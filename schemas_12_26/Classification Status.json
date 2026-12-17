@@ -1,0 +1,54 @@
+{
+	"description": "This collection of fields enables the documentation of the classification status that holds for an entity, recording further information about that classificatory status in regards to the contextual and temporal extent of its validity.\n",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_classification": {
+			"type": "relation",
+			"description": "This field is used to record the classification, as a formal type, of the documented entity.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Ascribed Classification Types"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Classification"
+			}
+		},
+		"has_classification_type": {
+			"type": "relation",
+			"description": "This field is used to record the formal type of the documented entity's classificatory status.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Classification Status Type"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Classification Type"
+			}
+		},
+		"has_classification_timespan": {
+			"type": "relation",
+			"description": "This field is used to link the documented entity's classificatory status to an instance of time-span recording the temporal extent of that status.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Timespan"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Classification Timespan"
+			}
+		},
+		"has_classification_statement": {
+			"type": "relation",
+			"description": "This field is used to link the documented entity's classificatory status to a statement that describes it.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Classification Statement"
+			}
+		}
+	}
+}

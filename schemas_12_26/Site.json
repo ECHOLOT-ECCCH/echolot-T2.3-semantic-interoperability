@@ -1,0 +1,195 @@
+{
+	"description": "A place containing archaeological remains typically declared an archaeological site.\n",
+	"propertyDefinitions": {
+		"has_name": {
+			"type": "relation",
+			"description": "Link to the reified Name collection.",
+			"required": false,
+			"targetSchemas": [
+				"Name"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Names"
+			}
+		},
+		"has_identifier": {
+			"type": "relation",
+			"description": "Link to the reified Identifier collection.",
+			"required": false,
+			"targetSchemas": [
+				"Identifier"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Identifiers"
+			}
+		},
+		"is_equivalent_to": {
+			"type": "url",
+			"description": "This field is used to document a URI which is meant to indicate an equivalence between the documented site and a resolvable, structured reference resource that stands as a document for this self same entity.",
+			"required": false,
+			"multiple": true,
+			"uniqueItems": false,
+			"labels": {
+				"en": "Equivalent Entity Record(s)"
+			}
+		},
+		"has_type": {
+			"type": "relation",
+			"description": "Link to the reified site Type controlled list.",
+			"required": false,
+			"targetSchemas": [
+				"Site Types"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Site Type(s)"
+			}
+		},
+		"has_classification_status": {
+			"type": "relation",
+			"description": "Link to the reified Classification Status collection.",
+			"required": false,
+			"targetSchemas": [
+				"Classification Status"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Classification Status"
+			}
+		},
+		"has_dimension": {
+			"type": "relation",
+			"description": "Link to the reified Dimension collection.",
+			"required": false,
+			"targetSchemas": [
+				"Dimension"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Dimension(s)"
+			}
+		},
+		"has_condition_state": {
+			"type": "relation",
+			"description": "This field is used to indicate a condition state type that has been attributed to the documented site.",
+			"required": false,
+			"targetSchemas": [
+				"Condition State"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Condition State(s)"
+			}
+		},
+		"has_dating_status": {
+			"type": "relation",
+			"description": "Used to record the dating information associated with the entity.",
+			"required": false,
+			"targetSchemas": [
+				"Dating Status"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Dating Status"
+			}
+		},
+		"has_physical_locative_status": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Physical Locative Status"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Location"
+			}
+		},
+		"is_part_of": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Site"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Part of Site(s)"
+			}
+		},
+		"has_site_relation": {
+			"type": "relation",
+			"description": "Link to the reified site relation collection.",
+			"required": false,
+			"targetSchemas": [
+				"Site Relation"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Site Relation(s)"
+			}
+		},
+		"is_described_by": {
+			"type": "relation",
+			"description": "Link to the reified Statement collection.",
+			"required": false,
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Descriptions"
+			}
+		},
+		"has_representation": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Representation"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Depicting Images"
+			}
+		},
+		"has_link": {
+			"type": "relation",
+			"description": "Used to identify the digital object that carries information about the documented site.",
+			"required": false,
+			"targetSchemas": [
+				"Link"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Links"
+			}
+		},
+		"has_digital_reference": {
+			"type": "relation",
+			"description": "Link to the reified Digital Reference collection.",
+			"required": false,
+			"targetSchemas": [
+				"Digital Reference"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Digital References"
+			}
+		},
+		"has_source_reference": {
+			"type": "relation",
+			"description": "This field is used to link the documented site to an instance of textual work which describes or documents it.",
+			"required": false,
+			"targetSchemas": [
+				"Referential Status"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Source References"
+			}
+		}
+	}
+}

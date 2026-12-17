@@ -1,0 +1,50 @@
+{
+	"description": "",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_spatial_reference_coordinates": {
+			"description": "",
+			"required": false,
+			"type": "text",
+			"labels": {
+				"en": "Place Coordinate"
+			}
+		},
+		"has_spatial_reference_type": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Concept"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Place Coordinate Type"
+			}
+		},
+		"has_spatial_reference_coordinate_system": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Concept"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Place Coordinate System"
+			}
+		},
+		"has_spatial_reference_statement": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Place Coordinate Statement"
+			}
+		}
+	}
+}

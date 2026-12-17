@@ -1,0 +1,115 @@
+{
+	"description": "This collection of fields enables the documentation of an action of attributing a piece of data to an object of documentation within the project.\n\n",
+	"subjectsAreDependent": true,
+	"propertyDefinitions": {
+		"has_data_assignment_actor": {
+			"type": "relation",
+			"description": "This field is used to indicate the actor responsible for the event of data assignment.",
+			"required": false,
+			"targetSchemas": [
+				"Person",
+				"Organization"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Data Assignment Actor"
+			}
+		},
+		"has_data_assignment_actor_role": {
+			"type": "relation",
+			"description": "Specifies the role of an actor in a data assignment.",
+			"required": false,
+			"targetSchemas": [
+				"Roles"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Data Assignment Actor's Role"
+			}
+		},
+		"has_data_assignment_technique": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Techniques"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Data Assignment Technique"
+			}
+		},
+		"has_data_assignment_type": {
+			"type": "relation",
+			"description": "This field is used to indicate the type of the event of data assignment.\n",
+			"required": false,
+			"targetSchemas": [
+				"Data Assignment Types"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Data Assignment Type"
+			}
+		},
+		"has_data_assignment_assigned_type": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Concept"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Data Assignment Assigned Type"
+			}
+		},
+		"has_data_assignment_used_object": {
+			"type": "relation",
+			"description": "This field is used to link to an object that was specifically used in the context of the event of the data assignment.\n",
+			"required": false,
+			"targetSchemas": [
+				"Cultural Heritage Object"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Data Assignment Object Used"
+			}
+		},
+		"has_data_assignment_documentation": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Bibliographic Record"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Data Assignment Documented in"
+			}
+		},
+		"has_data_assignment_timespan": {
+			"type": "relation",
+			"description": "This field is used to indicate the timespan for the event of data assignment.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Timespan"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Data Assignment Timespan"
+			}
+		},
+		"has_data_assignment_statement": {
+			"type": "relation",
+			"description": "This field is used to document free text statements about the event of data assignment.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Data Assignment Statement"
+			}
+		}
+	}
+}
