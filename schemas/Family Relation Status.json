@@ -1,33 +1,42 @@
 {
-	"description": "Reified 'Family Relations' collection (WP2.3): a group of related fields modelled as its own Subject.",
+	"description": "This collection of fields enables the documentation of the family status that holds between a person and another person, recording further information about that familial status in regards to the contextual and temporal extent of its validity.\n\n",
 	"subjectsAreDependent": true,
 	"propertyDefinitions": {
-		"Family Relative": {
+		"has_family_relative": {
 			"type": "relation",
 			"description": "This field is used to link the documented person to another person with whom they are related via a particular familial status.",
 			"required": false,
 			"targetSchemas": [
 				"Person"
 			],
-			"multiple": false
+			"multiple": false,
+			"labels": {
+				"en": "Family Relative"
+			}
 		},
-		"Family Relation": {
+		"has_ascribed_family_relation": {
 			"type": "relation",
 			"description": "This field is used to record the property, as a formal type, represented in the familial status ascribed to the documented person.",
 			"required": false,
 			"targetSchemas": [
 				"Family Relations"
 			],
-			"multiple": false
+			"multiple": false,
+			"labels": {
+				"en": "Family Relation"
+			}
 		},
-		"Family Relation Type": {
+		"has_family_relation_type": {
 			"type": "relation",
 			"description": "This field is used to record the formal type of the family status ascribed to the documented person.",
 			"required": false,
 			"targetSchemas": [
-				"Family Relation Types"
+				"Relationship Types"
 			],
-			"multiple": false
+			"multiple": false,
+			"labels": {
+				"en": "Family Relation Type"
+			}
 		}
 	}
 }

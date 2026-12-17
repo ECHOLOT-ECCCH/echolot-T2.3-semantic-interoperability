@@ -1,14 +1,19 @@
 {
 	"description": "A controlled list of types used to classify nationalities associated with persons.",
 	"propertyDefinitions": {
-		"URL": {
-			"type": "url",
+		"has_nationality_type": {
 			"description": "",
 			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Concept"
+			],
 			"multiple": false,
-			"uniqueItems": false
+			"labels": {
+				"en": "Nationality"
+			}
 		},
-		"Metatype": {
+		"has_nationality_metatype": {
 			"type": "relation",
 			"description": "",
 			"required": false,
@@ -20,7 +25,10 @@
 			"targetSchemas": [
 				"Metatypes"
 			],
-			"multiple": false
+			"multiple": false,
+			"labels": {
+				"en": "Nationality Metatype"
+			}
 		}
 	}
 }

@@ -7,6 +7,23 @@
 			"required": false,
 			"multiple": false,
 			"uniqueItems": false
+		},
+		"has_production_metatype": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Metatypes"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Production Metatype"
+			},
+			"default": [
+				{
+					"target": "s71WqzsPYNveiPe"
+				}
+			]
 		}
 	}
 }

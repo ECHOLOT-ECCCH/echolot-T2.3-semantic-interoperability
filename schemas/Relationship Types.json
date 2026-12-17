@@ -7,6 +7,23 @@
 			"required": false,
 			"multiple": false,
 			"uniqueItems": false
+		},
+		"has_relationship_metatype": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Metatypes"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Relationship Metatype"
+			},
+			"default": [
+				{
+					"target": "sqrv15BVjAcEAPK"
+				}
+			]
 		}
 	}
 }

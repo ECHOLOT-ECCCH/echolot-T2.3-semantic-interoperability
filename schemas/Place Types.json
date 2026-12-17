@@ -1,12 +1,34 @@
 {
 	"description": "A controlled list of types used to classify places according to their nature, function, or geographical characteristics.",
 	"propertyDefinitions": {
-		"URL": {
-			"type": "url",
+		"has_type_concept": {
 			"description": "",
 			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Concept"
+			],
 			"multiple": false,
-			"uniqueItems": false
+			"labels": {
+				"en": "Type"
+			}
+		},
+		"has_type_metatype": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Metatypes"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Type Metatype"
+			},
+			"default": [
+				{
+					"target": "sdFkRmcLH3qkCac"
+				}
+			]
 		}
 	}
 }

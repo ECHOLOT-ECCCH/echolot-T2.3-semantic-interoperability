@@ -7,6 +7,23 @@
 			"required": false,
 			"multiple": false,
 			"uniqueItems": false
+		},
+		"has_custodial_status_metatype": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Metatypes"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Custodial Status Metatype"
+			},
+			"default": [
+				{
+					"target": "sSvzAswD26hKRZH"
+				}
+			]
 		}
 	}
 }

@@ -7,6 +7,23 @@
 			"required": false,
 			"multiple": false,
 			"uniqueItems": false
+		},
+		"has_digital_reference_metatype": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Metatypes"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Digital Reference Metatype"
+			},
+			"default": [
+				{
+					"target": "sFNsJsjeMiEXo2A"
+				}
+			]
 		}
 	}
 }

@@ -1,14 +1,19 @@
 {
 	"description": "A controlled list of terms used to describe or classify gender identities.",
 	"propertyDefinitions": {
-		"URL": {
-			"type": "url",
+		"has_gender_type": {
 			"description": "",
 			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Concept"
+			],
 			"multiple": false,
-			"uniqueItems": false
+			"labels": {
+				"en": "Gender"
+			}
 		},
-		"Metatype": {
+		"has_gender_metatype": {
 			"type": "relation",
 			"description": "",
 			"required": false,
@@ -20,7 +25,10 @@
 			"targetSchemas": [
 				"Metatypes"
 			],
-			"multiple": false
+			"multiple": false,
+			"labels": {
+				"en": "Gender Metatype"
+			}
 		}
 	}
 }

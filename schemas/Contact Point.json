@@ -1,24 +1,30 @@
 {
-	"description": "Reified 'Contact Point' collection (WP2.3): a group of related fields modelled as its own Subject.",
+	"description": "This collection of fields enables the documentation of information related to contact point data for a entity.\n\n",
 	"subjectsAreDependent": true,
 	"propertyDefinitions": {
-		"Contact Point": {
+		"has_contact_point_content": {
 			"type": "text",
-			"description": "This field is used to record a contact point attributed to the documented person.",
+			"description": "This field is used to record a contact point attributed to the documented entity.",
 			"required": true,
 			"multiple": false,
 			"uniqueItems": false,
 			"minLength": 1,
-			"maxLength": 1
+			"maxLength": 1,
+			"labels": {
+				"en": "Contact Point"
+			}
 		},
-		"Contact Point Type": {
+		"has_contact_point_type": {
 			"type": "relation",
-			"description": "This field is used to record the type of the contact point attributed to the documented person.",
+			"description": "This field is used to record the type of the contact point attributed to the documented entity.",
 			"required": false,
 			"targetSchemas": [
 				"Contact Point Types"
 			],
-			"multiple": false
+			"multiple": false,
+			"labels": {
+				"en": "Contact Point Type"
+			}
 		}
 	}
 }

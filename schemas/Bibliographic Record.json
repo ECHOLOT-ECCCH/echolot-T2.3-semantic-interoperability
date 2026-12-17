@@ -1,219 +1,267 @@
 {
-	"description": "A text based work that can be carried by physical or digital objects. Examples are the text for conservation reports, for journal articles, or exhibition catalogs.",
+	"description": "A text-based work carried by physical or digital objects - reports, articles, catalogues.",
 	"propertyDefinitions": {
-		"Name": {
+		"has_name": {
 			"type": "relation",
 			"description": "Link to the reified Name collection.",
 			"required": false,
 			"targetSchemas": [
 				"Name"
 			],
-			"multiple": true
+			"multiple": true,
+			"labels": {
+				"en": "Names"
+			}
 		},
-		"Identifier": {
+		"has_identifier": {
 			"type": "relation",
 			"description": "Link to the reified Identifier collection.",
 			"required": false,
 			"targetSchemas": [
 				"Identifier"
 			],
-			"multiple": true
+			"multiple": true,
+			"labels": {
+				"en": "Identifiers"
+			}
 		},
-		"Equivalent": {
+		"is_equivalent_to": {
 			"type": "url",
 			"description": "This field is used to document a URI which is meant to indicate an equivalence between the documented textual work and a resolvable, structured reference resource that stands as a document for this self same entity.",
 			"required": false,
-			"multiple": false,
-			"uniqueItems": false
+			"multiple": true,
+			"uniqueItems": false,
+			"labels": {
+				"en": "Equivalent Entity Record(s)"
+			}
 		},
-		"Type": {
+		"has_type": {
 			"type": "relation",
 			"description": "Link to the reified Type collection.",
 			"required": false,
 			"targetSchemas": [
 				"Document Types"
 			],
-			"multiple": false
-		},
-		"Text Content": {
-			"type": "text",
-			"description": "This field is used to link the documented textual work to the actual string content of that textual work.",
-			"required": true,
 			"multiple": false,
-			"uniqueItems": false,
-			"minLength": 1,
-			"maxLength": 1
+			"labels": {
+				"en": "Document Type(s)"
+			}
 		},
-		"Format": {
+		"has_classification_status": {
+			"type": "relation",
+			"description": "Link to the reified Classification Status collection.",
+			"required": false,
+			"targetSchemas": [
+				"Classification Status"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Classification Status"
+			}
+		},
+		"has_text_content": {
+			"type": "text",
+			"description": "",
+			"required": false,
+			"multiple": false,
+			"labels": {
+				"en": "Text Content"
+			}
+		},
+		"has_format": {
 			"type": "text",
 			"description": "This field is used to indicate the format of a textual work.",
 			"required": true,
-			"multiple": false,
+			"multiple": true,
 			"uniqueItems": false,
 			"minLength": 1,
-			"maxLength": 1
+			"maxLength": 1,
+			"labels": {
+				"en": "Format(s)"
+			}
 		},
-		"Text Language": {
+		"has_language": {
 			"type": "relation",
 			"description": "This field is used to link the documented textual work to the language in which it is expressed.",
 			"required": false,
 			"targetSchemas": [
 				"Languages"
 			],
-			"multiple": false
+			"multiple": true,
+			"labels": {
+				"en": "Language(s)"
+			}
 		},
-		"Dimension": {
+		"is_translation_of": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Bibliographic Record"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Translation Of"
+			}
+		},
+		"has_dimension": {
 			"type": "relation",
 			"description": "Link to the reified Dimension collection.",
 			"required": false,
 			"targetSchemas": [
 				"Dimension"
 			],
-			"multiple": false
+			"multiple": true,
+			"labels": {
+				"en": "Dimension(s)"
+			}
 		},
-		"Creation": {
+		"has_creation_event": {
 			"type": "relation",
 			"description": "Link to the reified Creation collection.",
 			"required": false,
 			"targetSchemas": [
 				"Creation"
 			],
-			"multiple": false
+			"multiple": false,
+			"labels": {
+				"en": "Creation Event"
+			}
 		},
-		"Publication": {
+		"has_publication_event": {
 			"type": "relation",
 			"description": "Link to the reified Publication collection.",
 			"required": false,
 			"targetSchemas": [
 				"Publication"
 			],
-			"multiple": true
+			"multiple": true,
+			"labels": {
+				"en": "Publication"
+			}
 		},
-		"Part of Text": {
+		"is_part_of": {
 			"type": "relation",
 			"description": "This field is used to link the documented textual work to another instance of textual work of which it is a part.",
 			"required": false,
 			"targetSchemas": [
 				"Bibliographic Record"
 			],
-			"multiple": false
+			"multiple": false,
+			"labels": {
+				"en": "Part of Bibliographic Resource"
+			}
 		},
-		"Physical Copy": {
-			"type": "relation",
-			"description": "This field is used to link the documented symbolic object to a physical object which acts as its material substrate.",
-			"required": false,
-			"targetSchemas": [
-				"Cultural Heritage Object"
-			],
-			"multiple": true
-		},
-		"Digital Carrier": {
-			"type": "relation",
-			"description": "",
-			"required": false,
-			"targetSchemas": [
-				"Digital Media"
-			],
-			"multiple": true
-		},
-		"Entity Intended": {
-			"type": "relation",
-			"description": "This field is used to link the documented textual work to the entity it is about.",
-			"required": false,
-			"targetSchemas": [
-				"Subjects"
-			],
-			"multiple": true
-		},
-		"Subject": {
+		"has_subject": {
 			"type": "relation",
 			"description": "This field is used to link the documented information object to the subject it is about.",
 			"required": false,
 			"targetSchemas": [
-				"Subject Types"
+				"Subjects"
 			],
-			"multiple": false
+			"multiple": true,
+			"labels": {
+				"en": "Subject(s)"
+			}
 		},
-		"Statement": {
+		"has_real_world_subject": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Person",
+				"Organization",
+				"Subjects",
+				"Place",
+				"Cultural Heritage Object",
+				"Digital CHO",
+				"Event",
+				"Bibliographic Record",
+				"Site",
+				"Abstract Work",
+				"Archival Object",
+				"Digital Media",
+				"Set",
+				"Provenance",
+				"Period",
+				"Software"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Real World Subject(s)"
+			}
+		},
+		"is_described_by": {
 			"type": "relation",
 			"description": "Link to the reified Statement collection.",
 			"required": false,
 			"targetSchemas": [
 				"Statement"
 			],
-			"multiple": true
+			"multiple": true,
+			"labels": {
+				"en": "Descriptions"
+			}
 		},
-		"Depicting Image": {
-			"type": "relation",
-			"description": "This field  is used to record the existence of an image which depicts the documented textual work.",
-			"required": false,
-			"targetSchemas": [
-				"Image"
-			],
-			"multiple": true
-		},
-		"Digital Reference": {
-			"type": "relation",
-			"description": "Link to the reified Digital Reference collection.",
-			"required": false,
-			"targetSchemas": [
-				"Digital Reference"
-			],
-			"multiple": true
-		},
-		"Source Reference Work": {
-			"type": "relation",
-			"description": "This field is used to link the documented object to an instance of textual work which describes or documents it.",
-			"required": false,
-			"targetSchemas": [
-				"Bibliographic Record"
-			],
-			"multiple": true
-		},
-		"Partial Content": {
-			"type": "text",
-			"description": "Identifies a linguistic object that constitutes a part of the content of another linguistic object, such as an excerpt, fragment, section, or incomplete representation of the overall content.",
-			"required": false,
-			"multiple": false,
-			"uniqueItems": false,
-			"minLength": 1,
-			"maxLength": 1
-		},
-		"Textual Referent": {
-			"type": "relation",
-			"description": "This field is used to link the documented bibliographic record to an instance of textual work which references it.",
-			"required": false,
-			"targetSchemas": [
-				"Bibliographic Record"
-			],
-			"multiple": true
-		},
-		"Physical Carrier in Collection": {
-			"type": "relation",
-			"description": "Identifies the curated holding or collection of which the physical carrier of the information object forms a part.",
-			"required": false,
-			"targetSchemas": [
-				"Subjects"
-			],
-			"multiple": true
-		},
-		"Custodial Status": {
-			"type": "relation",
-			"description": "Link to the reified Custodial Status collection.",
-			"required": false,
-			"targetSchemas": [
-				"Custodial Status"
-			],
-			"multiple": true
-		},
-		"Rights": {
+		"has_right": {
 			"type": "relation",
 			"description": "Link to the reified Rights collection.",
 			"required": false,
 			"targetSchemas": [
 				"Rights"
 			],
-			"multiple": true
+			"multiple": true,
+			"labels": {
+				"en": "Rights"
+			}
+		},
+		"has_representation": {
+			"type": "relation",
+			"description": "This field  is used to record the existence of an image which depicts the documented textual work.",
+			"required": false,
+			"targetSchemas": [
+				"Representation"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Depicting Images"
+			}
+		},
+		"has_link": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Link"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Links"
+			}
+		},
+		"has_digital_reference": {
+			"type": "relation",
+			"description": "Link to the reified Digital Reference collection.",
+			"required": false,
+			"targetSchemas": [
+				"Digital Reference"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Digital References"
+			}
+		},
+		"has_source_reference": {
+			"type": "relation",
+			"description": "This field is used to link the documented object to an instance of textual work which describes or documents it.",
+			"required": false,
+			"targetSchemas": [
+				"Referential Status"
+			],
+			"multiple": true,
+			"labels": {
+				"en": "Source References"
+			}
 		}
 	}
 }

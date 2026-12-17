@@ -7,6 +7,23 @@
 			"required": false,
 			"multiple": false,
 			"uniqueItems": false
+		},
+		"has_dimension_metatype": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Metatypes"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Dimension Metatype"
+			},
+			"default": [
+				{
+					"target": "sxFLHQ4Kdh3yeEk"
+				}
+			]
 		}
 	}
 }

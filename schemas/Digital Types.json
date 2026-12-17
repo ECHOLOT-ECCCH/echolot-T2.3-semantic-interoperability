@@ -1,12 +1,34 @@
 {
 	"description": "A controlled list of types used to classify digital resources according to their format, nature, or function.",
 	"propertyDefinitions": {
-		"URL": {
-			"type": "url",
+		"has_type_concept": {
 			"description": "",
 			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Concept"
+			],
 			"multiple": false,
-			"uniqueItems": false
+			"labels": {
+				"en": "Type"
+			}
+		},
+		"has_type_metatype": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"default": [
+				{
+					"target": "sF1mPHdHbAgs96a"
+				}
+			],
+			"targetSchemas": [
+				"Metatypes"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Type Metatype"
+			}
 		}
 	}
 }

@@ -1,8 +1,8 @@
 {
-	"description": "Reified 'Publication' collection (WP2.3): a group of related fields modelled as its own Subject.",
+	"description": "This collection of fields enables the documentation of the parameters involved in the publication of an information object - e.g. textual work or visual work - such as the time it occurred, where it happened, who carried out the production and so on.\n\n",
 	"subjectsAreDependent": true,
 	"propertyDefinitions": {
-		"Publication Actor": {
+		"has_publication_actor": {
 			"type": "relation",
 			"description": "This field is used to link the documented event of publication to an actor responsible for carrying it out.",
 			"required": false,
@@ -10,52 +10,82 @@
 				"Person",
 				"Organization"
 			],
-			"multiple": true
+			"multiple": true,
+			"labels": {
+				"en": "Publication Actor"
+			}
 		},
-		"Publication Actor Role": {
+		"has_publication_actor_role": {
 			"type": "relation",
 			"description": "This field is used to link an activity forming part of the publication process to the person or group participating in a specified role, including any notes or data assignments documenting the source or rationale for the role attribution.",
 			"required": false,
 			"targetSchemas": [
 				"Roles"
 			],
-			"multiple": false
+			"multiple": false,
+			"labels": {
+				"en": "Publication Actor Role"
+			}
 		},
-		"Location of Publication Event": {
+		"has_publication_location": {
 			"type": "relation",
 			"description": "This field is used to link the documented event of publication to a location at which it was carried out.",
 			"required": false,
 			"targetSchemas": [
 				"Place"
 			],
-			"multiple": false
+			"multiple": false,
+			"labels": {
+				"en": "Location of Publication Event"
+			}
 		},
-		"Related Event Causal to Publication": {
+		"has_publication_causal_event": {
 			"type": "relation",
 			"description": "This field is used to link the documented publication activity to another event which was the causal reason behind its coming to be.",
 			"required": false,
 			"targetSchemas": [
 				"Event"
 			],
-			"multiple": false
+			"multiple": false,
+			"labels": {
+				"en": "Related Event Causal to Publication"
+			}
 		},
-		"Publication Type": {
+		"has_publication_type": {
 			"type": "relation",
 			"description": "This field is used to record the formal type of the documented event of publication.",
 			"required": false,
 			"targetSchemas": [
 				"Publication Type"
 			],
-			"multiple": false
+			"multiple": false,
+			"labels": {
+				"en": "Publication Type"
+			}
 		},
-		"Date for Publication Event": {
+		"has_publication_timespan": {
 			"type": "relation",
 			"description": "This field is used to link the documented event of publication to an instance of time-span recording the temporal extent of the activity.",
 			"required": false,
 			"targetSchemas": [
 				"Timespan"
 			],
-			"multiple": false
+			"multiple": false,
+			"labels": {
+				"en": "Date for Publication Event"
+			}
+		},
+		"has_publication_statement": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Publication Statement"
+			}
 		}
 	}
 }

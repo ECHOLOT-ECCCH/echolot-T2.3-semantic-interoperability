@@ -1,12 +1,34 @@
 {
 	"description": "A controlled list of languages used to identify the language associated with a name, entity, resource, or descriptive value.",
 	"propertyDefinitions": {
-		"URL": {
-			"type": "url",
+		"has_language_type": {
 			"description": "",
 			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Concept"
+			],
 			"multiple": false,
-			"uniqueItems": false
+			"labels": {
+				"en": "Language"
+			}
+		},
+		"has_language_metatype": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Metatypes"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Language Metatype"
+			},
+			"default": [
+				{
+					"target": "svqDpmGnsZ1xHBo"
+				}
+			]
 		}
 	}
 }

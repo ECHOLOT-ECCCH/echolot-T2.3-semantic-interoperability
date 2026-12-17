@@ -1,23 +1,46 @@
 {
-	"description": "A span of time with a start and an end .",
+	"description": "This collection of fields enables the documentation of temporal attributes, such as beginning and end dates, which have been attributed to an event.\n\n",
 	"subjectsAreDependent": true,
 	"propertyDefinitions": {
-		"Label": {
-			"type": "text",
-			"description": "Human-readable label.",
+		"has_timespan_begin_of_the_begin": {
+			"type": "date",
+			"description": "This field is used to record the earliest possible start date for the timespan of the documented event.\n\n",
 			"required": true,
-			"minLength": 1,
-			"maxLength": 1
+			"labels": {
+				"en": "Begin of the Begin"
+			}
 		},
-		"Start": {
+		"has_timespan_end_of_the_end": {
 			"type": "date",
-			"description": "Beginning. ",
-			"required": true
+			"description": "This field is used to record the latest possible end date for the timespan of the documented event.\n\n",
+			"required": true,
+			"labels": {
+				"en": "End of the End"
+			}
 		},
-		"End": {
-			"type": "date",
-			"description": "End",
-			"required": true
+		"has_timespan_type": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Concept"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Timespan Type"
+			}
+		},
+		"has_timespan_statement": {
+			"description": "",
+			"required": false,
+			"type": "relation",
+			"targetSchemas": [
+				"Statement"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Timespan Statement"
+			}
 		}
 	}
 }

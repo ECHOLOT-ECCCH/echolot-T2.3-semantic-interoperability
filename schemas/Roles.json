@@ -7,6 +7,23 @@
 			"required": false,
 			"multiple": false,
 			"uniqueItems": false
+		},
+		"has_role_metatype": {
+			"type": "relation",
+			"description": "",
+			"required": false,
+			"targetSchemas": [
+				"Metatypes"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Role Metatype"
+			},
+			"default": [
+				{
+					"target": "sgu9cDtXfCzaZTm"
+				}
+			]
 		}
 	}
 }

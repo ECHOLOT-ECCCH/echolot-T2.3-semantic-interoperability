@@ -1,8 +1,8 @@
 {
-	"description": "Reified 'Rights' collection (WP2.3): a group of related fields modelled as its own Subject.",
+	"description": "This collection of fields enables the documentation of rights that hold over a given legal object.\n\n",
 	"subjectsAreDependent": true,
 	"propertyDefinitions": {
-		"Right Holder": {
+		"has_right_holder": {
 			"type": "relation",
 			"description": "This field is used to link to an actor who possesses the documented right.",
 			"required": false,
@@ -10,25 +10,34 @@
 				"Person",
 				"Organization"
 			],
-			"multiple": true
+			"multiple": true,
+			"labels": {
+				"en": "Right Holder"
+			}
 		},
-		"Right Type": {
+		"has_right_type": {
 			"type": "relation",
 			"description": "This field is used to indicate the type of documented right .",
 			"required": false,
 			"targetSchemas": [
 				"Right Types"
 			],
-			"multiple": false
+			"multiple": false,
+			"labels": {
+				"en": "Right Type"
+			}
 		},
-		"Rights Statement": {
+		"has_right_statement": {
 			"type": "relation",
 			"description": "This collection of fields is used to document related statements about the document right held over some object.",
 			"required": false,
 			"targetSchemas": [
 				"Statement"
 			],
-			"multiple": true
+			"multiple": true,
+			"labels": {
+				"en": "Rights Statement"
+			}
 		}
 	}
 }

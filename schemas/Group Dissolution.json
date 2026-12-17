@@ -2,23 +2,29 @@
 	"description": "A collection of fields describing the dissolution and termination of a group.",
 	"subjectsAreDependent": true,
 	"propertyDefinitions": {
-		"Dissolution Location": {
-			"type": "relation",
-			"description": "Identifies the location where a group was dissolved.",
-			"required": false,
-			"targetSchemas": [
-				"Place"
-			],
-			"multiple": false
-		},
-		"Dissolution Date": {
+		"has_dissolution_timespan": {
 			"type": "relation",
 			"description": "Records the date on which a group was dissolved.",
 			"required": false,
 			"targetSchemas": [
 				"Timespan"
 			],
-			"multiple": false
+			"multiple": false,
+			"labels": {
+				"en": "Date of Group Dissolution Event"
+			}
+		},
+		"has_dissolution_location": {
+			"type": "relation",
+			"description": "Identifies the location where a group was dissolved.",
+			"required": false,
+			"targetSchemas": [
+				"Place"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Dissolution Location"
+			}
 		}
 	}
 }

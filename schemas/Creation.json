@@ -1,61 +1,116 @@
 {
-	"description": "Reified 'Creation' collection (WP2.3): a group of related fields modelled as its own Subject.",
+	"description": "This collection of fields enables the documentation of information describing the various parameters involved in the creation of a conceptual/abstract object. Such parameters typically include information such as actors involved, the location at which it took place, the method adopted in the creation and so on. Creation here has the sense of the origination of the conceptual object for the first time.\n",
 	"subjectsAreDependent": true,
 	"propertyDefinitions": {
-		"Creator": {
+		"has_creation_creator": {
 			"type": "relation",
-			"description": "This field is used to link the documented textual work creation activity to an actor responsible for carrying it out.",
+			"description": "This field is used to link the documented entity creation activity to an actor responsible for carrying it out.",
 			"required": false,
 			"targetSchemas": [
 				"Person",
 				"Organization"
 			],
-			"multiple": true
+			"multiple": true,
+			"labels": {
+				"en": "Creator"
+			}
 		},
-		"Creation Event Location": {
+		"has_creation_creator_role": {
 			"type": "relation",
-			"description": "This field is used to link the documented textual work creation activity to a location at which it was carried out.",
+			"description": "This field is used to indicate the role played by a creator of the documented conceptual object.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Roles"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Creator Role"
+			}
+		},
+		"has_creation_location": {
+			"type": "relation",
+			"description": "This field is used to link the documented entity creation activity to a location at which it was carried out.",
 			"required": false,
 			"targetSchemas": [
 				"Place"
 			],
-			"multiple": false
+			"multiple": false,
+			"labels": {
+				"en": "Creation Event Location"
+			}
 		},
-		"Creation Event Technique": {
+		"has_creation_used_object": {
+			"type": "relation",
+			"description": "This field is used to link the documented entity creation activity to an instance of physical object used in the exercise of this activity in a manner consequential to its outcome.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Cultural Heritage Object"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Creation Object Used"
+			}
+		},
+		"has_creation_technique": {
 			"type": "relation",
 			"description": "This field is used to indicate a kind of technique used in the execution of the documented entity creation activity.",
 			"required": false,
 			"targetSchemas": [
 				"Techniques"
 			],
-			"multiple": true
+			"multiple": true,
+			"labels": {
+				"en": "Creation Event Technique"
+			}
 		},
-		"Creation Event Type": {
+		"has_creation_type": {
 			"type": "relation",
-			"description": "This field is used to record the formal type of the documented textual work creation activity.",
+			"description": "This field is used to record the formal type of the documented entity creation activity.",
 			"required": false,
 			"targetSchemas": [
 				"Creation Event Types"
 			],
-			"multiple": false
+			"multiple": false,
+			"labels": {
+				"en": "Creation Event Type"
+			}
 		},
-		"Creation Event Source Reference": {
+		"has_creation_source_reference": {
 			"type": "relation",
-			"description": "This field is used to link the documented textual work creation activity to a textual source which documents the creation itself.",
+			"description": "This field is used to link the documented entity creation activity to a textual source which documents the creation itself.",
 			"required": false,
 			"targetSchemas": [
-				"Bibliographic Record"
+				"Bibliographic Record",
+				"Abstract Work"
 			],
-			"multiple": true
+			"multiple": true,
+			"labels": {
+				"en": "Creation Event Source Reference"
+			}
 		},
-		"Date of Creation Event": {
+		"has_creation_timespan": {
 			"type": "relation",
-			"description": "This field is used to link the documented textual work creation activity to an instance of time-span recording the temporal extent of the activity.",
+			"description": "This field is used to link the documented entity creation activity to an instance of time-span recording the temporal extent of the activity.",
 			"required": false,
 			"targetSchemas": [
 				"Timespan"
 			],
-			"multiple": false
+			"multiple": false,
+			"labels": {
+				"en": "Date of Creation Event"
+			}
+		},
+		"has_creation_period": {
+			"type": "relation",
+			"description": "This field is used to link the documented entity creation activity to the period during which it occurred.\n\n",
+			"required": false,
+			"targetSchemas": [
+				"Period"
+			],
+			"multiple": false,
+			"labels": {
+				"en": "Creation During"
+			}
 		}
 	}
 }
